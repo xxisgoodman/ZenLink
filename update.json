@@ -1,13 +1,13 @@
 {
-  "version": "0.23.47",
-  "tag": "v0.23.47",
-  "notes": "- 录像取景调参数继续修复：快门档位改用机身自己列出的录像快门表（0xD1A8 的枚举），写入的就是它接受的那些值，\n- 不再拿拍照快门档位去换「属性值无效」；被拒时才依次尝试打包快门 0xD100，仍不行就说明用机身菜单\n- 录像取景的 ISO 修复：0xD1AA 按机身声明的位宽写（原来固定写 4 字节，机身回「拒绝访问」），仍被拒时改试 16 位与 0x500F，\n- 写完读回录像 ISO 镜像判定是否真的落到素材上，没落到就直说\n- B 门适配没有 B 档的 Z 机身：点「开始曝光」会先尝试把机身切到 BULB 并读回确认，机身不接受时明确说明「没有 B 门、最长 30 秒」，\n- 不再让人去机身拨一个不存在的 B 档",
-  "apkName": "ZenLink-0.23.47.apk",
+  "version": "0.23.48",
+  "tag": "v0.23.48",
+  "notes": "- 修复「用蒲公英备份通道下载」打不开：蒲公英改过短链的 slug，先前发出去的备用地址已 404；\n- 现在每次发版从蒲公英后台读回当前安装页地址，并在发版检查里实测页面能否打开（功能与 0.23.47 相同）",
+  "apkName": "ZenLink-0.23.48.apk",
   "sizeBytes": 8032555,
-  "sha256": "1755286a52d892da69055281d65149df805500b40f7332e27fc124ea37d22448",
+  "sha256": "9f0de6c689ffdca4d76590d1067c366ae472bebf0bb7b8fbd0b8e3ccaa4999a9",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.47/ZenLink-0.23.47.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.48/ZenLink-0.23.48.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-14T20:59:58+08:00"
+  "generatedAt": "2026-12-14T21:04:24+08:00"
 }
