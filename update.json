@@ -1,13 +1,13 @@
 {
-  "version": "0.23.51",
-  "tag": "v0.23.51",
-  "notes": "- 录像 ISO 重开一条路：机身把 0xD1AA 报成只读时，现在仍会试备用的拍照 ISO 属性 0x500F，\n- 并以机身录像侧的 ISO 读数判定有没有真的变——上一版因为一条 S 档日志把这条路关掉了\n- 录像 ISO 显示改跟随机身录像侧读数：0xD1AA 只读的机身上，面板以前永远显示那个不动的读数\n- （比如 800），即使已经改成功也看不出来\n- 调不动时日志会写出三件事：0x500F 能不能写、0xD1AA 给了几档、机身录像侧实际用的 ISO 是多少，\n- 下一次反馈就能一眼定位是机身自动 ISO 还是这条控制本身不被支持\n- 提示改口径：不再说「机身报只读且只有一档」，而是「0xD1AA 只读、备用 0x500F 也没改变录像读数」",
-  "apkName": "ZenLink-0.23.51.apk",
-  "sizeBytes": 8033287,
-  "sha256": "6d34456ffc9a6c242f6588d540efddcd8c9c0ef82a9ee24f70ec1599f62b18ff",
+  "version": "0.23.52",
+  "tag": "v0.23.52",
+  "notes": "- 录像 ISO 再试一条真机验证过的路：0xD1AA 在录像取景下被报只读时，App 会把取景选择器暂时切到拍照、\n- 在那里写同一个 ISO，再立刻切回录像——以机身录像侧读数判定成功，成功才提示已改\n- 这条保底只在三条常规路径全部失败后才走，且无论成败都会把选择器切回录像；\n- 若机身连选择器都不让写，日志会写明并列出机身周边所有可写属性\n- 失败提示保留原口径，日志新增「录像 ISO 附近 0x…. 可写 …」：把机身在这一状态下允许写的属性全部列出，\n- 下一次反馈能直接判断是无解还是还有别的属性",
+  "apkName": "ZenLink-0.23.52.apk",
+  "sizeBytes": 8049671,
+  "sha256": "86a49bd395570246ba39cb057a2ea26bef32f90dededb2da52dae819d50ad9d9",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.51/ZenLink-0.23.51.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.52/ZenLink-0.23.52.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-14T22:17:55+08:00"
+  "generatedAt": "2026-12-14T22:24:52+08:00"
 }
