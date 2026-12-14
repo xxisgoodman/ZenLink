@@ -1,13 +1,13 @@
 {
-  "version": "0.23.48",
-  "tag": "v0.23.48",
-  "notes": "- 修复「用蒲公英备份通道下载」打不开：蒲公英改过短链的 slug，先前发出去的备用地址已 404；\n- 现在每次发版从蒲公英后台读回当前安装页地址，并在发版检查里实测页面能否打开（功能与 0.23.47 相同）",
-  "apkName": "ZenLink-0.23.48.apk",
-  "sizeBytes": 8032555,
-  "sha256": "9f0de6c689ffdca4d76590d1067c366ae472bebf0bb7b8fbd0b8e3ccaa4999a9",
+  "version": "0.23.49",
+  "tag": "v0.23.49",
+  "notes": "- 录像调参按真机日志逐条修：机身回「成功」不再算结论——每条录像侧写入后立刻读回同一属性，\n- 「接受了但没变」会接着试下一个可用属性，提示里也直说「机身仍是 1/15」，不再假报成功\n- 录像 ISO 的机身差异：机身把视频 ISO 报成只读单值（ZR 实测只有 800）时，不再写拍照 ISO 冒充成功，\n- 而是说明「录像 ISO 由机身决定」，并指出把机身录像曝光切到 M 或关掉自动 ISO 后再调\n- 日志可判读：录像模式状态行改显示录像快门（原来一直显示拍照的 1/15），每条写入带打包值与读回值，\n- 结论也写进日志",
+  "apkName": "ZenLink-0.23.49.apk",
+  "sizeBytes": 8033287,
+  "sha256": "609f6c3282a7a03cec2246b3c7bfbf213c4580f5950a5f558acd08005f610950",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.48/ZenLink-0.23.48.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.49/ZenLink-0.23.49.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-14T21:04:24+08:00"
+  "generatedAt": "2026-12-14T21:15:16+08:00"
 }
