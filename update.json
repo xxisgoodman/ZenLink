@@ -1,13 +1,13 @@
 {
-  "version": "0.23.60",
-  "tag": "v0.23.60",
-  "notes": "- 移除内置的金山文档 API 凭证与配置区：问题反馈页只保留在线表单入口，打开时自动复制诊断信息\n- 修复深色模式下问题反馈页与联系作者反馈卡片文字发黑看不清：黄底卡片统一用主题规定的黄色填充配深色字",
-  "apkName": "ZenLink-0.23.60.apk",
-  "sizeBytes": 11695071,
-  "sha256": "cf56820a8117431206611ef4efebe0d0adda296473724ea84fb550f640745eca",
+  "version": "0.23.61",
+  "tag": "v0.23.61",
+  "notes": "- 修复设置下二级页面横屏时刘海侧黑边：所有全屏页统一用 pageInsets()，横屏只保留上下与远侧留白，不再把整页推离屏幕边\n- 「使用教程」新增「尼康 Z 系列官方在线说明书」：15 个机型点击直达尼康官网简体中文说明书，折叠展示、可按机型或关键词搜索",
+  "apkName": "ZenLink-0.23.61.apk",
+  "sizeBytes": 11696255,
+  "sha256": "512f812c4c90575e26507b1815657ea282d0ab0c1b1303ff761e3efa82d0a974",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.60/ZenLink-0.23.60.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.61/ZenLink-0.23.61.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-15T12:19:06+08:00"
+  "generatedAt": "2026-12-15T17:17:02+08:00"
 }
