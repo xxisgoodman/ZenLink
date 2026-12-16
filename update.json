@@ -1,13 +1,13 @@
 {
-  "version": "0.23.62",
-  "tag": "v0.23.62",
-  "notes": "- 修复 ZR 录像模式 ISO 无法调节：R3D NE 编码下改写真机生效的 4 字节扩展属性 0x0001_D09E（原只写 2 字节 0xD1AA，是只读镜像、写了不生效），按机身 13 档 ISO 调节并读回确认\n- 录像 ISO 面板在 R3D NE 下不再是「由机身」只读提示，改用 200–3200 的 13 档刻度",
-  "apkName": "ZenLink-0.23.62.apk",
-  "sizeBytes": 11714139,
-  "sha256": "2b34b45b0e7fcdf4b464e10a1fb4cf580847268dfc0dbfd29e7701ad2de1fa86",
+  "version": "0.23.63",
+  "tag": "v0.23.63",
+  "notes": "- ZR 录像 ISO 支持双原生电路：在 200–3200（Low/原生 800）基础上，新增 1600–25600（High/原生 6400）共 22 档，调节时自动切换基准电路，无需手动设置\n- 修复调节超出 Low 档的 ISO 时相机报「属性值无效」：改为先切电路再写该电路合法档位，写完读回确认",
+  "apkName": "ZenLink-0.23.63.apk",
+  "sizeBytes": 11715207,
+  "sha256": "9df1e4081b8f3ccc7af0decd0b35ac0f7b29e4313d9a1ced5e065c3dcd2e1461",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.62/ZenLink-0.23.62.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.63/ZenLink-0.23.63.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-16T20:52:19+08:00"
+  "generatedAt": "2026-12-16T21:13:30+08:00"
 }
