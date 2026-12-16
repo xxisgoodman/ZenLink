@@ -1,13 +1,13 @@
 {
-  "version": "0.23.63",
-  "tag": "v0.23.63",
-  "notes": "- ZR 录像 ISO 支持双原生电路：在 200–3200（Low/原生 800）基础上，新增 1600–25600（High/原生 6400）共 22 档，调节时自动切换基准电路，无需手动设置\n- 修复调节超出 Low 档的 ISO 时相机报「属性值无效」：改为先切电路再写该电路合法档位，写完读回确认",
-  "apkName": "ZenLink-0.23.63.apk",
-  "sizeBytes": 11715207,
-  "sha256": "9df1e4081b8f3ccc7af0decd0b35ac0f7b29e4313d9a1ced5e065c3dcd2e1461",
+  "version": "0.23.64",
+  "tag": "v0.23.64",
+  "notes": "- 保障 Z8 等非 R3D NE 机型的录像控制不受 ZR 双原生 ISO 改动影响：录像模式曝光轮询只在 R3D NE 编码下读取 ZR 专属扩展属性，其他机型不再多发该请求，避免无效等待",
+  "apkName": "ZenLink-0.23.64.apk",
+  "sizeBytes": 11715211,
+  "sha256": "6461c06b50d7ad208eec40e1f337697ea548805e954a600e71e279690089a5d0",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.63/ZenLink-0.23.63.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.64/ZenLink-0.23.64.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-16T21:13:30+08:00"
+  "generatedAt": "2026-12-16T21:20:48+08:00"
 }
