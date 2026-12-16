@@ -1,13 +1,13 @@
 {
-  "version": "0.23.64",
-  "tag": "v0.23.64",
-  "notes": "- 保障 Z8 等非 R3D NE 机型的录像控制不受 ZR 双原生 ISO 改动影响：录像模式曝光轮询只在 R3D NE 编码下读取 ZR 专属扩展属性，其他机型不再多发该请求，避免无效等待",
-  "apkName": "ZenLink-0.23.64.apk",
-  "sizeBytes": 11715211,
-  "sha256": "6461c06b50d7ad208eec40e1f337697ea548805e954a600e71e279690089a5d0",
+  "version": "0.23.65",
+  "tag": "v0.23.65",
+  "notes": "- 修复录像模式选择内置 LUT 时提示「文件已不存在」：内置 LUT 的 asset 路径带前导斜杠导致读取失败，已修正并可正常载入 7 个预置 .cube",
+  "apkName": "ZenLink-0.23.65.apk",
+  "sizeBytes": 11716103,
+  "sha256": "0e9e4bae4353580cdcfa22173debc28332f8e1df9d18dce3b4bfa79ab40f9625",
   "urls": [
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.64/ZenLink-0.23.64.apk"
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.65/ZenLink-0.23.65.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-16T21:20:48+08:00"
+  "generatedAt": "2026-12-16T21:32:23+08:00"
 }
