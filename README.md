@@ -327,10 +327,6 @@ App 不再内置任何插件包。插件源码与独立安装包放在仓库外�
 
 - [hurui200320/nsg](https://github.com/hurui200320/nsg) — 尼康 smart-device 蓝牙协议的安卓完整实现
 - [gkoh/furble](https://github.com/gkoh/furble) — 原始逆向成果，盐值表与哈希构造的来源
-- [4647luo/lianjing](https://github.com/4647luo/lianjing) — Wi-Fi / PTP 相机控制
-- [Wan-1230/N-link](https://github.com/Wan-1230/N-link) — 三通道架构与稳定性设计
-- [lejlm233/NicoLink](https://github.com/lejlm233/NicoLink) — 取景入口序列与 AP / STA 双模式实测记录
-- [libgphoto2](https://github.com/gphoto/libgphoto2) — `ptp.h` / `ptpip.c`，几乎所有操作码的出处
 
 第三方代码只作参考，**不随本仓库分发**（见 `.gitignore` 的 `ref/`）。
 
