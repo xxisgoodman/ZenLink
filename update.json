@@ -1,14 +1,14 @@
 {
-  "version": "0.23.66",
-  "tag": "v0.23.66",
-  "notes": "- 横屏取景改为监视器布局：左右侧栏显示锁定、电量、存储卡与拍摄控制，顶栏显示拍摄状态、时间码与帧率\n- DISP 3 改为参数仪表盘，可直接点开调整拍摄模式、ISO、快门角度、光圈、白平衡、录像规格与编码",
-  "apkName": "ZenLink-0.23.66.apk",
-  "sizeBytes": 11719135,
-  "sha256": "7194ac0b9c520eb43b7a65e6a6767f3cded6caf7795082d0c37407498974451f",
+  "version": "0.23.67",
+  "tag": "v0.23.67",
+  "notes": "- 首次使用必读页标题居中显示并更醒目，所有栏目默认折叠；同意按钮的倒计时进度改为整个按钮逐渐变黄\n- 联系作者页移除 GitHub Issues，小红书更新为新主页，微信改为扫码加入交流群并支持把二维码保存到 ZenLink/QRCode\n- 所有 App 文件统一存放在手机根目录的 ZenLink 文件夹（照片、视频、导出、配方、插件、二维码与日志），不再散落到系统相册或其他目录；首次使用会引导授予文件访问权限\n- 报告问题改为在 App 内填写并直接提交：包含问题类型、问题描述、联系方式、自动填写的诊断信息与可选上传使用日志；反馈问题一经核实和采纳，将根据重要性获得不同时长的软件激活码\n- 检查更新页更新渠道文案与蒲公英下载通道图标，移除按钮上方的版本号；没有新版本时按钮显示「已是最新版本」，每天第一次启动会自动检查一次更新\n- 更新弹窗改为全新的深色卡片样式，展示版本号与更新内容，并提供下载与蒲公英下载通道入口\n- 插件改为独立安装包，App 不再内置插件；插件页支持在线安装（Gitee 仓库优先，失败自动回退 GitHub）与从文件安装，所有已安装插件都可以卸载\n- 插件保存或导入文件时统一使用 ZenLink/Plugins 文件夹",
+  "apkName": "ZenLink-0.23.67.apk",
+  "sizeBytes": 12082518,
+  "sha256": "b371f603206f11047ad0c8c562ca3e3f1cd162da8484f5249b4c44ecac5adcad",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.66/ZenLink-0.23.66.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.66/ZenLink-0.23.66.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.67/ZenLink-0.23.67.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.67/ZenLink-0.23.67.apk"
   ],
-  "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-19T21:33:33+08:00"
+  "backupUrl": "https://www.pgyer.com/zenlink-android-h",
+  "generatedAt": "2026-12-20T00:30:58+08:00"
 }
