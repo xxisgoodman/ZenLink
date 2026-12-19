@@ -12,7 +12,7 @@
 
 > 本节优先于后文历史描述；与旧版「内置包」相关的内容均已作废。
 
-- App **不再内置任何插件包**：从 APK 移除 `assets/tools/` 与 `assets/zltool/`；25 个插件源与 `.zltool` 独立存放在 `D:\code\ZenLink Plugins\`。
+- App **不再内置任何插件包**：从 APK 移除 `assets/tools/` 与 `assets/zltool/`；插件源与 `.zltool` 独立存放在 `D:\code\ZenLink Plugins\`（0.23.69 新增 6 个后共 31 个）。
 - 升级自旧版时 `ToolInstaller.cleanupLegacyBundled()` 清理 `filesDir/tool_plugins/` 下 `.origin=bundled` 的旧内置插件目录；App 首次打开插件页为空，由用户按需安装。
 - 安装入口新增**在线安装**：`PluginMarket` 从 Gitee `plugins/index.json` 拉取列表（失败回退 GitHub），下载 `.zltool` 后校验 `size` 与 `sha256`，再走 `ToolInstaller.installBytes()` 的完整包校验与原子安装；同时保留本地文件导入。
 - 所有已安装插件均可卸载；不再区分内置/侧载权限；manifest 声明 `location` 仍需安装后弹窗授权。
