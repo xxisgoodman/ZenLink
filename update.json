@@ -6,8 +6,9 @@
   "sizeBytes": 11719135,
   "sha256": "7194ac0b9c520eb43b7a65e6a6767f3cded6caf7795082d0c37407498974451f",
   "urls": [
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.66/ZenLink-0.23.66.apk",
     "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.66/ZenLink-0.23.66.apk"
   ],
   "backupUrl": "https://www.pgyer.com/zenlink",
-  "generatedAt": "2026-12-16T21:45:52+08:00"
+  "generatedAt": "2026-12-19T21:33:33+08:00"
 }
