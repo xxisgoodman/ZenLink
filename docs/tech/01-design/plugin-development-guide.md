@@ -1,7 +1,7 @@
 # ZenLink 插件开发规范（第三方 / AI 独立开发版）
 
-> 版本：v1.9（2026-12-20）
-> 适用宿主：ZenLink Android 0.23.67 及以上，宿主桥 `hostApi = 1`
+> 版本：v1.10（2026-12-20）
+> 适用宿主：ZenLink Android 0.23.67 及以上，宿主桥 `hostApi = 1`；使用页面弹窗 / 系统通知 / 跨页面事件能力需 0.23.75 及以上
 > 目标读者：没有任何 App 源码的第三方开发者或 AI 编程工具。本文包含开发一个可安装 `.zltool` 插件所需的全部信息。
 > 默认技术选型：图表使用 [Apache ECharts](https://github.com/apache/echarts)，字体使用 [Maple Font](https://github.com/subframe7536/maple-font)，均需随插件包本地打包。
 
@@ -14,7 +14,7 @@ ZenLink 插件是一个离线运行的单页 Web 应用，打包成 `.zltool`（
 1. **在线安装**：从 ZenLink 的 Gitee 仓库 `plugins/index.json` 读取列表并下载 `.zltool`（Gitee 不可用时 App 自动回退 GitHub 镜像）。
 2. **从文件安装**：用户选择手机里的 `.zltool` 文件安装。
 
-安装后的插件由 App 内置的 WebView 外壳全屏打开，通过唯一桥对象 `window.ZenLinkHost` 获取时间、主题、独立存储与文件能力，并可使用系统文件选择/导出/分享、剪贴板复制、轻触感与前台计时器等宿主系统能力；定位、读取文件、保存文件、网络请求、**只读相机状态**和**插件数据交接**属于**按需申请的可选权限**，必须在 `manifest.json` 中声明，并由宿主在安装/更新时向用户提示、经用户同意后才可用。插件**不写入任何相机参数、不执行 PTP 控制、不访问任意文件系统**；未声明或未获授权的能力保持禁用。
+安装后的插件由 App 内置的 WebView 外壳全屏打开，通过唯一桥对象 `window.ZenLinkHost` 获取时间、主题、独立存储与文件能力，并可使用系统文件选择/导出/分享、剪贴板复制、轻触感与前台计时器等宿主系统能力；定位、读取文件、保存文件、网络请求、**只读相机状态**、**页面弹窗**、**系统通知**、**跨页面事件**和**插件数据交接**属于**按需申请的可选权限**，必须在 `manifest.json` 中声明，并由宿主在安装/更新时向用户提示、经用户同意后才可用。插件**不写入任何相机参数、不执行 PTP 控制、不访问任意文件系统**；未声明或未获授权的能力保持禁用。
 
 ---
 
@@ -122,7 +122,7 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 | `entry` | string | 可选 | `index.html` | 入口文件名，规则见 §3.2 |
 | `hostApi` | int | 可选 | `1` | 必须为 `1` |
 | `minHostVersion` | string | 建议 | 空 | 例 `"0.23.67"`；宿主版本低于此值时不加载 |
-| `permissions` | string[] | 可选 | `[]` | 可选权限列表，支持 `location`、`file_read`、`file_write`、`network`、`camera_read`、`data_handoff`；按最小必要原则声明，声明后安装/更新时会弹窗提示用户确认 |
+| `permissions` | string[] | 可选 | `[]` | 可选权限列表，支持 `location`、`file_read`、`file_write`、`network`、`camera_read`、`data_handoff`、`dialog`、`notification`、`events`；按最小必要原则声明，声明后安装/更新时会弹窗提示用户确认 |
 | `author` | string | 可选 | 空 | 作者/发布者名称（≤48 字符），用于在线市场与已安装插件详情；缺失时显示「未提供作者」 |
 | `authorUrl` | string | 可选 | 空 | 作者主页，仅接受外部 `https://` 链接，否则忽略 |
 | `license` | string | 可选 | 空 | 许可证名称（≤32 字符），如 `MIT`、`Apache-2.0`；缺失时显示「未声明」 |
@@ -139,6 +139,9 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 | `network` | 通过 `fetch` / `XMLHttpRequest` 发起外部 HTTPS 数据请求 | 说明访问目的、数据用途与是否上传内容；仅 HTTPS，提供离线/手动回退 |
 | `camera_read` | 通过 `getCamera()` 读取相机连接状态、当前曝光参数、镜头、电量与存储卡剩余信息（只读） | 说明仅用于显示/计算，不会控制或修改相机；未连接相机或未授权时显示「未连接/请到插件卡片开启权限」并允许手动输入参数 |
 | `data_handoff` | 通过宿主单槽交接区 `handoffPublish/Peek/Consume/Clear` 交接用户主动导出的标准 JSON（单条 ≤256 KB，7 天过期） | 说明只在用户点击发布/读取时暂存或读取标准 JSON，不会读取其他插件私有数据；未授权或失败时提示到插件卡片「权限」开启，并保留导出/导入文件回退 |
+| `dialog` | 通过宿主原生弹窗 `showDialog()` 或页面 `alert()/confirm()/prompt()` 显示提示、确认与输入框（由宿主原生绘制，不执行页面 HTML） | 仅用于确认/输入等必要交互，不反复弹窗骚扰；未授权时返回 `permission_denied`，可改用页内提示或表单 |
+| `notification` | 通过 `notify(title, body)` 由宿主发送系统通知（需系统允许 ZenLink 发送通知且未关闭通知，限频 500 ms） | 仅在用户设置的提醒或合适时机发送，不刷屏；未授权或系统关闭通知时给出页内提示 |
+| `events` | 通过 `publishEvent()` / `recentEvents()` 经宿主轻量事件通道发送与补领事件（最多保留 32 条、24 小时、单条 payload ≤8 KB） | 仅传递用户触发或必要的轻量数据，不传大文件与隐私；未授权时返回 `permission_denied`，可回退为手动导出/导入 |
 
 权限提示硬性要求：
 
@@ -167,7 +170,7 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
   - 主强调色（黄）`#FFE100` / 强调色上的深色文字 `#141005`
   - 危险色 `#F04E52` / 成功色 `#2EC76B`
 - 所有可点击控件触控区域 ≥ 44×44 px；输入框使用 `font-size: 16px` 以上避免 iOS/Android 自动缩放。
-- 不要使用 `alert()` / `confirm()` 做关键交互（WebView 可能不展示）；用页内提示或状态条。
+- 需要确认/输入时，可声明 `dialog` 权限并使用 `ZL.dialog()` 或页面 `alert()/confirm()/prompt()`（由宿主原生弹窗统一呈现）；未声明 `dialog` 时不要依赖弹窗做关键交互，改用页内提示或状态条。
 - 不要依赖 `history.pushState` 或页面跳转；导航由 App 顶栏返回键负责。
 - 所有计算逻辑放在本地 JS，纯函数优先，便于自己写 Node 测试。
 
@@ -534,6 +537,45 @@ window.addEventListener('zenlink:timer', (event) => {
 - 到点派发 `zenlink:timer` 事件：`{ id, durationMs, firedAt }`（`firedAt` 为毫秒时间戳）；返回 `true` 表示已启动，`cancelTimer` 返回是否存在并取消。
 - 这是**前台计时器**：仅在插件页面打开期间有效，页面关闭、重载或宿主重建桥时自动清理；不提供后台唤醒、通知或精确闹钟，切到后台后不保证按时回调。
 
+#### 6.7.6 页面弹窗（需声明 `dialog` 权限）
+
+```js
+const answer = await ZL.dialog({ kind: 'prompt', title: '机位名称', placeholder: '例如：太湖观景台' });
+if (answer.ok && answer.accepted) status.textContent = answer.value;
+```
+
+- 宿主桥 `ZenLinkHost.showDialog(optionsJson)` 与页面 `alert()/confirm()/prompt()` 都由 App 原生弹窗呈现；未声明 `dialog` 权限时返回 `permission_denied`（页面原生弹窗亦不展示）。
+- `options`：`kind` 为 `alert` / `confirm` / `prompt`（默认 `confirm`）；`title` ≤80 字符、`message` ≤600 字符、`confirmText` / `cancelText` ≤16 字符、`placeholder` ≤60 字符、`defaultValue` ≤200 字符、`maxLength` 1–500（默认 200）。
+- `showDialog` 返回 `{ ok, requestId }` 或 `{ ok: false, error }`；`error` 可能为 `permission_denied`、`busy`（已有弹窗打开）、`unavailable`。结果通过 `zenlink:dialog` 事件返回：`{ requestId, accepted, value }`。
+- `ZL.dialog()` 返回 Promise：`{ ok, accepted, value, error? }`；超时（默认 300 秒，可用 `timeoutMs` 调整）返回 `{ ok: true, accepted: false, value: '', error: 'timeout' }`。弹窗一次只显示一个，页面关闭时未完成的弹窗自动按取消处理。
+- 弹窗只显示纯文本，不解析 HTML、不执行页面脚本；用户拒绝授权或宿主不可用时请保留页内提示/表单方案。
+
+#### 6.7.7 系统通知（需声明 `notification` 权限）
+
+```js
+const res = ZL.notify('定时提醒', '30 秒倒计时已结束');
+if (!res.ok) status.textContent = res.error === 'notifications_disabled' ? '请在系统设置中允许 ZenLink 通知' : '发送通知失败';
+```
+
+- 宿主桥 `ZenLinkHost.notify(title, body)`：`title` ≤80 字符、`body` ≤300 字符；发送到「插件通知」系统通知渠道，点击通知回到 ZenLink。
+- 返回 `{ ok: true }` 或 `{ ok: false, error }`：`permission_denied`（未授予插件权限）、`notifications_disabled`（系统未允许 ZenLink 通知或关闭通知）、`too_frequent`（500 ms 内重复发送）、`invalid_title` / `empty`、`post_failed`、`unavailable`。
+- 通知是即时提醒，不提供后台任务调度或定时唤醒；Android 13+ 用户需在系统权限中允许 ZenLink 发送通知。未授权时插件应给出页内提示并继续可用。
+
+#### 6.7.8 跨页面事件（需声明 `events` 权限）
+
+```js
+// 页面 A：发布事件
+const r = ZL.events.emit('shotspot:spot-saved', { id: 'spot-1', name: '太湖观景台' });
+// 页面 B：监听实时事件并补领最近事件
+const off = ZL.events.on('shotspot:spot-saved', (e) => render(e.payload));
+const recent = ZL.events.recent({ sinceSeq: 0, name: 'shotspot:spot-saved' });
+```
+
+- 宿主桥 `publishEvent(name, payloadJson)`：事件名 1–64 位字母/数字/`_-. :`，不能以 `zenlink:` 开头；`payloadJson` 须为合法 JSON 且 ≤8 KB（按字符数）。返回 `{ ok, seq, at }` 或 `{ ok: false, error }`（`invalid_name` / `payload_too_large` / `invalid_payload`）。
+- 宿主桥 `recentEvents(sinceSeq, name?)`：返回 `{ ok, latestSeq, events: [{ seq, from, name, payload, at }] }`，只保留最近 32 条且 24 小时内的记录；`name` 为空表示全部事件，`sinceSeq` 用于增量补领。
+- 事件到达时宿主向**当前打开的插件页面**派发 `zenlink:event` 事件（`detail` 为 `{ seq, from, name, payload, at }`）；`ZL.events.on(name, handler)` 返回取消监听函数，也支持 `ZL.events.emit(name, payload)` 与 `ZL.events.recent({ sinceSeq, name })`。
+- 事件通道仅用于跨页面/插件协作的轻量通知，不读取插件私有存储、不保证后台送达；接收方仍应自行校验 `payload` 内容；未授权时返回 `permission_denied`，插件需能独立使用。
+
 ### 6.8 插件数据交接与标准 JSON（需声明 `data_handoff` 权限）
 
 用于把用户主动产生的数据（拍摄计划、检查清单、机位列表、器材清单、场记摘要等）交给另一个插件，推荐配合官方 SDK 的 `ZL.exchange` 使用。
@@ -742,13 +784,16 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 3. 安装成功后插件出现在插件列表，点开验证：
    - 首次打开是否无白屏、无横向滚动、横竖屏正常；
    - 存储是否跨重开保留；
-   - 声明了 `location` / `file_read` / `file_write` / `network` / `camera_read` / `data_handoff` 时，安装或更新是否弹出权限清单提示；拒绝授权时是否给出明确提示并仍可降级使用；
+   - 声明了 `location` / `file_read` / `file_write` / `network` / `camera_read` / `data_handoff` / `dialog` / `notification` / `events` 时，安装或更新是否弹出权限清单提示；拒绝授权时是否给出明确提示并仍可降级使用；
    - 定位不可用时是否有手动输入经纬度/城市回退；
    - 导出/导入文件是否默认写入并读取 `ZenLink/Plugins/`，权限被拒时是否有提示；
    - 声明 `network` 且同意后，外部 HTTPS 请求是否可用；拒绝授权或断网时是否保留离线/手动方案；
    - 未声明 `network` 时外部网络请求应被拦截；页面内 `<a href>` 外链点击应被拦截，只能走 `openExternal`；
    - ECharts 与 Maple Font 是否从包内加载（断网/飞行模式仍正常显示与绘制）；
    - `pickFile` 选择文件、取消、超过 `maxBytes`、`exportFile` 选择保存位置/取消、分享文本/文件、复制到剪贴板、`vibrate` 与 `startTimer`/`cancelTimer` 是否均有正确的事件回调和页面提示；
+   - 声明 `dialog` 时 `ZL.dialog` 与 `alert/confirm/prompt` 是否由宿主原生弹窗正常显示、确认/取消/输入返回值正确；未授权或重复打开时是否正确返回错误并保留页内提示；
+   - 声明 `notification` 时 `ZL.notify` 是否在系统通知栏出现、点击回到 ZenLink，且系统关闭通知/未授权/频繁调用时返回对应错误并有页内提示；
+   - 声明 `events` 时 `ZL.events.emit` / `on` / `recent` 能否收到实时事件、按 `sinceSeq`/`name` 补领，未授权与超长/非法事件名是否正确返回错误；
    - 页面关闭后重新打开，旧计时器不再派发；连续点击不会重复打开多个文件选择器；
    - 控制台是否无报错（错误会写入 App 运行日志，可在「设置 → 关于 → 运行日志」查看，tag 前缀 `ToolWeb`）。
 
@@ -819,7 +864,7 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 - [ ] zip 根目录或单一顶层目录包含 `manifest.json`；路径深度 ≤3、无非法字符、扩展名在白名单内
 - [ ] 所有页面、脚本、数据、字体与图表库均随包本地打包；无 CDN、无在线字体、无远程核心脚本
 - [ ] 使用了图表时默认采用 ECharts 并本地引入；使用了自定义字体时采用 Maple Font 本地子集并保留许可证说明
-- [ ] `permissions` 按最小必要声明；首次使用定位/文件/网络/相机状态/数据交接前页面内有明确用途提示，拒绝授权时有回退方案
+- [ ] `permissions` 按最小必要声明；首次使用定位/文件/网络/相机状态/数据交接/弹窗/通知/事件前页面内有明确用途提示，拒绝授权时有回退方案
 - [ ] 声明 `network` 时只发起 HTTPS 请求，不加载远端代码，不静默上传用户输入/定位/照片等隐私数据，并支持断网降级
 - [ ] 页面在 320px 宽与横屏下无横向滚动、无内容被遮挡
 - [ ] `ZenLinkHost` 缺失时可降级运行（浏览器预览不报错）
@@ -832,6 +877,7 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 - [ ] 剪贴板仅调用 `copyText`（不读取）；分享、触感和前台计时器有清晰反馈，计时器在页面关闭后不残留
 - [ ] 所有异步结果监听 `zenlink:file-picked` / `zenlink:file-exported` / `zenlink:timer`，不使用已过时的请求 id
 - [ ] 声明 `data_handoff` 时只在用户点击后发布/读取标准 JSON，校验 `zenlink.exchange/1` 的 `schema`/`type`/`payload`，未授权时给出提示并可回退到导出/导入文件
+- [ ] 声明 `dialog` / `notification` / `events` 时处理未授权、系统关闭通知、弹窗占用、限频与非法事件名/payload，不把弹窗、通知或事件当作唯一交互路径，也不传输隐私或大文件
 - [ ] 不包含任何试图写入相机、绕过 WebView 权限拦截、执行原生代码或访问其他插件私有数据的逻辑
 - [ ] 安装到真机实测：权限提示、打开、刷新、旋转、返回、重开、卸载重装均正常
 
@@ -845,4 +891,4 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 - **工具链**：`subset_font.py`（按插件文案生成 Maple Font WOFF2 子集，完整 Maple 源字体随 SDK 放在 `tools/fonts/`）、`preview.py`（本地浏览器预览，支持 `--mock-host` 注入 Mock 宿主与权限面板）、`validate.py`（单插件 manifest/资源/占位符/JS/字体校验，可 `--pack`）、`assets/zenlink-sdk.d.ts`（TypeScript 类型声明）、`build_echarts.mjs`（用 esbuild 按需打包 ECharts，默认 line/bar/pie，仅含所需图表与组件）。
 - **总校验**：`py -3.10 D:\code\ZenLink\tools\verify_workspace.py [--gradle]` 一次检查索引哈希、插件源码、模板与 SDK 脚本、文档副本同步；`--gradle` 会额外运行 Android 单测与 Release 构建。
 
-推荐新插件直接通过脚手架创建，避免重复实现宿主桥回退、Toast、权限提示与字体子集流程。`ZL` 的 `context()`、`camera()`、`storage`、`pickFile`、`exportFile`、`shareText`、`shareFile`、`copyText`、`vibrate`、`startTimer()`、`on()`、`exchange`、`renderPermissionNotice()` 等方法签名与本章前文宿主 API 一致。
+推荐新插件直接通过脚手架创建，避免重复实现宿主桥回退、Toast、权限提示与字体子集流程。`ZL` 的 `context()`、`camera()`、`storage`、`pickFile`、`exportFile`、`shareText`、`shareFile`、`copyText`、`vibrate`、`startTimer()`、`on()`、`exchange`、`dialog()`、`notify()`、`events`、`renderPermissionNotice()` 等方法签名与本章前文宿主 API 一致。
