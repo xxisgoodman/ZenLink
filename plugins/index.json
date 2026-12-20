@@ -23,13 +23,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：长说明与参考表默认折叠；日历组件改为紧凑 4×2。",
+      "releaseNotes": "界面精简：长说明与参考表默认折叠，页面更紧凑。",
       "files": 10,
       "file": "moonphase.zltool",
-      "size": 329929,
-      "totalBytes": 741138,
+      "size": 329916,
+      "totalBytes": 741124,
       "sizeTier": "normal",
-      "sha256": "1fb07b561076f5bcf64c4a2190faa664638ff172b66b918307f87e239a3f6afd"
+      "sha256": "dd9335b431bd73538fbe0d61323e22ce72546a716497d79bda462c1924ca958c"
     },
     {
       "id": "com.zenlink.tool.ndcalc",
@@ -254,13 +254,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠；日历组件改为紧凑 4×2。",
+      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。",
       "files": 10,
       "file": "skyevent.zltool",
-      "size": 366201,
-      "totalBytes": 773235,
+      "size": 366879,
+      "totalBytes": 774288,
       "sizeTier": "normal",
-      "sha256": "91dbdac0dcd4d6d40eac3445bdf03361a4e862746426678dd9ba184ad9aaa340"
+      "sha256": "c9f992f56236f3d50475af21646ba18fd4abbed9eeb1156b93235a51d32a9706"
     },
     {
       "id": "com.zenlink.tool.evshift",
@@ -434,10 +434,10 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "colorcast.zltool",
-      "size": 131889,
-      "totalBytes": 174454,
+      "size": 131851,
+      "totalBytes": 174416,
       "sizeTier": "normal",
-      "sha256": "00520b7b592dd213b3379b38f49a69ec37ffcf28f86533650cda8a33e1aea566"
+      "sha256": "fc5c45dc9f56f18578b5887ce01ce19bb364b7a0a4ce95c407e29487eec6d9de"
     },
     {
       "id": "com.zenlink.tool.flashcalc",
@@ -828,13 +828,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠；日历组件改为紧凑 4×2。",
+      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。",
       "files": 13,
       "file": "birdwatch.zltool",
-      "size": 1306587,
-      "totalBytes": 3288529,
+      "size": 1306576,
+      "totalBytes": 3288515,
       "sizeTier": "normal",
-      "sha256": "ab2e6596720c29b330b8ce4073e5e197a02067c2d93d6bded5f7a6016cf62582"
+      "sha256": "6d5216a45e5acd8c6f1c4469e730019b5157719218c4d544d164cfaad1a03533"
     },
     {
       "id": "com.zenlink.tool.shotspot",
