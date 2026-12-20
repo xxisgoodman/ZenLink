@@ -1,6 +1,6 @@
 # 工具插件宿主规范（v1.3）
 
-> 建立日期：2026-12-17　更新日期：2026-12-19　适用版本：0.23.67（versionCode 131）
+> 建立日期：2026-12-17　更新日期：2026-12-20　适用版本：0.23.67（versionCode 131）
 > 状态：v1 宿主与首批 4 插件已真机走查（2026-12-17，vivo V2324A）；v1.1 加固 + 第二批 16 插件已编译/单测通过；**v1.2 落地 `.zltool` 安装路径、虚拟源加载、内置包全部转为 `.zltool`，并新增第三批 5 个插件**（共 25 个）。v1.2 新功能已在 vivo 真机走查工具页/导入卸载/BIRD-02/AST-02/VID-02，但未连相机、未逐项走查全部插件　证据等级：代码证据 + 648 项单测 + 部分真机走查
 > 关联文档：[资料库总索引](../README.md)、[tool-plugin-catalog.md](tool-plugin-catalog.md)（插件清单与路线）、[plugin-development-guide.md](plugin-development-guide.md)（第三方/AI 独立开发规范）、[file-storage.md](file-storage.md)（ZenLink 目录规范）、[open-source-gap-analysis.md](open-source-gap-analysis.md)、[roadmap-wifi.md §24.90–§24.92、§24.102](../04-devlog/roadmap-wifi.md)
 > 关联代码：`android/app/src/main/java/com/zenlink/app/tools/ToolPlugin.kt`、`ToolPolicy.kt`、`ToolPackagePolicy.kt`、`ToolInstaller.kt`、`PluginMarket.kt`、`ToolHostBridge.kt`、`core/ZenLinkFiles.kt`、`ui/ToolsPage.kt`、`ui/ToolPluginPage.kt`、`ui/MainScreen.kt`；单测 `app/src/test/java/com/zenlink/app/tools/ToolPluginPolicyTest.kt`；独立插件源与安装包 `D:\code\ZenLink Plugins\sources\`、`D:\code\ZenLink Plugins\*.zltool`、`index.json`（App 内不再内置任何插件包）
@@ -15,8 +15,8 @@
 - App **不再内置任何插件包**：从 APK 移除 `assets/tools/` 与 `assets/zltool/`；插件源与 `.zltool` 独立存放在 `D:\code\ZenLink Plugins\`（0.23.69 新增 6 个后共 31 个）。
 - 升级自旧版时 `ToolInstaller.cleanupLegacyBundled()` 清理 `filesDir/tool_plugins/` 下 `.origin=bundled` 的旧内置插件目录；App 首次打开插件页为空，由用户按需安装。
 - 安装入口新增**在线安装**：`PluginMarket` 从 Gitee `plugins/index.json` 拉取列表（失败回退 GitHub），下载 `.zltool` 后校验 `size` 与 `sha256`，再走 `ToolInstaller.installBytes()` 的完整包校验与原子安装；同时保留本地文件导入。
-- 所有已安装插件均可卸载；不再区分内置/侧载权限；manifest 声明 `location` 仍需安装后弹窗授权。
-- 宿主桥新增受控文件能力：`saveFile(name, base64)`、`listFiles()`、`readFile(name)`，统一限定在 `ZenLink/Plugins/` 目录（5 MB 写入上限 / 1 MB 读取上限 / 单层安全文件名），插件不得自行访问其他路径。
+- 所有已安装插件均可卸载；manifest 声明 `location`、`file_read`、`file_write` 或 `network` 时，安装/更新后弹窗逐项授权，插件卡片显示权限状态并提供「权限」入口查看与撤销；卸载清理全部授权。
+- 宿主桥受控文件能力：`saveFile(name, base64)`、`listFiles()`、`readFile(name)`，统一限定在 `ZenLink/Plugins/` 目录（5 MB 写入上限 / 1 MB 读取上限 / 单层安全文件名）；`saveFile` 需 `file_write` 授权，`listFiles`/`readFile` 需 `file_read` 授权，且仍受 App 系统共享存储访问权限约束。
 - 文件存储规范：共享存储只允许根目录 `ZenLink/`，固定子目录 `Photos/Videos/Exports/Recipes/Plugins/QRCode/Logs`，详见 [file-storage.md](file-storage.md)。
 - 第三方/AI 独立开发规范见 [plugin-development-guide.md](plugin-development-guide.md)。
 
@@ -35,8 +35,14 @@
 核心约定（与 [tool-plugin-catalog.md](tool-plugin-catalog.md) 一致）：
 
 - **v1 插件不访问 PTP、不读写相机参数、不依赖相机连接**，未连相机也能用。
-- 宿主桥 `ZenLinkHost` 只暴露：上下文（时间 / 主题 / 插件 id / hostApi / 受控的当前定位快照）、插件独立键值存储（带配额与删除/清空）、打开 http/https 外链（限频）、`ZenLink/Plugins/` 下的受控文件保存/列表/读取（v1.3）。
-- v1.1 加固：WebView 只允许加载本插件包资产（其余请求 404）、禁止页面导航、关闭跨源文件访问与混合内容；manifest 校验 id/entry/folder/重复 id/hostApi/minHostVersion；存储限配额并改用哈希 prefs 文件名；渲染进程崩溃/加载失败/控制台日志/旋转状态均有兜底。
+- 宿主桥 `ZenLinkHost` 只暴露：上下文（时间 / 主题 / 插件 id / hostApi / 受控的当前定位快照）、插件独立键值存储（带配额与删除/清空）、打开 http/https 外链（限频）、`ZenLink/Plugins/` 下的受控文件保存/列表/读取（v1.3，v1.4 起按 `file_read`/`file_write` 授权隔离）；v1.5 起增加只读 `getCamera()`，v1.6 起增加文件选择/导出/分享/剪贴板/触感/前台计时，v1.7 起增加 `data_handoff` 单槽标准 JSON 交接。
+- v1.1 加固：WebView 只允许加载本插件包资产（v1.4 起仅在声明并获 `network` 授权时放行外部 HTTPS 请求，其余仍 404）、禁止页面导航、关闭跨源文件访问与混合内容；manifest 校验 id/entry/folder/重复 id/hostApi/minHostVersion；存储限配额并改用哈希 prefs 文件名；渲染进程崩溃/加载失败/控制台日志/旋转状态均有兜底。
+- v1.4（2026-12-20）：落地四类可选权限 `location`、`file_read`、`file_write`、`network`；`ToolInstallStore` 按插件 × 权限持久化授权，安装/更新弹窗可逐项勾选，插件卡片可查看/撤销；宿主桥按授权拒绝文件读写，WebView 仅在 `network` 授权下放行外部 HTTPS，虚拟源 `zenlink.local` 永不放行到外网。
+- v1.5（2026-12-20）：新增可选权限 `camera_read` 与只读桥方法 `getCamera()`，返回当前连接状态、机型/镜头/焦距、曝光参数、电量与存储卡剩余快照（`PluginCameraStatus.toJson`）；由 MainScreen 的 `wifiState` / `exposure` / `movieMode` / 蓝牙链路快照组合，宿主不发送额外 PTP 命令、不提供任何写入接口。
+- v1.6（2026-12-20）：新增系统能力桥：`pickFile`（系统文档选择器，异步事件 `zenlink:file-picked`）、`exportFile`（SAF 保存到用户指定位置，事件 `zenlink:file-exported`）、`shareText` / `shareFile`（FileProvider 缓存 `cache/exports/plugins/<id>/` 临时授权）、`copyText`（只写剪贴板）、`vibrate`（WebView 轻触感，无 VIBRATE 权限）、`startTimer` / `cancelTimer`（前台 Handler 计时器，事件 `zenlink:timer`，页面/桥销毁时自动清理）；文件传输上限 8 MB，全部无需额外 manifest 权限。
+- v1.7（2026-12-20）：新增可选权限 `data_handoff` 与宿主单槽交接区：`handoffPublish` / `handoffPeek` / `handoffConsume` / `handoffClear`；只接受标准 JSON 对象（≤256 KB），宿主自动附加 `senderId` / `storedAt`，超过 7 天自动清理；全局单槽但仅存放用户主动交接的数据，不暴露其他插件私有存储/文件；配套官方 SDK `ZL.exchange`（`zenlink.exchange/1` 标准信封）与 `workflow` 工作流模板。
+- v1.8（2026-12-20）：市场治理与生态：`manifest.json` 增加可选 `author` / `authorUrl` / `license` / `sourceUrl`；`zltool_pack.py` 输出格式 2 的 `index.json`（附带 `permissions` / `author` / `authorUrl` / `license` / `sourceUrl` / `files`）；[PluginMarket.kt] 解析治理字段并在列表展示权限标签，[ToolsPage.kt] 详情弹窗展示作者/许可证/权限说明/SHA-256 指纹，支持本机评分（`zenlink_plugin_ratings`）与 GitHub Issue 预填举报链接（`PluginGovernancePolicy`）；安装时在线包与本地包都在 `zenlink_tool_meta` 记录 SHA-256 与来源（`market`/`local`），卸载时清理。
+- v1.9（2026-12-20）：发布前优化：在线安装 fail-closed（索引必须带合法 SHA-256 与正数大小，异常条目禁用安装并在详情提示）；索引缓存到 `filesDir/plugin_market/index.json`，Gitee/GitHub 均失败时回退离线缓存并显示索引更新时间，支持手动刷新；更新新增权限在弹窗单独标明，新 manifest 移除的旧授权自动清理；详情增加 `releaseNotes` 更新说明与 GitHub Issue 评价反馈入口；新增官方工作流插件 `shootcheck`（GEN-08）；SDK 新增 `preview.py --mock-host`、`validate.py`、`zenlink-sdk.d.ts` 与 `tools/verify_workspace.py`。
 - v1.2：`.zltool` 安装路径已实施（zip 导入、大小/文件数/压缩比/路径白名单、原子替换、卸载清理存储、定位授权弹窗）；WebView 改用虚拟 https 源 `https://zenlink.local/tools/<folder>/...`，`allowFileAccess=false`。
 - v1.3：**App 移除全部内置插件包**；`ToolInstaller.syncBundled` 删除，改为 `cleanupLegacyBundled` 清理旧内置目录；新增 `PluginMarket` 在线安装（Gitee 首选 / GitHub 备用、索引与 SHA-256/大小校验）与 `ZenLinkHost.saveFile/listFiles/readFile`（仅限 `ZenLink/Plugins/`）。
 - 已落地 **25 个纯离线插件**：首批 4 个 + 第二批 16 个 + 第三批 5 个（AST-02、GEN-03、POR-02、VID-02、BIRD-02）。
@@ -82,7 +88,12 @@ WebView 加载地址改为虚拟源 `https://zenlink.local/tools/<folder>/<entry
 | `entry` | string | 否 | `index.html` | 入口文件相对名；必须匹配 `^[A-Za-z0-9_][A-Za-z0-9._-]{0,127}$` 且不含 `..`、`/`、`\`、绝对路径 |
 | `hostApi` | int | 否 | `1` | 插件期望的宿主桥 API 版本；当前仅支持 `1`，其它值拒绝加载 |
 | `minHostVersion` | string | 否 | `""` | 最低宿主版本（如 `0.23.66`）；按数字段比较，高于当前 `BuildConfig.VERSION_NAME` 或格式非法则拒绝加载并记日志 |
-| `permissions` | string[] | 否 | `[]` | 权限声明；当前支持 `location`（内置/内置包默认允许定位；侧载包必须声明且经安装时用户授权弹窗允许，授权状态存 `zenlink_tool_grants`） |
+| `permissions` | string[] | 否 | `[]` | 权限声明；支持 `location`（只读定位快照）、`file_read`（列出/读取 `ZenLink/Plugins/`）、`file_write`（保存到 `ZenLink/Plugins/`）、`network`（外部 HTTPS 数据请求）、`camera_read`（只读相机状态快照）、`data_handoff`（用户主动触发的单槽标准 JSON 交接）；侧载包需声明并获用户授权，授权状态存 `zenlink_tool_grants`（按 `permission:pluginId` 键） |
+| `author` | string | 否 | `""` | 作者/发布者名称（≤48 字符），显示在插件详情；在线索引缺省为 `ZenLink` |
+| `authorUrl` | string | 否 | `""` | 作者主页，仅接受外部 HTTPS，否则忽略 |
+| `license` | string | 否 | `""` | 许可证名称（≤32 字符），如 `MIT`；在线索引缺省为 `MIT` |
+| `sourceUrl` | string | 否 | `""` | 项目/源码主页，仅接受外部 HTTPS，否则忽略 |
+| `releaseNotes` | string | 否 | `""` | 当前版本更新说明（≤800 字符），展示在插件详情弹窗；打包时写入在线索引 |
 
 校验规则（`ToolManifestPolicy`，纯 Kotlin 可单测）：
 
@@ -130,14 +141,27 @@ WebView 加载地址改为虚拟源 `https://zenlink.local/tools/<folder>/<entry
 | 方法 | 返回 | 说明 |
 | --- | --- | --- |
 | `getContext(): string` | JSON 字符串 | `{"now": 毫秒时间戳, "theme": "dark", "hostApi": 1, "pluginId": "...", "location": null \| {lat, lon, alt, accuracy, provider, timeMs}}`；仅当插件允许定位（内置/内置包，或侧载包声明 `permissions:["location"]` 且安装时用户授权）且 `GpsStatus.hasFix` 时返回定位对象，只读 |
+| `getCamera(): string` | JSON 字符串 | 需 `camera_read` 授权；返回 `PluginCameraStatus.toJson()`：`granted/connected/wifiConnected/bleConnected/cameraName/manufacturer/model/firmware/batteryPercent/lensModel/lensSpec/focalLengthMm/movieMode/shootingMode/aperture/apertureLabel/shutterSeconds/shutterLabel/iso/isoLabel/exposureCompensationEV/exposureCompensationLabel/storageFreeShots/storageFreeBytes/storageCapacityBytes/storages`；未授权返回 `{"granted":false,"connected":false,...}`，只读快照 |
 | `storageGet(key): string \| null` | 字符串或 `null` | 读取插件独立键值；非法 key 返回 `null` |
 | `storageSet(key, value): boolean` | 是否接受 | 校验 key ≤64 字符、value UTF-8 ≤4KB、总键数 ≤64、总大小 ≤64KB；超限/非法忽略并记 AppLog，返回 `false`；`apply()` 异步落盘 |
 | `storageRemove(key): boolean` | 是否存在并删除 | 删除单键；非法 key 或不存在返回 `false` |
 | `storageClear()` | 无 | 清空当前插件全部键值 |
 | `openExternal(url): boolean` | 是否接受 | 仅接受带 host 的 `http`/`https`；其它 scheme/空 host 忽略；800ms 内最多触发一次（防刷 Intent）；通过主线程 `ACTION_VIEW` 打开系统浏览器 |
-| `saveFile(name, base64): string \| null` | 相对路径或 `null` | 写入 `ZenLink/Plugins/<name>`（重名自动编号），单次 ≤5 MB；无权限/非法文件名/超限返回 `null` |
-| `listFiles(): string` | JSON 数组 | 列出 `ZenLink/Plugins/` 下文件名 |
-| `readFile(name): string \| null` | Base64 或 `null` | 读取 `ZenLink/Plugins/<name>`，单文件 ≤1 MB |
+| `saveFile(name, base64): string \| null` | 相对路径或 `null` | 需 `file_write` 授权；写入 `ZenLink/Plugins/<name>`（重名自动编号），单次 ≤5 MB；未授权/非法文件名/超限返回 `null` |
+| `listFiles(): string` | JSON 数组 | 需 `file_read` 授权；列出 `ZenLink/Plugins/` 下文件名，未授权返回 `[]` |
+| `readFile(name): string \| null` | Base64 或 `null` | 需 `file_read` 授权；读取 `ZenLink/Plugins/<name>`，单文件 ≤1 MB，未授权返回 `null` |
+| `pickFile(optionsJson?): string \| null` | 请求 id 或 `null` | 打开系统文档选择器；`options` 支持 `accept`（最多 5 个 MIME）与 `maxBytes`（默认/上限 8 MB）；选中后 `window` 收到自定义事件 `zenlink:file-picked`，detail 为 `{requestId, cancelled, name, mime, size, base64?, error?}`；无需 `file_read` |
+| `exportFile(name, base64, mime?): string \| null` | 请求 id 或 `null` | 打开 SAF「保存到」界面（`ACTION_CREATE_DOCUMENT`），写入后派发 `zenlink:file-exported`：`{requestId, name, saved, cancelled, size?, error?}`；内容 ≤8 MB |
+| `shareText(text, title?): boolean` | 是否已拉起 | 非空文本 ≤200,000 字符，打开系统分享面板 |
+| `shareFile(name, base64, mime?, title?): boolean` | 是否已拉起 | 文件 ≤8 MB，写入 `cacheDir/exports/plugins/<pluginId>/` 并通过 FileProvider 临时授权，打开系统分享面板 |
+| `copyText(text): boolean` | 是否已发起 | 写入系统剪贴板（≤200,000 字符）；只写不读 |
+| `vibrate(kind?): boolean` | 是否已请求 | `light`/`medium`/`strong` 轻触感反馈，经 WebView `performHapticFeedback`，无 VIBRATE 权限 |
+| `startTimer(id, durationMs): boolean` | 是否已启动 | 前台计时器；`id` 1–64 位字母数字 `_-.`，`durationMs` 100 ms–24 h；同 id 覆盖；到点派发 `zenlink:timer`：`{id, durationMs, firedAt}` |
+| `cancelTimer(id): boolean` | 是否存在并取消 | 取消指定前台计时器；`dispose()` 时清理全部计时器 |
+| `handoffPublish(payloadJson): boolean` | 是否已写入 | 需 `data_handoff` 授权；只接受 JSON 对象字符串且 ≤256 KB（262,144 字符）；宿主包成 `{senderId, storedAt, payload}` 写入全局单槽 prefs `zenlink_tool_handoff` |
+| `handoffPeek(): string \| null` | 包装 JSON 或 `null` | 需 `data_handoff` 授权；返回当前交接数据但不消费；为空、格式非法或超过 7 天返回 `null`（过期项自动清理） |
+| `handoffConsume(): string \| null` | 包装 JSON 或 `null` | 需 `data_handoff` 授权；返回并清空当前交接数据 |
+| `handoffClear(): boolean` | 是否已清空 | 需 `data_handoff` 授权；清空交接区 |
 
 存储隔离与迁移：`ToolHostBridge` 为每个插件建独立 SharedPreferences 文件 `zenlink_tool_<sha256(id) 前 16 字节 hex>`（避免旧方案 `replace('.', '_')` 让 `a.b` 与 `a_b` 冲突）。首次打开若新文件为空，会把旧文件名 `zenlink_tool_<id 点换下划线>` 中的合法键值按配额一次性迁移并清空旧文件，保留首批插件既有设置。
 
@@ -145,10 +169,12 @@ WebView 加载地址改为虚拟源 `https://zenlink.local/tools/<folder>/<entry
 
 ### 4.1 明确不提供的能力（v1 边界）
 
-- 任何 PTP / 相机控制 / 相机属性读写（包括曝光、快门、取景、快门释放）。
+- 任何 PTP / 相机控制 / 相机属性写入（包括曝光、快门、取景、快门释放）；`getCamera()` 仅提供只读状态快照。
 - 定位写入或后台定位；只给 `getContext()` 里受控的当前快照。
-- 除 `ZenLink/Plugins/` 受控保存/列表/读取外的文件系统读写、系统相册、通知、剪贴板、设备标识。
-- 宿主代理网络请求；WebView 层已硬隔离，离线插件也无法联网。
+- 除 `ZenLink/Plugins/` 受控保存/列表/读取与用户经 `pickFile` / `exportFile` 明确选择的单文件外，不能访问任意文件系统；不提供相册直写、通知、剪贴板读取、设备标识。
+- 后台计时器/精确闹钟/后台唤醒：`startTimer` 仅在插件页打开期间有效，页面销毁自动清理。
+- 未声明或未授权 `network` 时的任何外部网络请求；即使授权也仅允许外部 HTTPS，不提供宿主代理或域名白名单（CORS 仍由目标服务决定），虚拟源 `zenlink.local` 永不放行到网络。
+- 没有跨插件自动调用、后台同步或读取其他插件私有存储/文件的接口；`data_handoff` 仅开放用户主动发布/消费的单槽标准 JSON 数据，未授权时返回 `false`/`null`。
 
 ### 4.2 页面内调用示例
 
@@ -243,7 +269,7 @@ host && host.openExternal('https://example.com');
 - **真机 WebView 走查**：v1 首批 4 个插件已于 2026-12-17 在 vivo V2324A 通过；v1.2（2026-12-18，vivo 真机、不连相机）已走查工具页 25 个内置包加载与标签、BIRD-02（地图下钻/日历/地区统计/鸟种地图）、AST-02、VID-02 渲染、`.zltool` 导入→安装→卸载链路；仍待补测：v1.1 请求拦截/外链限频/存储配额/渲染崩溃错误页/旋转恢复、第二批 16 个与第三批 framing/bokeh/videobitrate 等页面逐项交互与横竖屏布局、打印刻度条、CSV 复制。
 - **虚拟源替代 WebViewAssetLoader**：v1.2 已不再用 `file:///android_asset`，统一改 `https://zenlink.local/tools/<folder>/...` + `shouldInterceptRequest` 白名单，`allowFileAccess=false`；无需引入 `WebViewAssetLoader`。
 - **主题固定深色**：`ToolPluginPage` 传 `darkTheme = true` 且外壳固定 `ForceDarkTheme`；`getContext().theme` 仍恒为 `"dark"`；若支持浅色需外壳与 25 个插件 CSS 一起改。
-- **侧载权限弹窗已做**：安装时对声明 `permissions:["location"]` 的侧载包弹窗授权，`ToolInstallStore` 持久化，卸载清除；未授权则定位返回 null。
+- **侧载权限弹窗已做**：安装/更新时对声明 `location`、`file_read`、`file_write`、`network`、`camera_read`、`data_handoff` 的插件弹出勾选清单，`ToolInstallStore` 按插件 × 权限持久化，插件卡片显示状态并可点「权限」管理/撤销，卸载清除；未授权时定位返回 null、文件桥返回 `null`/`[]`、外部请求被拦截、`getCamera()` 返回 `granted:false`、交接区方法返回 `false`/`null`。
 - **内容时效与估算口径**：AST-04 年历包固定覆盖 2026–2027；BIRD-02 为 2026-12 数据快照，离线分布仅 60 种常见鸟、部分区县统计名不匹配显示暂无统计；AST-04 行星合月与 BIRD-01 潮汐为估算级；VID-05 规格随固件/新机型人工维护；POR-07 证件规格以受理机构最新要求为准。
 - **`.zltool` 限制**：未做签名校验；侧载不可覆盖内置 id；内置包不可卸载；包大小/文件数/压缩比/路径白名单由 `ToolPackagePolicy` 强校验。
 - **其他机型/内核覆盖不足**：除 vivo V2324A 外需补测 API 26 低端机与不同 Android System WebView 版本，验证输入法遮挡、长按选择、返回手势与打印。
