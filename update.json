@@ -1,14 +1,14 @@
 {
-  "version": "0.23.69",
-  "tag": "v0.23.69",
-  "notes": "- 外观设置新增 4 组选项：强调色（经典黄 / 星蓝 / 珊瑚橙 / 森绿 / 紫罗兰）、字体大小（标准 / 稍大 / 大号）、列表密度（标准 / 紧凑）与高对比度文字，选择后立即生效并持久保存\n- 插件新增 6 个实用工具：星轨拍摄计算器、像素与打印尺寸、曝光等效换算、存储卡可拍张数、色温校正与滤镜换算、时间码与帧数换算\n- 在线插件库更新至 31 个插件，可在插件页「在线安装」中直接安装或更新\n- 清理旧版本遗留的无用代码与过时引用，优化反馈提交时的资源读取，提升启动与页面响应表现",
-  "apkName": "ZenLink-0.23.69.apk",
-  "sizeBytes": 12106906,
-  "sha256": "3db4880ccbcdd5431395d3c0d53d8cd39fd8512d812640da0e075ff3a2636530",
+  "version": "0.23.70",
+  "tag": "v0.23.70",
+  "notes": "- 修复设置-检查更新中的蒲公英下载通道链接，更新为 https://www.pgyer.com/ZenLink\n- 在线插件安装新增「一键安装」，可批量安装或更新全部未安装及旧版本插件，并在按钮上显示安装进度\n- 插件-安装与说明中的「安装说明」「关于插件」卡片改为默认折叠，点击后展开查看\n- 统一清理旧版本遗留的包名与内部标识，首次升级自动迁移已有设置、授权、定位与回传记录，不影响现有数据",
+  "apkName": "ZenLink-0.23.70.apk",
+  "sizeBytes": 12108502,
+  "sha256": "56675d76d3315de7c32533344fc11684d8ab50921b68ec49a825fdcd0233b376",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.69/ZenLink-0.23.69.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.69/ZenLink-0.23.69.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.70/ZenLink-0.23.70.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.70/ZenLink-0.23.70.apk"
   ],
-  "backupUrl": "https://www.pgyer.com/zenlink-android-h",
-  "generatedAt": "2026-12-20T02:37:06+08:00"
+  "backupUrl": "https://www.pgyer.com/ZenLink",
+  "generatedAt": "2026-12-20T08:55:04+08:00"
 }
