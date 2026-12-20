@@ -1,14 +1,14 @@
 {
-  "version": "0.23.71",
-  "tag": "v0.23.71",
-  "notes": "- 插件权限更完整：定位、文件读写、网络请求、只读相机状态与插件数据交接均需在安装或更新时逐项确认，更新新增权限会单独提示，已移除的旧权限会自动清理；插件卡片可随时管理或撤销权限\n- 插件新增文件选择、保存导出、分享、剪贴板、轻触感与前台计时器等系统能力，并开放只读相机状态与插件数据交接（标准 JSON），插件之间可主动交接拍摄计划等数据\n- 官方插件 SDK 新增统一组件样式、浏览器预览 Mock 宿主、单插件校验工具、TypeScript 类型声明与四套模板；在线插件库新增「拍摄前检查工作流」插件\n- 在线插件市场新增权限标签、作者/许可证/更新说明、SHA-256 指纹与安装来源记录；支持本机评分、评价反馈与举报插件；索引支持离线缓存，缺少有效大小或 SHA-256 的条目禁止安装",
-  "apkName": "ZenLink-0.23.71.apk",
+  "version": "0.23.72",
+  "tag": "v0.23.72",
+  "notes": "- 插件卡片更清爽：去掉多余的「离线可用」「已安装」标签，只保留版本号，并调整插件详情页底部按钮位置\n- 插件介绍与提醒文字全面优化：改用简洁易懂的日常表达，不再出现开发术语或实现说明\n- 12 款计算插件新增可视化图表：ND 长曝光、景深、曝光等效、存储卡容量、打印尺寸、星轨、背景虚化、构图视野、闪光输出、星空堆栈、视频码率与延时拍摄，变化趋势一目了然\n- 全部插件补充更新说明并提升版本；修复插件提示遮挡交接结果的问题",
+  "apkName": "ZenLink-0.23.72.apk",
   "sizeBytes": 12141270,
-  "sha256": "b4197adc3ac3734a248bdb07ada7d6a9607b4cba638c38771384b256633825a1",
+  "sha256": "44a5e8ec9cec2969ad7ccb3f7b93edfde9e211d1ac149d573b3ab5a045b73300",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.71/ZenLink-0.23.71.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.71/ZenLink-0.23.71.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.72/ZenLink-0.23.72.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.72/ZenLink-0.23.72.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-20T10:42:14+08:00"
+  "generatedAt": "2026-12-20T12:00:26+08:00"
 }
