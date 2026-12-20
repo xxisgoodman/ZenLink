@@ -104,7 +104,7 @@
 
 ### 插件中心
 
-- App **不再内置插件包**；31 个离线拍摄辅助插件（天文与星空、人像、视频、风光与通用计算、观鸟与自然五类）全部独立打包为 `.zltool` 安装包，由用户按需安装；0.23.69 新增星轨拍摄计算器、像素与打印尺寸、曝光等效换算、存储卡可拍张数、色温校正与滤镜换算、时间码与帧数换算 6 个插件
+- App **不再内置插件包**；32 个离线拍摄辅助插件（天文与星空、人像、视频、风光与通用计算、观鸟与自然五类）全部独立打包为 `.zltool` 安装包，由用户按需安装；0.23.69 新增星轨拍摄计算器、像素与打印尺寸、曝光等效换算、存储卡可拍张数、色温校正与滤镜换算、时间码与帧数换算 6 个插件
 - 插件页右上角安装入口以 **从文件安装** 置顶，**在线安装** 默认折叠（从 Gitee 仓库 `plugins/index.json` 读取列表并下载 `.zltool`，Gitee 不可用时自动回退 GitHub），展开后才加载在线列表；两种方式均带版本/大小/SHA-256 校验与定位授权弹窗
 - 所有已安装插件都可以卸载并清理本地存储；插件需要保存或导入文件时统一使用 `ZenLink/Plugins/` 目录
 - 插件运行在隔离 WebView 中：只加载本插件包资产、禁止页面导航与外联、按权限提供定位并带存储配额，不读写相机参数，未连接相机也能用
@@ -288,7 +288,7 @@ App 不再内置任何插件包。插件源码与独立安装包放在仓库外�
 | --- | --- |
 | [docs/tech/README.md](docs/tech/README.md) | **技术资料库总索引**：分类规范、快速查找、旧路径映射、新增文档规范 |
 | [gps-transport-options.md](docs/tech/01-design/gps-transport-options.md) | **GPS 位置传输方案全分析**：理论约束、误差模型与决策建议 |
-| [tool-plugin-catalog.md](docs/tech/01-design/tool-plugin-catalog.md) | **拍摄工具插件清单**：插件规划、分类与落地状态（已落地 31 个） |
+| [tool-plugin-catalog.md](docs/tech/01-design/tool-plugin-catalog.md) | **拍摄工具插件清单**：插件规划、分类与落地状态（已落地 32 个） |
 | [tool-plugin-host.md](docs/tech/01-design/tool-plugin-host.md) | **插件宿主规范 v1.3**：独立 `.zltool` 安装包、在线/本地安装、虚拟源与桥 API/配额、文件默认 `ZenLink/Plugins/`、WebView 安全边界 |
 | [plugin-development-guide.md](docs/tech/01-design/plugin-development-guide.md) | **ZenLink 插件开发规范（第三方/AI 独立开发版）**：manifest、宿主桥 API、文件规范、模板、打包、测试与在线索引 |
 | [file-storage.md](docs/tech/01-design/file-storage.md) | **文件存储与 ZenLink 目录规范**：根目录 `ZenLink/`、固定子目录、权限模型与插件文件默认目录 |
