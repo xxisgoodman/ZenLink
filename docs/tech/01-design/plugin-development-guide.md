@@ -61,16 +61,18 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 
 ### 3.2 文件与大小限制
 
-| 限制 | 数值 |
-| --- | --- |
-| zip 压缩包大小 | ≤ 16 MB |
-| 解压后总大小 | ≤ 32 MB |
-| 单个文件大小 | ≤ 16 MB |
-| 文件数量 | ≤ 160 个 |
-| 压缩比 | 解压总大小 ≤ 压缩大小 × 200 |
-| 路径深度 | 最多 3 层（例如 `data/sub/a.json`） |
-| 允许的扩展名 | `html htm css js json txt csv md svg png jpg jpeg webp gif ico woff woff2 ttf otf` |
-| 文件名/目录名 | 每段匹配 `^[A-Za-z0-9_][A-Za-z0-9._-]{0,63}$`，不能以 `.` 开头、不能含 `..`、不能有空格或中文 |
+| 限制 | 普通插件（默认） | 大资源插件（`"sizeTier": "large"`） |
+| --- | --- | --- |
+| zip 压缩包大小 | ≤ 16 MB | ≤ 64 MB |
+| 解压后总大小 | ≤ 32 MB | ≤ 256 MB |
+| 单个文件大小 | ≤ 16 MB | ≤ 32 MB |
+| 文件数量 | ≤ 160 个 | ≤ 1000 个 |
+| 压缩比 | 解压总大小 ≤ 压缩大小 × 200 | 解压总大小 ≤ 压缩大小 × 200 |
+| 路径深度 | 最多 3 层（例如 `data/sub/a.json`） | 同左 |
+| 允许的扩展名 | `html htm css js json txt csv md svg png jpg jpeg webp gif ico woff woff2 ttf otf` | 同左 |
+| 文件名/目录名 | 每段匹配 `^[A-Za-z0-9_][A-Za-z0-9._-]{0,63}$`，不能以 `.` 开头、不能含 `..`、不能有空格或中文 | 同左 |
+
+含大量图片或数据的插件可在 manifest 声明 `"sizeTier": "large"` 使用大资源上限；安装器会流式下载与解压、继续校验 SHA-256 和压缩比，并在在线安装前提示「安装包约 XX MB / 安装后占用约 XX MB」由用户确认。图片建议使用 96×96 图标、WebP 压缩图与独立 `assets/img/` 文件，避免 base64 内嵌。打包时 `zltool_pack.py` 会输出体积报告并提示接近上限、未使用 WebP 的大图或 base64 图片。
 
 入口 `entry` 规则：默认 `index.html`，只允许**包内单层文件名**（例如 `main.html`），不能带子目录、斜杠、`..`、空格。
 
@@ -112,7 +114,9 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 | `tagline` | string | 建议 | 空 | 卡片一句话简介，建议 ≤ 36 个汉字 |
 | `description` | string | 可选 | 空 | 更长介绍，用于在线索引与详情 |
 | `order` | int | 可选 | `100` | 排序权重，越小越靠前；同权重按 `code` 排序 |
-| `iconKey` | string | 可选 | `tool` | 图标键：`moon` / `exposure` / `portrait` / `video` / `tool`（其他值会回退 `tool`） |
+| `iconKey` | string | 可选 | `tool` | 图标键：推荐填写插件目录名（如 `ndcalc` / `moonphase` / `birdwatch` / `timelapse`）；宿主会按插件编号或图标键匹配，兼容旧值 `moon` / `exposure` / `portrait` / `video` / `tool`，未知值回退 `tool` |
+| `icon` | string | 可选 | 空 | 插件包内自带图标路径，如 `assets/icon.png`；仅支持 PNG / WebP / JPEG，建议 96×96 透明底、≤512 KB；SVG 请在打包前转成 PNG。提供且可解码时优先显示插件自带图标，否则回退 `iconKey` 图标 |
+| `sizeTier` | string | 可选 | `normal` | 体积档位：`normal`（默认普通上限）或 `large`（大资源上限，压缩包 ≤64 MB、解压后 ≤256 MB、单文件 ≤32 MB、最多 1000 个文件）；`large` 插件在线安装前会提示下载与安装后占用大小并需单独确认 |
 | `offline` | boolean | 可选 | `true` | 插件为纯离线时保持 `true`，顶栏显示「离线」 |
 | `entry` | string | 可选 | `index.html` | 入口文件名，规则见 §3.2 |
 | `hostApi` | int | 可选 | `1` | 必须为 `1` |
