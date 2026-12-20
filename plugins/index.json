@@ -7,7 +7,7 @@
     {
       "id": "com.zenlink.tool.moonphase",
       "name": "月相与银河窗口",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "code": "AST-01",
       "category": "天文与星空",
       "tagline": "月相、月出月落、银河核心可见时段与无月窗口",
@@ -23,13 +23,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：长说明与参考表默认折叠，页面更紧凑。",
+      "releaseNotes": "月相日历组件补充每日照明度数据，用于看板自定义月相图标日历图。",
       "files": 10,
       "file": "moonphase.zltool",
-      "size": 329916,
-      "totalBytes": 741124,
+      "size": 328764,
+      "totalBytes": 740096,
       "sizeTier": "normal",
-      "sha256": "dd9335b431bd73538fbe0d61323e22ce72546a716497d79bda462c1924ca958c"
+      "sha256": "b2cbe8273db0df9714c698784af5cade809e9e859f1c6350ac0b27cd6d7b26b7"
     },
     {
       "id": "com.zenlink.tool.ndcalc",
