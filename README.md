@@ -139,7 +139,7 @@
 
 - **推荐渠道（Gitee，首选）**：[`zenlink/zenlink` Releases](https://gitee.com/zenlink/zenlink/releases/latest)
 - **备用渠道（GitHub）**：[`xxisgoodman/ZenLink` Releases](https://github.com/xxisgoodman/ZenLink/releases/latest)
-- **蒲公英下载通道**：[直接下载安装包](https://www.pgyer.com/zenlink)
+- **蒲公英下载通道**：[直接下载安装包](https://www.pgyer.com/ZenLink)
 - App 内「设置 → 关于 → 检查更新」也会按 **Gitee 首选 → GitHub 备用** 自动检查并提示下载
 
 系统要求 Android 8.0（API 26）及以上。安装包使用同一张正式证书签名，可直接覆盖旧版本升级；若曾装过不同签名的包，需卸载重装。部分国产系统（如 vivo）安装时会弹出备案/安全提示，勾选确认项后选择「继续安装」即可。
@@ -215,7 +215,7 @@ App 内置更新检测：每天第一次启动时自动检查一次更新清单�
 
 ### 更新日志规范
 
-更新日志的唯一来源是 [`ui/Sheets.kt`](android/app/src/main/java/com/nikonremote/app/ui/Sheets.kt) 的 `Releases` 列表，App 内「更新日志」页、公开仓库的 `CHANGELOG.md`、Release 说明与 `update.json.notes` 都由它生成。写作约束：
+更新日志的唯一来源是 [`ui/Sheets.kt`](android/app/src/main/java/com/zenlink/app/ui/Sheets.kt) 的 `Releases` 列表，App 内「更新日志」页、公开仓库的 `CHANGELOG.md`、Release 说明与 `update.json.notes` 都由它生成。写作约束：
 
 - 只写**面向用户、对用户有价值**的改动：新功能、体验改进、重要修复
 - 不写废话、小改动、无意义内容和内部实现细节（协议属性码、类名、文件名、根因、单测数量等），不带 AI 腔和营销空话
@@ -247,7 +247,7 @@ py -3.10 tools/release/ship.py
 ## 项目结构
 
 ```
-android/app/src/main/java/com/nikonremote/app/
+android/app/src/main/java/com/zenlink/app/
 ├── ble/                    蓝牙通道
 │   ├── NikonBle.kt         GATT 服务与特征值 UUID
 │   ├── CameraBleManager.kt GATT 封装（串行写队列、分阶段释放）
@@ -327,6 +327,10 @@ App 不再内置任何插件包。插件源码与独立安装包放在仓库外�
 
 - [hurui200320/nsg](https://github.com/hurui200320/nsg) — 尼康 smart-device 蓝牙协议的安卓完整实现
 - [gkoh/furble](https://github.com/gkoh/furble) — 原始逆向成果，盐值表与哈希构造的来源
+- [4647luo/lianjing](https://github.com/4647luo/lianjing) — Wi-Fi / PTP 相机控制
+- [Wan-1230/N-link](https://github.com/Wan-1230/N-link) — 三通道架构与稳定性设计
+- [lejlm233/NicoLink](https://github.com/lejlm233/NicoLink) — 取景入口序列与 AP / STA 双模式实测记录
+- [libgphoto2](https://github.com/gphoto/libgphoto2) — `ptp.h` / `ptpip.c`，几乎所有操作码的出处
 
 第三方代码只作参考，**不随本仓库分发**（见 `.gitignore` 的 `ref/`）。
 
