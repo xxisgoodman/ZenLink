@@ -839,7 +839,7 @@
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -857,13 +857,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "机位卡片改为紧凑横向布局，首屏占用更小；机位详情、编辑与地图页隐藏顶部大横幅并收紧间距，同屏可看到更多机位和拍摄参考，并修正统计栏存储数值显示不全的问题。",
+      "releaseNotes": "机位详情中的「机位截图」更名为「机位实拍」，折叠展开逻辑与原有照片显示保持不变。",
       "files": 8,
       "file": "shotspot.zltool",
-      "size": 813675,
-      "totalBytes": 2073526,
+      "size": 813363,
+      "totalBytes": 2073179,
       "sizeTier": "normal",
-      "sha256": "f4b7bb30695fc54664a4a2893a835b424ec20c90986500615ee701068900757c"
+      "sha256": "bfc490b3a8f6946152325fd4472a438b8effdf4cf3132d066ce7536e651b114b"
     }
   ]
 }
