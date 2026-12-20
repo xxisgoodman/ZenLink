@@ -3,7 +3,7 @@
 > 建立日期：2026-12-17　更新日期：2026-12-19　适用版本：0.23.67（versionCode 131）
 > 状态：v1 宿主与首批 4 插件已真机走查（2026-12-17，vivo V2324A）；v1.1 加固 + 第二批 16 插件已编译/单测通过；**v1.2 落地 `.zltool` 安装路径、虚拟源加载、内置包全部转为 `.zltool`，并新增第三批 5 个插件**（共 25 个）。v1.2 新功能已在 vivo 真机走查工具页/导入卸载/BIRD-02/AST-02/VID-02，但未连相机、未逐项走查全部插件　证据等级：代码证据 + 648 项单测 + 部分真机走查
 > 关联文档：[资料库总索引](../README.md)、[tool-plugin-catalog.md](tool-plugin-catalog.md)（插件清单与路线）、[plugin-development-guide.md](plugin-development-guide.md)（第三方/AI 独立开发规范）、[file-storage.md](file-storage.md)（ZenLink 目录规范）、[open-source-gap-analysis.md](open-source-gap-analysis.md)、[roadmap-wifi.md §24.90–§24.92、§24.102](../04-devlog/roadmap-wifi.md)
-> 关联代码：`android/app/src/main/java/com/nikonremote/app/tools/ToolPlugin.kt`、`ToolPolicy.kt`、`ToolPackagePolicy.kt`、`ToolInstaller.kt`、`PluginMarket.kt`、`ToolHostBridge.kt`、`core/ZenLinkFiles.kt`、`ui/ToolsPage.kt`、`ui/ToolPluginPage.kt`、`ui/MainScreen.kt`；单测 `app/src/test/java/com/nikonremote/app/tools/ToolPluginPolicyTest.kt`；独立插件源与安装包 `D:\code\ZenLink Plugins\sources\`、`D:\code\ZenLink Plugins\*.zltool`、`index.json`（App 内不再内置任何插件包）
+> 关联代码：`android/app/src/main/java/com/zenlink/app/tools/ToolPlugin.kt`、`ToolPolicy.kt`、`ToolPackagePolicy.kt`、`ToolInstaller.kt`、`PluginMarket.kt`、`ToolHostBridge.kt`、`core/ZenLinkFiles.kt`、`ui/ToolsPage.kt`、`ui/ToolPluginPage.kt`、`ui/MainScreen.kt`；单测 `app/src/test/java/com/zenlink/app/tools/ToolPluginPolicyTest.kt`；独立插件源与安装包 `D:\code\ZenLink Plugins\sources\`、`D:\code\ZenLink Plugins\*.zltool`、`index.json`（App 内不再内置任何插件包）
 > 真机走查：2026-12-17 vivo V2324A（v1 首批 4 个插件页面与 `ZenLinkHost` 定位/存储桥通过）；2026-12-18 vivo 真机（不连相机）走查工具页 25 个内置包加载、BIRD-02 地图下钻/日历/统计/鸟种、AST-02、VID-02，以及 `.zltool` 导入→安装→卸载链路通过；插件宿主不涉及相机连接
 
 ---
@@ -266,7 +266,7 @@ host && host.openExternal('https://example.com');
 
 - 规划清单：[tool-plugin-catalog.md](tool-plugin-catalog.md)（§7 要求在实施时另写 manifest 与宿主桥接口设计文档，即本文）。
 - 差距背景：[open-source-gap-analysis.md](open-source-gap-analysis.md)、[roadmap-wifi.md §24.89–§24.92](../04-devlog/roadmap-wifi.md)。
-- 关联实现：`tools/ToolPlugin.kt`、`tools/ToolPolicy.kt`、`tools/ToolPackagePolicy.kt`、`tools/ToolInstaller.kt`、`tools/ToolHostBridge.kt`、`ui/ToolsPage.kt`（插件列表搜索/分类 + `PluginInstallPage` 安装与关于）、`ui/ToolPluginPage.kt`、`assets/tools/`（25 个内置工具包源）、`assets/zltool/`（25 个内置安装包）、`dist/zltool/`（分发副本）、`tools/zltool_pack.py`、`app/src/test/java/com/nikonremote/app/tools/ToolPluginPolicyTest.kt`。
+- 关联实现：`tools/ToolPlugin.kt`、`tools/ToolPolicy.kt`、`tools/ToolPackagePolicy.kt`、`tools/ToolInstaller.kt`、`tools/ToolHostBridge.kt`、`ui/ToolsPage.kt`（插件列表搜索/分类 + `PluginInstallPage` 安装与关于）、`ui/ToolPluginPage.kt`、`assets/tools/`（25 个内置工具包源）、`assets/zltool/`（25 个内置安装包）、`dist/zltool/`（分发副本）、`tools/zltool_pack.py`、`app/src/test/java/com/zenlink/app/tools/ToolPluginPolicyTest.kt`。
 
 | 日期 | 变更 |
 | --- | --- |
