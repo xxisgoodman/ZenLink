@@ -2,7 +2,7 @@
   "format": 2,
   "project": "ZenLink",
   "updated": "2026-12-20",
-  "count": 34,
+  "count": 35,
   "plugins": [
     {
       "id": "com.zenlink.tool.moonphase",
@@ -864,6 +864,30 @@
       "totalBytes": 2073179,
       "sizeTier": "normal",
       "sha256": "bfc490b3a8f6946152325fd4472a438b8effdf4cf3132d066ce7536e651b114b"
+    },
+    {
+      "id": "com.zenlink.tool.pclook",
+      "name": "尼康预设对比",
+      "version": "1.0.0",
+      "code": "GEN-10",
+      "category": "风光与通用计算",
+      "tagline": "选尼康优化校准预设，拖动分割线看前后对比",
+      "description": "内置 29 类 139 条尼康优化校准预设（NCP / NP2），选一张照片即可查看近似套用效果；照片中间可拖动分割线对比原图与效果，支持强度调节、收藏与最近使用、导出对比图。",
+      "order": 270,
+      "iconKey": "pclook",
+      "offline": true,
+      "permissions": [],
+      "author": "ZenLink",
+      "authorUrl": "https://github.com/xxisgoodman/ZenLink",
+      "license": "MIT",
+      "sourceUrl": "",
+      "releaseNotes": "首个版本：内置 139 条尼康预设，支持选图、分割线对比、强度调节与效果图导出。",
+      "files": 11,
+      "file": "pclook.zltool",
+      "size": 232236,
+      "totalBytes": 369476,
+      "sizeTier": "normal",
+      "sha256": "d2dd200f289999af0ac613d872b1e9a7ce2e22950659c5f93a1af3a39e981f4c"
     }
   ]
 }
