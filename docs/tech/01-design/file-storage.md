@@ -45,7 +45,7 @@ ZenLink/
 
 ## 4. 实现约定
 
-- 统一入口：`com.nikonremote.app.core.ZenLinkFiles`（`root()`、`dir(name)`、`uniqueFile(dir, name)`、`scan(context, file)`、`uriFor(context, file)`、`relative(name)`）。
+- 统一入口：`com.zenlink.app.core.ZenLinkFiles`（`root()`、`dir(name)`、`uniqueFile(dir, name)`、`scan(context, file)`、`uriFor(context, file)`、`relative(name)`）。
 - 文件删除与扫描同样通过 `ZenLinkFiles` 的目录定位，不再查询 MediaStore 的旧 `DCIM/NikonRemote`、`Download/NikonRemote` 路径。
 - 导出结果文案与帮助文档统一写 `ZenLink/Photos`、`ZenLink/Videos`、`ZenLink/Exports`、`ZenLink/Recipes`、`ZenLink/QRCode`、`ZenLink/Logs`、`ZenLink/Plugins`。
 - 旧版本遗留的 `DCIM/NikonRemote`、`Download/NikonRemote`、`Pictures/ZenLink`、`Movies/ZenLink`、`Download/ZenLink/Recipes` 不再写入；新版本只读取新目录，避免与旧文件混淆。
