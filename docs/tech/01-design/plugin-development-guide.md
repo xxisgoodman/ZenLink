@@ -117,6 +117,7 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 | `iconKey` | string | 可选 | `tool` | 图标键：推荐填写插件目录名（如 `ndcalc` / `moonphase` / `birdwatch` / `timelapse`）；宿主会按插件编号或图标键匹配，兼容旧值 `moon` / `exposure` / `portrait` / `video` / `tool`，未知值回退 `tool` |
 | `icon` | string | 可选 | 空 | 插件包内自带图标路径，如 `assets/icon.png`；仅支持 PNG / WebP / JPEG，建议 96×96 透明底、≤512 KB；SVG 请在打包前转成 PNG。提供且可解码时优先显示插件自带图标，否则回退 `iconKey` 图标 |
 | `sizeTier` | string | 可选 | `normal` | 体积档位：`normal`（默认普通上限）或 `large`（大资源上限，压缩包 ≤64 MB、解压后 ≤256 MB、单文件 ≤32 MB、最多 1000 个文件）；`large` 插件在线安装前会提示下载与安装后占用大小并需单独确认 |
+| `dashboard` | string[] | 可选 | 空 | 允许发布摘要卡片的页面：`workbench`（工作台，拍摄流程/计划）与/或 `board`（看板，数据可视化）；未声明时 `publishCard` 会被拒绝，详见 §6.9 |
 | `offline` | boolean | 可选 | `true` | 插件为纯离线时保持 `true`，顶栏显示「离线」 |
 | `entry` | string | 可选 | `index.html` | 入口文件名，规则见 §3.2 |
 | `hostApi` | int | 可选 | `1` | 必须为 `1` |
@@ -592,7 +593,27 @@ ZL.exchange.clear();                    // 清空交接区
 - 浏览器预览无宿主时 `publish/peek/consume/clear` 返回 `false/null`，导出/导入文件自动降级，页面不报错。
 - 官方工作流模板见 `D:\code\ZenLink Plugins\sdk\templates\workflow`（`create_plugin.py --template workflow`），演示分步流程、检查清单、标准 JSON 导出/导入与宿主交接区。
 
-### 6.9 明确没有的能力
+### 6.9 工作台与看板摘要卡片（可选）
+
+插件可把当前计算结果整理成只读摘要卡片，展示在 App 的「工作台」（拍摄流程：计划、清单、状态）或「看板」（数据可视化：指标、柱状图、时间线）。卡片由 App 统一绘制，不能上传 HTML 或脚本，也不会在看板里嵌入插件页面。
+
+- 在 manifest 声明 `"dashboard": ["workbench"]` 或 `["board"]`（可同时声明两个）；未声明时发布会被拒绝。
+- 推荐使用 SDK：`ZL.cards.publish({ id, surface, kind, title, ... })`，返回 `{ ok, error? }`；浏览器预览时写入 `localStorage`，便于检查内容。底层宿主桥方法为 `ZenLinkHost.publishCard(payloadJson)`。
+- 字段：`id`（插件内唯一，1–40 字符）、`surface`（`workbench` / `board`）、`kind`（`metric` / `plan` / `checklist` / `timeline` / `list` / `bars`）、`title`（必填，≤40 字）、`value`、`unit`、`subtitle`、`note`、`status`（`ok` / `warn` / `alert` / `info`）、`items`（最多 8 项 `{label, value, note}`）、`bars`（最多 8 项 `{label, value}`，值为非负数）、`actionLabel`。
+- 相同 `id` 再次发布会覆盖更新；每个插件最多 8 张卡片；卸载插件或清除插件数据时同步清理其卡片；用户可在工作台 / 看板的「编辑」中隐藏、排序或恢复默认。
+- 在结果渲染完成后调用发布，计算变化时随之更新；不要把卡片当作持久化存储（业务数据仍用 `ZL.storage`）。面向用户的文案保持简短，不出现开发术语；旧版宿主或未声明 `dashboard` 时会忽略发布，插件应继续正常工作。
+- **看板图形小组件（`ZL.widgets.publish` / `surface: "board"`）**：额外传 `size` 与 `viz`，由宿主按 4 列网格绘制，插件只提供图形数据，不传长段文字。可用组合：
+  - `1x1` + `icon`：图标 + 一个短数值；`icon` 可选 `moon / sun / wave / bird / star / bulb / timer / camera / chart`，顶层 `value` 为短字符串或数字。
+  - `2x1 / 2x2 / 4x1` + `stat`：数值卡；顶层 `value`、`unit`，可选 `subtitle`。
+  - `2x2` + `ring`：环形进度；顶层 `value`、`min`、`max`、`unit`。
+  - `4x1 / 4x2` + `scale`：分段刻度条；顶层 `value`、`min`、`max`、`unit`，可选 `subtitle`。
+  - `4x1 / 4x2` + `bars`：柱状图；`data: { labels: [...], values: [...] }`（最多 12 根，标签 ≤8 字），可选 `unit`、`subtitle`。
+  - `4x1 / 4x2` + `line`：折线图；`data: { values: [...] }`（2–64 个点），可选 `unit`。
+  - `4x2` + `timeline`：时间线；`data: { events: [{ date, label, tone }] }`（最多 4 条，`tone` 为 `ok / warn / alert / info`）。
+  - `4x4` + `calendar`：日历/热力图；`data: { month: "2026-12", days: [0..4] }`（按天强度）或 `data: { months: [0..4 × 12] }`（12 个月热度）。
+  - 尺寸与图形不匹配或数据缺失的卡片会被拒绝；每次发布约 1–12 个数据点即可，保持图形优先、文字精简。
+
+### 6.10 明确没有的能力
 
 - 没有相机写入控制：不能触发快门 / 对焦 / 录像，也不能修改任何曝光、白平衡、画质等相机参数；`getCamera()` 仅为只读状态快照。
 - 没有取景、相机内相册/照片回传接口。
