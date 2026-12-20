@@ -1,8 +1,9 @@
 # ZenLink 插件开发规范（第三方 / AI 独立开发版）
 
-> 版本：v1.3（2026-12-19）
+> 版本：v1.9（2026-12-20）
 > 适用宿主：ZenLink Android 0.23.67 及以上，宿主桥 `hostApi = 1`
 > 目标读者：没有任何 App 源码的第三方开发者或 AI 编程工具。本文包含开发一个可安装 `.zltool` 插件所需的全部信息。
+> 默认技术选型：图表使用 [Apache ECharts](https://github.com/apache/echarts)，字体使用 [Maple Font](https://github.com/subframe7536/maple-font)，均需随插件包本地打包。
 
 ---
 
@@ -13,7 +14,7 @@ ZenLink 插件是一个离线运行的单页 Web 应用，打包成 `.zltool`（
 1. **在线安装**：从 ZenLink 的 Gitee 仓库 `plugins/index.json` 读取列表并下载 `.zltool`（Gitee 不可用时 App 自动回退 GitHub 镜像）。
 2. **从文件安装**：用户选择手机里的 `.zltool` 文件安装。
 
-安装后的插件由 App 内置的 WebView 外壳全屏打开，通过唯一桥对象 `window.ZenLinkHost` 获取时间、主题、定位、独立存储与文件能力。插件**不接触相机、不读写相机参数、不联网、不访问任意文件系统**。
+安装后的插件由 App 内置的 WebView 外壳全屏打开，通过唯一桥对象 `window.ZenLinkHost` 获取时间、主题、独立存储与文件能力，并可使用系统文件选择/导出/分享、剪贴板复制、轻触感与前台计时器等宿主系统能力；定位、读取文件、保存文件、网络请求、**只读相机状态**和**插件数据交接**属于**按需申请的可选权限**，必须在 `manifest.json` 中声明，并由宿主在安装/更新时向用户提示、经用户同意后才可用。插件**不写入任何相机参数、不执行 PTP 控制、不访问任意文件系统**；未声明或未获授权的能力保持禁用。
 
 ---
 
@@ -23,13 +24,14 @@ ZenLink 插件是一个离线运行的单页 Web 应用，打包成 `.zltool`（
 | --- | --- |
 | 宿主 API | `hostApi: 1`（不填默认 1；填其他值会被拒绝） |
 | 最低宿主版本 | `minHostVersion`，例如 `"0.23.67"`；宿主版本低于它时插件不加载 |
-| 网络 | 禁止。WebView 只提供 `https://zenlink.local/tools/<folder>/...` 本包虚拟源，任何外部 HTTP/HTTPS/`file://`/`data:` 请求都会得到 404 |
+| 权限提示 | `manifest.json` 的 `permissions` 会在安装/更新时以中文清单弹窗提示，用户同意后对应能力才开放；未获同意的能力必须降级可用 |
+| 网络 | 默认关闭。声明 `"permissions": ["network"]` 并经用户同意后，才可发起外部 HTTPS 数据请求；未声明/未授权时，除本包虚拟源 `https://zenlink.local/tools/<folder>/...` 外的请求一律被拦截（404）。核心页面、脚本、字体与图表库仍必须打进包内，禁止用 CDN 作为运行依赖 |
 | 页面导航 | 禁止。页面内链接点击不会跳转；外链只能调用 `ZenLinkHost.openExternal(url)` |
-| 相机 | 完全不可用。插件在未连接相机时也必须完整可用 |
-| 定位 | 默认无。manifest 声明 `"permissions": ["location"]`，用户安装后弹窗允许才可获得只读定位快照 |
-| 文件 | 只能通过宿主桥读写 `ZenLink/Plugins/`，不能直接访问任意路径 |
+| 相机 | 不可写入。声明 `"permissions": ["camera_read"]` 并经用户同意后，可通过 `getCamera()` 读取连接状态与当前拍摄参数（只读快照）；不能触发快门、对焦、录像或修改任何相机设置。未连接相机时插件也必须完整可用 |
+| 定位 | 默认无。声明 `"permissions": ["location"]`，用户同意后才可获得只读定位快照 |
+| 文件 | 只能通过宿主桥访问 `ZenLink/Plugins/`，不能直接访问任意路径；列出/读取需声明 `file_read`，保存需声明 `file_write`，并经用户同意 |
 | 原生代码 | 不允许。只接受静态网页资源（HTML/CSS/JS/JSON/图片/字体/CSV/TXT/MD/SVG） |
-| 外部依赖 | 不允许 CDN、在线字体、在线脚本；所有资源必须打进包里 |
+| 外部依赖 | 不允许 CDN、在线字体、在线脚本作为运行依赖；ECharts、Maple Font 等第三方资源必须打进包里并保留许可证 |
 
 ---
 
@@ -47,8 +49,12 @@ myplugin/
 ├── style.css          # 可选
 ├── data/
 │   └── lookup.json    # 可选，最多 3 层路径
+├── vendor/
+│   └── echarts.min.js # 可选，图表插件本地打包的 ECharts
 └── assets/
-    └── icon.png       # 可选
+    ├── icon.png       # 可选
+    └── fonts/
+        └── maple-subset.woff2  # 可选，Maple Font 本地子集
 ```
 
 zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，也可以整体放在**同一个顶层文件夹**里（例如 `myplugin/manifest.json` + `myplugin/index.html`）。两种形式 App 都接受；不能混合。
@@ -87,6 +93,11 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
   "entry": "index.html",
   "hostApi": 1,
   "minHostVersion": "0.23.67",
+  "author": "你的名字",
+  "authorUrl": "https://example.com/about",
+  "license": "MIT",
+  "sourceUrl": "https://example.com/myplugin",
+  "releaseNotes": "首个版本发布",
   "permissions": []
 }
 ```
@@ -106,9 +117,34 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 | `entry` | string | 可选 | `index.html` | 入口文件名，规则见 §3.2 |
 | `hostApi` | int | 可选 | `1` | 必须为 `1` |
 | `minHostVersion` | string | 建议 | 空 | 例 `"0.23.67"`；宿主版本低于此值时不加载 |
-| `permissions` | string[] | 可选 | `[]` | 目前仅支持 `location`；声明后才能申请定位快照 |
+| `permissions` | string[] | 可选 | `[]` | 可选权限列表，支持 `location`、`file_read`、`file_write`、`network`、`camera_read`、`data_handoff`；按最小必要原则声明，声明后安装/更新时会弹窗提示用户确认 |
+| `author` | string | 可选 | 空 | 作者/发布者名称（≤48 字符），用于在线市场与已安装插件详情；缺失时显示「未提供作者」 |
+| `authorUrl` | string | 可选 | 空 | 作者主页，仅接受外部 `https://` 链接，否则忽略 |
+| `license` | string | 可选 | 空 | 许可证名称（≤32 字符），如 `MIT`、`Apache-2.0`；缺失时显示「未声明」 |
+| `sourceUrl` | string | 可选 | 空 | 项目/源码主页，仅接受外部 `https://` 链接，否则忽略 |
+| `releaseNotes` | string | 可选 | 空 | 当前版本更新说明（≤800 字符），展示在在线市场与已安装插件详情中 |
 
-> 注意：`name`/`tagline` 中不要使用生僻 emoji 或特殊符号；宿主字体为系统默认字体，中文和常规 ASCII 最稳。
+### 4.1 可选权限与提示要求
+
+| 权限值 | 开放的能力 | 用户提示要点 |
+| --- | --- | --- |
+| `location` | 通过 `getContext().location` 读取当前定位快照（只读） | 说明用途（如计算日出方位、潮汐或星空可见性），拒绝后提供手动输入经纬度/城市回退 |
+| `file_read` | `listFiles()`、`readFile(name)` 读取 `ZenLink/Plugins/` | 说明会列出/读取该目录下用户放入的数据文件；未授权时返回 `[]` / `null` |
+| `file_write` | `saveFile(name, base64Data)` 保存到 `ZenLink/Plugins/` | 说明导出文件名与用途；未授权时返回 `null` |
+| `network` | 通过 `fetch` / `XMLHttpRequest` 发起外部 HTTPS 数据请求 | 说明访问目的、数据用途与是否上传内容；仅 HTTPS，提供离线/手动回退 |
+| `camera_read` | 通过 `getCamera()` 读取相机连接状态、当前曝光参数、镜头、电量与存储卡剩余信息（只读） | 说明仅用于显示/计算，不会控制或修改相机；未连接相机或未授权时显示「未连接/请到插件卡片开启权限」并允许手动输入参数 |
+| `data_handoff` | 通过宿主单槽交接区 `handoffPublish/Peek/Consume/Clear` 交接用户主动导出的标准 JSON（单条 ≤256 KB，7 天过期） | 说明只在用户点击发布/读取时暂存或读取标准 JSON，不会读取其他插件私有数据；未授权或失败时提示到插件卡片「权限」开启，并保留导出/导入文件回退 |
+
+权限提示硬性要求：
+
+- **最小声明**：只声明实际使用的权限，不需要的权限不要写入 `permissions`；纯离线工具保持 `[]`。
+- **安装/更新提示**：宿主会在安装或更新时弹窗列出所申请的权限清单，用户同意后才开放对应能力；用户拒绝时插件仍可安装，但相关能力不可用。
+- **页面内提示**：插件首次使用定位、文件读取/保存、网络请求、只读相机状态或数据交接前，必须在界面中明确提示用途（例如按钮旁的状态说明或确认区域），不得静默调用或反复骚扰式弹窗。
+- **降级可用**：任何权限被拒绝、宿主版本未开放该权限或系统不可用时，插件都必须给出可见提示并保留手动输入、本地计算或离线数据回退方案。
+- **独立与清理**：权限按插件 id 独立记录，其他插件无法共享宿主授权（`data_handoff` 也只开放用户主动交接的单槽数据，不暴露其他插件的私有存储与文件）；卸载插件时宿主会清除该插件的授权与本地存储。
+- **数据交接**：`data_handoff` 仅用于用户明确发起的标准 JSON 交接，禁止静默发布或后台轮询；读取到其他插件的数据后仅在界面展示或经用户确认后填入表单。
+
+> 注意：`name`/`tagline` 中不要使用生僻 emoji 或特殊符号；默认字体使用随包打包的 Maple Font 子集（见 §7.2），中文与数字都能覆盖。
 
 ---
 
@@ -116,7 +152,8 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 
 ### 5.1 基本要求
 
-- 单页/多页均可，但**所有 HTML/CSS/JS/数据都在包内**，不能请求外网。
+- 单页/多页均可，但**所有 HTML/CSS/JS/数据与第三方库都在包内**；默认离线运行，只有声明并获得 `network` 权限后才可请求外部 HTTPS 数据接口（见 §6.5），不得远程加载核心脚本、样式、字体或图表库。
+- 图表默认使用本地打包的 ECharts（见 §7.3），字体默认使用本地打包的 Maple Font 子集（见 §7.2）。
 - 必须包含 `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">`。
 - 适配竖屏手机（约 320–430dp 宽）与横屏；避免固定像素宽度导致横向滚动。
 - 背景建议使用 App 同款深色配色：
@@ -144,7 +181,7 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
   body {
     margin: 0; padding: 18px 16px 32px;
     background: #08090A; color: #F4F4F5;
-    font-family: -apple-system, "Noto Sans CJK SC", "PingFang SC", system-ui, sans-serif;
+    font-family: "Maple Mono NF CN", "Maple Mono CN", ui-monospace, "Noto Sans CJK SC", system-ui, sans-serif;
   }
   .card {
     background: #18191C; border: 1px solid rgba(255,255,255,.10);
@@ -164,7 +201,7 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 </head>
 <body>
   <h1>我的拍摄计算器</h1>
-  <p class="muted">离线可用 · 不连接相机 · 不访问网络</p>
+  <p class="muted">离线可用 · 不连接相机 · 按需申请权限</p>
   <div class="card">
     <div class="row">
       <label>数值 <input id="v" type="number" inputmode="decimal" value="10"></label>
@@ -275,9 +312,13 @@ host.openExternal('https://example.com/help'); // 返回 boolean
 - 其他 scheme（`javascript:`、`file:`、`intent:` 等）全部拒绝。
 - 插件页面内 `<a href>` 点击不会跳转，必须调用此方法。
 
-### 6.4 文件能力（统一落盘到 `ZenLink/Plugins/`）
+### 6.4 文件能力（统一落盘到 `ZenLink/Plugins/`，需 `file_read` / `file_write` 权限）
 
-插件不能直接访问文件系统；需要保存或导入文件时，**必须**通过以下宿主方法，所有文件统一放在共享存储的 `ZenLink/Plugins/` 目录，不得在 `DCIM`、`Pictures`、`Download` 等系统目录创建文件：
+插件不能直接访问文件系统；需要保存或导入文件时，**必须**在 `manifest.json` 中声明对应权限，并通过以下宿主方法操作。所有文件统一放在共享存储的 `ZenLink/Plugins/` 目录，不得在 `DCIM`、`Pictures`、`Download` 等系统目录创建文件：
+
+- 读取/列出文件：声明 `"file_read"`，用户同意后才可调用 `listFiles()` / `readFile()`。
+- 保存文件：声明 `"file_write"`，用户同意后才可调用 `saveFile()`。
+- 插件必须在首次导入/导出前于界面说明用途；被用户拒绝或系统未授权时显示明确提示，不得静默失败。
 
 | 方法 | 返回 | 说明 |
 | --- | --- | --- |
@@ -289,7 +330,7 @@ host.openExternal('https://example.com/help'); // 返回 boolean
 
 - `name` 必须是单个文件名：长度 ≤ 120，不能包含 `/`、`\`、`..`，允许字母、数字、点、下划线、连字符、空格与常用汉字。
 - `saveFile` 单次写入内容 ≤ 5 MB；空内容或超限返回 `null`。
-- 需要宿主已获得「所有文件访问权限」；未授权时 `saveFile` 返回 `null`，`listFiles` 返回 `[]`，`readFile` 返回 `null`。插件应在 UI 中提示用户到「设置 → 关于 → 权限」或首次启动弹窗授权，并允许重试。
+- 除插件权限外，还需要宿主已获得系统「所有文件访问权限」；未获插件权限或系统未授权时，`saveFile` 返回 `null`，`listFiles` 返回 `[]`，`readFile` 返回 `null`。插件应在 UI 中提示用户检查权限并向用户说明是「插件权限被拒绝」还是「系统文件访问未开启」，同时允许重试。
 - `readFile` 用于导入：用户可把 `.csv` / `.json` 等文件放到 `ZenLink/Plugins/`，插件调用 `listFiles()` 展示可选文件，再 `readFile()` 解码。
 - 中文内容先 `TextEncoder` 转 UTF-8 再 Base64；浏览器环境用 `btoa` 时要先处理二进制字符串。
 
@@ -311,7 +352,7 @@ const savedPath = saveTextFile('场记_' + Date.now() + '.csv', csvText);
 if (savedPath) {
   status.textContent = '已保存到 ' + savedPath;
 } else {
-  status.textContent = '保存失败：请确认已授予文件访问权限，且文件不超过 5 MB';
+  status.textContent = '保存失败：请确认已允许本插件的「保存文件」权限并开启系统文件访问权限，且文件不超过 5 MB';
 }
 ```
 
@@ -330,16 +371,218 @@ function readTextFile(name) {
 }
 ```
 
-### 6.5 明确没有的能力
+### 6.5 网络请求（需声明 `network` 权限）
 
-- 没有任何相机 / PTP / 取景 / 快门 / 曝光 / 文件回传接口。
-- 没有后台运行、通知、剪贴板、设备标识、通讯录、相册权限。
-- 没有网络请求接口；WebView 拦截一切外部请求。
-- 定位不能写入，只能读取当前快照。
+插件默认完全离线。只有在 `manifest.json` 声明 `"permissions": ["network"]` 且用户在安装/更新时同意后，才可通过标准 Web API 发起外部 HTTPS 数据请求；未声明或未获授权时，外部请求会被 WebView 拦截并返回 404。
+
+```js
+async function fetchJson(url) {
+  status.textContent = '正在获取在线数据（用于实时天气/天文数据），请稍候…';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const res = await fetch(url, { signal: controller.signal, headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return await res.json();
+  } catch (err) {
+    status.textContent = '在线数据获取失败，已保留离线估算结果';
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+```
+
+限制与约定：
+
+- **只允许 HTTPS**：外部请求仅支持 `https://`；`http://`、`file://`、`content://`、`intent:` 等一律拒绝。页面虚拟源为 `https://zenlink.local`，目标接口需允许跨域（CORS），否则会被 WebView 拦截。
+- **提示与告知**：首次发起网络请求前，必须在页面内明确提示用途与数据流向（如“用于查询实时天气/天文数据”），不得静默联网；涉及用户位置、设备信息或用户输入内容上传时，必须说明上传内容与目标服务，并提供取消选项。
+- **只取数据，不取代码**：禁止通过外网加载核心 JS/CSS/字体/图表库、远端 HTML 页面或可执行脚本；ECharts、Maple Font 等依赖必须本地打包。
+- **必须支持离线回退**：网络超时、失败、被拒绝授权或宿主版本不支持时，插件必须给出可见提示并保留本地计算、内置数据或手动输入方案；不要让页面依赖网络才能打开。
+- **控制频率与范围**：设置超时（建议 8–15 秒）、避免轮询过频；不请求与功能无关的接口，不收集或上传相机内容、照片、精确位置等隐私数据。
+
+### 6.6 只读相机状态（需声明 `camera_read` 权限）
+
+在 `manifest.json` 声明 `"permissions": ["camera_read"]` 并经用户同意后，可调用 `ZenLinkHost.getCamera()` 获取当前相机状态快照；返回值为 JSON 字符串，始终包含 `granted` 与 `connected`，便于页面判断授权与连接状态。
+
+```js
+const camera = JSON.parse(ZenLinkHost.getCamera());
+if (!camera.granted) {
+  status.textContent = '未获得读取相机状态权限：请在插件卡片的「权限」中允许';
+} else if (!camera.connected) {
+  status.textContent = '未连接相机：可手动输入当前光圈/快门/ISO 进行计算';
+} else {
+  status.textContent = `${camera.cameraName ?? '相机'} · ISO ${camera.isoLabel ?? '—'}`;
+}
+```
+
+返回字段（无数据时为 `null`）：
+
+| 字段 | 说明 |
+| --- | --- |
+| `granted` | 是否已获得 `camera_read` 授权；未授权时其他字段为空或 `false` |
+| `connected` / `wifiConnected` / `bleConnected` | 是否已连接；`wifiConnected` 表示可读取完整 PTP 参数，`bleConnected` 表示蓝牙链路已连接 |
+| `cameraName` / `manufacturer` / `model` / `firmware` | 相机名称（WiFi 机型或蓝牙名称）、厂商、机型、固件版本 |
+| `batteryPercent` | 相机电量百分比（0–100，未回报时为 `null`） |
+| `lensModel` / `lensSpec` / `focalLengthMm` | 镜头产品名（来自最近照片 EXIF，可能为空）、机身镜头规格、当前焦距（mm） |
+| `movieMode` | 当前是否为录像模式 |
+| `shootingMode` | 拍摄模式：`M` / `P` / `A` / `S` / `U1` / `U2` |
+| `aperture` / `apertureLabel` | 当前光圈数值（如 `2.8`）与标签（如 `f/2.8`） |
+| `shutterSeconds` / `shutterLabel` | 当前快门秒数与标签（如 `0.004` / `1/250`）；`BULB`/`TIME` 时 `shutterSeconds` 为 `null` |
+| `iso` / `isoLabel` | 当前 ISO 数值与标签；`AUTO` 时 `iso` 为 `null`，录像扩展 ISO 以 `isoLabel` 为准 |
+| `exposureCompensationEV` / `exposureCompensationLabel` | 曝光补偿 EV 数值（如 `0.7`）与标签（如 `+0.7`） |
+| `storageFreeShots` / `storageFreeBytes` / `storageCapacityBytes` | 所有存储卡合计的剩余可拍张数、剩余字节、总容量字节 |
+| `storages` | 每张存储卡的数组：`{ name, freeShots, freeBytes, capacityBytes }` |
+
+使用约定：
+
+- 这是宿主**当前已有状态**的只读快照，不会向相机发送额外 PTP 命令；页面打开时或用户点击刷新时读取一次即可，不要高频轮询。
+- `connected=true` 且 `wifiConnected=false` 时通常只能拿到蓝牙侧 `cameraName`，曝光与存储字段为 `null`，插件必须允许手动输入。
+- `null` / 空字符串表示该字段未知、当前模式不回报或未连接；不要臆造数值，也不要依赖所有字段同时存在。
+- 接口完全只读：不能触发快门/对焦/录像、不能修改曝光或相机设置，也不能读取相机内的照片文件。
+
+### 6.7 系统能力：文件选择、导出、分享、剪贴板、触感与前台计时器
+
+以下能力由系统界面或宿主提供，均**不需要额外声明权限**（文件由用户在系统选择器中明确选择，不授予插件任意文件访问权）。
+
+#### 6.7.1 统一文件选择 `pickFile(optionsJson?)`
+
+```js
+ZenLinkHost.pickFile(JSON.stringify({ accept: ['application/json', 'text/csv'], maxBytes: 2 * 1024 * 1024 }));
+
+window.addEventListener('zenlink:file-picked', (event) => {
+  const file = event.detail;
+  if (file.cancelled) return;
+  if (file.error) {
+    status.textContent = file.error === 'too_large' ? '文件超过大小上限' : '读取文件失败';
+    return;
+  }
+  const text = atob(file.base64); // 或自行解码 UTF-8
+  status.textContent = `已选择 ${file.name}（${file.size} 字节）`;
+});
+```
+
+- 返回请求 id 字符串；参数非法、已有选择器打开或页面已关闭时返回 `null`。
+- `options` 可选：`accept` 为 MIME 数组（最多 5 个，如 `image/*`、`application/json`，缺省 `*/*`）；`maxBytes` 为单文件字节上限，默认 8 MB，可设 1 KB–8 MB。
+- 结果通过 `window` 的 `zenlink:file-picked` 事件返回：`{ requestId, cancelled, name, mime, size, base64?, error? }`。
+- `error` 可能为 `too_large`、`read_failed`、`unavailable`、`busy`；用户取消时 `cancelled: true`。
+- 选择器由系统文档界面完成，插件只获得用户选中的那一个文件内容；读取后立即释放，不持久化文件 URI，也不能借此浏览其他文件。
+
+#### 6.7.2 导出到用户指定位置 `exportFile(name, base64, mime?)`
+
+```js
+const id = ZenLinkHost.exportFile('拍摄计划.json', base64Data, 'application/json');
+window.addEventListener('zenlink:file-exported', (event) => {
+  const result = event.detail;
+  if (result.cancelled) return;
+  status.textContent = result.saved ? `已保存 ${result.name}` : '保存失败';
+});
+```
+
+- 打开系统「保存到」界面（SAF），由用户选择目标位置和文件名；返回请求 id 或 `null`。
+- `base64` 为文件内容，建议不超过 8 MB；`mime` 缺省 `application/octet-stream`；`name` 为建议文件名。
+- 结果事件 `zenlink:file-exported`：`{ requestId, name, saved, cancelled, size?, error? }`；`error` 可能为 `write_failed` 或 `unavailable`；已有导出进行中或参数非法时直接返回 `null`。
+- 导出成功后插件不应假设自己仍能读取该 URI；如需再次导出请重新调用 `exportFile`。
+
+#### 6.7.3 分享与剪贴板
+
+- `ZenLinkHost.shareText(text, title?)`：打开系统分享面板分享纯文本（`text` 非空，最长 200,000 字符）；返回 `true` 表示已发起分享。
+- `ZenLinkHost.shareFile(name, base64, mime?, title?)`：把文件写入 App 缓存并通过 FileProvider 临时授权，打开系统分享面板分享文件（≤8 MB）；返回 `true` 表示已发起分享。
+- `ZenLinkHost.copyText(text)`：写入系统剪贴板（≤200,000 字符），Android 13+ 会显示系统复制提示；**只写不读**，宿主不提供读取剪贴板能力。
+- 分享面板是否完成由用户决定，接口返回 `true` 仅代表已成功拉起系统界面，不代表用户已选择目标应用。
+
+#### 6.7.4 轻触感反馈 `vibrate(kind?)`
+
+- `ZenLinkHost.vibrate('light')` / `'medium'` / `'strong'`：请求系统轻触感反馈，遵循用户系统触感开关，不需要 `VIBRATE` 权限。
+- 仅用于按钮点击、计算完成等关键反馈，不要连续高频调用；非法 kind 返回 `false`。
+
+#### 6.7.5 前台计时器 `startTimer(id, durationMs)` / `cancelTimer(id)`
+
+```js
+ZenLinkHost.startTimer('interval', 30_000);
+window.addEventListener('zenlink:timer', (event) => {
+  if (event.detail.id === 'interval') status.textContent = '30 秒已到';
+});
+// 页面内取消：ZenLinkHost.cancelTimer('interval');
+```
+
+- `id` 为 1–64 位字母、数字、`_-.`；同一 id 再次启动会覆盖旧计时器；`durationMs` 范围 100 ms–24 小时。
+- 到点派发 `zenlink:timer` 事件：`{ id, durationMs, firedAt }`（`firedAt` 为毫秒时间戳）；返回 `true` 表示已启动，`cancelTimer` 返回是否存在并取消。
+- 这是**前台计时器**：仅在插件页面打开期间有效，页面关闭、重载或宿主重建桥时自动清理；不提供后台唤醒、通知或精确闹钟，切到后台后不保证按时回调。
+
+### 6.8 插件数据交接与标准 JSON（需声明 `data_handoff` 权限）
+
+用于把用户主动产生的数据（拍摄计划、检查清单、机位列表、器材清单、场记摘要等）交给另一个插件，推荐配合官方 SDK 的 `ZL.exchange` 使用。
+
+#### 宿主桥方法
+
+- `ZenLinkHost.handoffPublish(payloadJson)`：把一个**标准 JSON 信封对象**写入宿主单槽交接区，返回 `true/false`。需 `data_handoff` 授权；`payloadJson` 必须是 JSON 对象字符串且不超过 256 KB（按字符数）；宿主自动包装为 `{ senderId, storedAt, payload }`，覆盖交接区旧内容。
+- `ZenLinkHost.handoffPeek()`：返回交接区当前包装 JSON 字符串（不清空）；未授权、为空或已过期（超过 7 天）返回 `null`。
+- `ZenLinkHost.handoffConsume()`：返回并清空交接区当前内容；未授权或为空返回 `null`。
+- `ZenLinkHost.handoffClear()`：清空交接区，返回 `true/false`；需 `data_handoff` 授权。
+- 交接区只有一个槽位、全局共享但只包含专门的交接数据，**不提供**读取其他插件私有存储、文件或未消费的草稿；所有方法同步返回，发布/读取应由用户点击触发。
+
+#### 标准 JSON 信封 `zenlink.exchange/1`
+
+```json
+{
+  "schema": "zenlink.exchange/1",
+  "type": "shoot-plan",
+  "version": 1,
+  "title": "山脊银河拱桥",
+  "createdAt": "2026-12-20T10:00:00.000Z",
+  "source": { "pluginId": "com.zenlink.tool.startrail", "hostApi": 1 },
+  "payload": {
+    "subject": "山脊银河拱桥",
+    "frames": 120,
+    "exposure": 15,
+    "gap": 1,
+    "sizeMB": 45
+  }
+}
+```
+
+- 必需字段：`schema`（必须以 `zenlink.exchange/` 开头，当前为 `zenlink.exchange/1`）、`type`（非空字符串）、`payload`（对象或数组）；推荐附带 `version`、`title`、`createdAt`、`source`。
+- 推荐 `type` 约定：`shoot-plan`（拍摄计划）、`shoot-check`（拍摄前检查）、`gear-list`（器材清单）、`location-set`（机位/地点集合）、`session-log`（场记/拍摄记录）；自定义类型请使用小写短横线命名。
+- 接收方必须验证 `schema`、`type` 与 `payload` 结构，不能直接信任任意字段；未知 `type` 时保留原数据或提示不支持，不做破坏性合并。
+- 文件交换（`exportFile`/`pickFile` 或 `saveFile`/`listFiles`/`readFile`）不需要 `data_handoff`；只有宿主交接区需要。接收方读取后应尽快消费，过期数据宿主会清理。
+
+#### 官方 SDK `ZL.exchange`
+
+```js
+const doc = ZL.exchange.create('shoot-plan', { subject: '银河拱桥', frames: 120 }, { title: '拍摄计划' });
+
+ZL.exchange.valid(doc);                 // 布尔值
+await ZL.exchange.toFile(doc, '拍摄计划.json'); // { saved, cancelled, ... }
+const imported = await ZL.exchange.fromFile();  // { ok, document } 或 { ok:false, error, cancelled? }
+
+if (!ZL.exchange.publish(doc)) {
+  ZL.renderPermissionNotice('#handoffNotice', 'data_handoff', { ok: false });
+}
+const entry = ZL.exchange.consume();    // { senderId, storedAt, document, payload } 或 null
+ZL.exchange.peek();                     // 查看但不消费
+ZL.exchange.clear();                    // 清空交接区
+```
+
+- `ZL.exchange.create(type, payload, meta)` 生成标准信封；`valid(doc)` 校验基本结构。
+- `fromFile()` 接受 JSON/文本文件并校验信封，错误码：`invalid_json`、`invalid_schema`、`decode_failed`、`file.error`；用户取消时 `{ ok:false, cancelled:true }`。
+- 浏览器预览无宿主时 `publish/peek/consume/clear` 返回 `false/null`，导出/导入文件自动降级，页面不报错。
+- 官方工作流模板见 `D:\code\ZenLink Plugins\sdk\templates\workflow`（`create_plugin.py --template workflow`），演示分步流程、检查清单、标准 JSON 导出/导入与宿主交接区。
+
+### 6.9 明确没有的能力
+
+- 没有相机写入控制：不能触发快门 / 对焦 / 录像，也不能修改任何曝光、白平衡、画质等相机参数；`getCamera()` 仅为只读状态快照。
+- 没有取景、相机内相册/照片回传接口。
+- 没有后台运行、后台计时器、系统通知、设备标识、通讯录、相册权限；没有剪贴板读取接口。
+- 未声明或未获授权 `network` 时没有网络请求能力；即使获得网络权限，也不能下载并执行远端脚本/原生代码，不能绕过 WebView 沙箱或访问任意文件系统。
+- 定位不能写入，只能读取当前快照；文件只能访问 `ZenLink/Plugins/` 且受 `file_read` / `file_write` 权限约束；`pickFile` / `exportFile` 只能访问用户在系统界面明确选择的单个文件。
+- 没有跨插件自动调用、后台同步或直接读取其他插件私有存储/文件的接口；`data_handoff` 仅提供用户主动触发的单槽标准 JSON 交接。
 
 ---
 
-## 7. 视觉与体验建议
+## 7. 视觉、字体与图表规范
+
+### 7.1 视觉与体验
 
 - 与 App 一致的深色 HUD 风格：深底、细描边圆角卡片（12–18px）、黄色 `#FFE100` 只用于主按钮与关键数字、正文灰白分级。
 - 顶部不要自造假标题栏（App 已有返回键 + 插件名 + `code · category` + 离线标签）；页面从内容开始即可。
@@ -349,6 +592,78 @@ function readTextFile(name) {
 - 重要结果/表格较长时可横向滚动容器 `overflow-x:auto`，不要让整个页面横向滚动。
 - 文案简洁、专业，不使用营销夸张词；数据口径不确定时在页面底部标注「估算/仅供参考」。
 - 需要打印的刻度条可加 `@media print` 样式，但默认按手机屏幕优化。
+
+### 7.2 字体规范（Maple Font）
+
+插件默认字体统一使用 [Maple Font](https://github.com/subframe7536/maple-font)（推荐 `Maple Mono NF CN` 或 `Maple Mono CN`，覆盖中文、英文、数字与符号，等宽数字适合参数表与计算器）。
+
+- **随包本地化**：把字体子集文件放在包内（如 `assets/fonts/maple-subset.woff2`），用 `@font-face` 引入；禁止使用在线字体 CDN 或 Google Fonts。
+- **按需子集化**：完整 Maple Font 体积较大，需按插件实际用到的汉字、数字、符号生成子集（建议 `woff2`），避免触及单文件 16 MB / 总大小 32 MB / 160 个文件的上限。
+- **许可证**：Maple Font 使用 SIL OFL 1.1，再分发字体子集时请保留其许可证说明（可放在包内文本文件或页面「关于」中）。
+- **字体回退**：始终保留等宽与系统中文字体回退，字体加载失败时页面仍可读。
+
+```css
+@font-face {
+  font-family: "Maple Mono NF CN";
+  src: url("assets/fonts/maple-subset.woff2") format("woff2");
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: "Maple Mono NF CN", "Maple Mono CN", ui-monospace, "Noto Sans CJK SC", system-ui, monospace;
+  font-variant-numeric: tabular-nums;
+}
+```
+
+### 7.3 图表规范（Apache ECharts）
+
+插件需要折线图、柱状图、饼图、仪表盘、热力图等图表时，默认使用 [Apache ECharts](https://github.com/apache/echarts)（Apache-2.0），并**本地打包**后加载，禁止使用在线 CDN。
+
+- 将 `echarts.min.js` 放到包内（如 `vendor/echarts.min.js`），通过 `<script src="vendor/echarts.min.js"></script>` 引入；体积紧张时可用 ECharts 官方在线定制构建，只包含所需图表与组件。
+- 页面无图表需求时不要打包 ECharts；不要为了一个小进度条引入整套图表库。
+- 使用 App 深色配色：坐标轴/网格 `#2A2B30` 或 `rgba(255,255,255,.08)`，次要文字 `#8A8A8E`，主数据 `#FFE100`，危险/异常 `#F04E52`，正常/成功 `#2EC76B`；图表文字使用 Maple Font。
+- 移动端优先：容器给定明确高度，监听容器尺寸变化调用 `chart.resize()`；图表外提供关键数值或可展开的数据表，避免只能靠触摸提示读数。
+- 地图类图表不要请求在线 GeoJSON，所需地图数据必须本地打包；数据为空或网络失败时显示空状态/离线提示，不要显示破损画布。
+- 页面关闭或切换时调用 `chart.dispose()`，移除 resize 监听，避免内存泄漏。
+
+```js
+const el = document.getElementById('chart');
+const chart = echarts.init(el, null, { renderer: 'svg' });
+chart.setOption({
+  backgroundColor: 'transparent',
+  textStyle: {
+    fontFamily: '"Maple Mono NF CN", "Maple Mono CN", ui-monospace, monospace',
+    color: '#8A8A8E'
+  },
+  grid: { left: 44, right: 16, top: 24, bottom: 32 },
+  xAxis: {
+    type: 'category',
+    data: ['20:00', '21:00', '22:00'],
+    axisLine: { lineStyle: { color: '#2A2B30' } },
+    axisLabel: { color: '#8A8A8E' }
+  },
+  yAxis: {
+    type: 'value',
+    splitLine: { lineStyle: { color: 'rgba(255,255,255,.08)' } },
+    axisLabel: { color: '#8A8A8E' }
+  },
+  series: [{
+    type: 'line',
+    smooth: true,
+    data: [12, 18, 9],
+    lineStyle: { color: '#FFE100' },
+    itemStyle: { color: '#FFE100' }
+  }]
+});
+
+const resizeObserver = new ResizeObserver(() => chart.resize());
+resizeObserver.observe(el);
+window.addEventListener('pagehide', () => {
+  resizeObserver.disconnect();
+  chart.dispose();
+});
+```
 
 ---
 
@@ -383,9 +698,14 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 3. 安装成功后插件出现在插件列表，点开验证：
    - 首次打开是否无白屏、无横向滚动、横竖屏正常；
    - 存储是否跨重开保留；
-   - 定位声明后是否弹授权；拒绝授权时是否有手动输入回退；
-   - 导出/导入文件是否默认写入并读取 `ZenLink/Plugins/`；
-   - 页面内是否有任何外链点击 / 网络请求（应被拦截）；
+   - 声明了 `location` / `file_read` / `file_write` / `network` / `camera_read` / `data_handoff` 时，安装或更新是否弹出权限清单提示；拒绝授权时是否给出明确提示并仍可降级使用；
+   - 定位不可用时是否有手动输入经纬度/城市回退；
+   - 导出/导入文件是否默认写入并读取 `ZenLink/Plugins/`，权限被拒时是否有提示；
+   - 声明 `network` 且同意后，外部 HTTPS 请求是否可用；拒绝授权或断网时是否保留离线/手动方案；
+   - 未声明 `network` 时外部网络请求应被拦截；页面内 `<a href>` 外链点击应被拦截，只能走 `openExternal`；
+   - ECharts 与 Maple Font 是否从包内加载（断网/飞行模式仍正常显示与绘制）；
+   - `pickFile` 选择文件、取消、超过 `maxBytes`、`exportFile` 选择保存位置/取消、分享文本/文件、复制到剪贴板、`vibrate` 与 `startTimer`/`cancelTimer` 是否均有正确的事件回调和页面提示；
+   - 页面关闭后重新打开，旧计时器不再派发；连续点击不会重复打开多个文件选择器；
    - 控制台是否无报错（错误会写入 App 运行日志，可在「设置 → 关于 → 运行日志」查看，tag 前缀 `ToolWeb`）。
 
 ### 8.3 常见安装失败原因
@@ -405,13 +725,13 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 
 1. 仓库路径：Gitee `zenlink/zenlink` 与 GitHub `xxisgoodman/ZenLink` 的 `plugins/` 目录（两处内容保持一致）。
 2. 把 `.zltool` 放到 `plugins/<slug>.zltool`。
-3. `plugins/index.json` 格式（`file` 为相对 `plugins/` 的文件名，`sha256` 与 `size` 必须与实际文件一致，App 下载后会校验）：
+3. `plugins/index.json` 格式 2（`file` 为相对 `plugins/` 的文件名；`sha256` 与 `size` 必须与实际文件一致且**缺失/非法时 App 会拒绝在线安装**；`permissions`、`author`、`authorUrl`、`license`、`sourceUrl`、`releaseNotes`、`files` 为市场治理元数据，App 会在列表与详情展示权限标签、作者/许可证、SHA-256 指纹与更新说明）：
 
 ```json
 {
-  "format": 1,
+  "format": 2,
   "project": "ZenLink",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "count": 1,
   "plugins": [
     {
@@ -425,6 +745,13 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
       "order": 300,
       "iconKey": "tool",
       "offline": true,
+      "permissions": ["camera_read"],
+      "author": "你的名字",
+      "authorUrl": "https://example.com/about",
+      "license": "MIT",
+      "sourceUrl": "",
+      "releaseNotes": "首个版本发布",
+      "files": 6,
       "file": "myplugin.zltool",
       "size": 12345,
       "sha256": "64位小写sha256十六进制"
@@ -433,22 +760,44 @@ with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
 }
 ```
 
-4. 生成方式：在本机 `tools/zltool_pack.py` 读取 `ZenLink Plugins/sources/<slug>/` 并输出 `.zltool` 与 `index.json`；发布时同步上传到两个仓库的 `plugins/` 目录。
+4. 生成方式：在本机 `tools/zltool_pack.py` 读取 `ZenLink Plugins/sources/<slug>/` 并输出 `.zltool` 与格式 2 的 `index.json`（自动附带包内权限、`author`（缺省 `ZenLink`）、`license`（缺省 `MIT`）、文件数与哈希）；发布时同步上传到两个仓库的 `plugins/` 目录。
 5. 更新插件：递增 `version`，替换 `.zltool` 并更新 `index.json` 的 `sha256`/`size`；用户在插件安装页点「更新」即可覆盖安装，插件存储保留。
+6. 市场治理：App 会校验下载包大小与 SHA-256（索引缺少合法 SHA-256 或大小异常时按钮禁用并拒绝安装），支持索引本地缓存与断网离线回退；安装后记录来源（在线市场/本地文件）与包 SHA-256 指纹；更新时单独标明新增权限并清理已移除的旧授权；详情支持查看作者/许可证/权限说明/指纹/更新说明，保存本机评分（仅本机），并可打开带插件身份/评分/哈希的 GitHub Issue 评价反馈或举报页面。旧版格式索引仍可解析，但权限标签会提示「安装时校验」。
+7. 官方工作流插件：`sources/shootcheck`（编号 GEN-08，`com.zenlink.tool.shootcheck`）由 `workflow` 模板生成，演示三步拍摄前检查、标准 JSON 导入导出与 `data_handoff` 交接区；与其他插件联动时须显式点击导出/发布并遵循用户授权。
 
 ---
 
 ## 9. 开发检查清单（提交前逐项确认）
 
-- [ ] `manifest.json` 是合法 JSON，`id` 唯一且符合 `com.zenlink.tool.<slug>`，`version` 已递增
+- [ ] `manifest.json` 是合法 JSON，`id` 唯一且符合 `com.zenlink.tool.<slug>`，`version` 已递增；建议填写 `author`、`license`、`releaseNotes`（以及可选的 HTTPS `authorUrl` / `sourceUrl`）
 - [ ] `entry` 指向真实存在的单层 HTML 文件，`minHostVersion` 不高于当前宿主
 - [ ] zip 根目录或单一顶层目录包含 `manifest.json`；路径深度 ≤3、无非法字符、扩展名在白名单内
-- [ ] 所有资源离线自包含，无 CDN、无在线字体、无网络请求
+- [ ] 所有页面、脚本、数据、字体与图表库均随包本地打包；无 CDN、无在线字体、无远程核心脚本
+- [ ] 使用了图表时默认采用 ECharts 并本地引入；使用了自定义字体时采用 Maple Font 本地子集并保留许可证说明
+- [ ] `permissions` 按最小必要声明；首次使用定位/文件/网络/相机状态/数据交接前页面内有明确用途提示，拒绝授权时有回退方案
+- [ ] 声明 `network` 时只发起 HTTPS 请求，不加载远端代码，不静默上传用户输入/定位/照片等隐私数据，并支持断网降级
 - [ ] 页面在 320px 宽与横屏下无横向滚动、无内容被遮挡
 - [ ] `ZenLinkHost` 缺失时可降级运行（浏览器预览不报错）
 - [ ] 存储读写带配额意识，异常返回 `false` 时有界面提示
 - [ ] 声明 `location` 的插件在无定位/拒绝授权时有手动输入回退
-- [ ] 导出/导入文件只用 `saveFile` / `listFiles` / `readFile`，默认目录为 `ZenLink/Plugins/`
+- [ ] 声明 `camera_read` 的插件能处理 `granted=false`、未连接、仅蓝牙连接和字段为 `null` 的情况，并提供手动输入回退
+- [ ] 导出/导入文件只用 `saveFile` / `listFiles` / `readFile`，按需声明 `file_write` / `file_read`，默认目录为 `ZenLink/Plugins/`
 - [ ] 外链只通过 `openExternal` 且由用户点击触发
-- [ ] 不包含任何试图读写相机、绕过 WebView 拦截、执行原生代码或访问其他插件数据的逻辑
-- [ ] 安装到真机实测：打开、刷新、旋转、返回、重开、卸载重装均正常
+- [ ] 文件选择/导出使用 `pickFile` / `exportFile` 并处理取消与错误事件；不假设拥有任意文件路径访问权
+- [ ] 剪贴板仅调用 `copyText`（不读取）；分享、触感和前台计时器有清晰反馈，计时器在页面关闭后不残留
+- [ ] 所有异步结果监听 `zenlink:file-picked` / `zenlink:file-exported` / `zenlink:timer`，不使用已过时的请求 id
+- [ ] 声明 `data_handoff` 时只在用户点击后发布/读取标准 JSON，校验 `zenlink.exchange/1` 的 `schema`/`type`/`payload`，未授权时给出提示并可回退到导出/导入文件
+- [ ] 不包含任何试图写入相机、绕过 WebView 权限拦截、执行原生代码或访问其他插件私有数据的逻辑
+- [ ] 安装到真机实测：权限提示、打开、刷新、旋转、返回、重开、卸载重装均正常
+
+## 10. 官方 SDK 与模板（推荐）
+
+`D:\code\ZenLink Plugins\sdk\` 提供可直接复用的官方 SDK、模板与脚本，详见 `sdk/README.md`：
+
+- **统一资源**：`assets/zenlink-sdk.css`（设计 Token、卡片/表单/结果/权限提示/Toast）、`assets/zenlink-sdk.js`（`window.ZL` / `ZenLinkSDK` 封装，含浏览器预览降级）、`assets/zenlink-echarts-theme.js`（ECharts 暗色主题与 `mount`/`dispose`）。
+- **四套模板**：`templates/basic`（基础表单 + 存储 + 导出/分享 + 前台计时器）、`templates/chart`（本地 ECharts + 暗色主题 + CSV 导出）、`templates/camera`（`camera_read` 只读相机状态 + 权限提示组件）、`templates/workflow`（分步拍摄前检查工作流 + 标准 JSON 导出/导入 + `data_handoff` 交接区）。
+- **脚手架**：`py -3.10 sdk/tools/create_plugin.py <slug> [--template basic|chart|camera|workflow] [--author 名称] [--license MIT] [--author-url https://…] [--source-url https://…] [--release-notes 说明]`，自动复制最新 SDK、生成带治理字段的 manifest、替换页面占位符并尝试生成字体子集。
+- **工具链**：`subset_font.py`（按插件文案生成 Maple Font WOFF2 子集，完整 Maple 源字体随 SDK 放在 `tools/fonts/`）、`preview.py`（本地浏览器预览，支持 `--mock-host` 注入 Mock 宿主与权限面板）、`validate.py`（单插件 manifest/资源/占位符/JS/字体校验，可 `--pack`）、`assets/zenlink-sdk.d.ts`（TypeScript 类型声明）、`build_echarts.mjs`（用 esbuild 按需打包 ECharts，默认 line/bar/pie，仅含所需图表与组件）。
+- **总校验**：`py -3.10 D:\code\ZenLink\tools\verify_workspace.py [--gradle]` 一次检查索引哈希、插件源码、模板与 SDK 脚本、文档副本同步；`--gradle` 会额外运行 Android 单测与 Release 构建。
+
+推荐新插件直接通过脚手架创建，避免重复实现宿主桥回退、Toast、权限提示与字体子集流程。`ZL` 的 `context()`、`camera()`、`storage`、`pickFile`、`exportFile`、`shareText`、`shareFile`、`copyText`、`vibrate`、`startTimer()`、`on()`、`exchange`、`renderPermissionNotice()` 等方法签名与本章前文宿主 API 一致。
