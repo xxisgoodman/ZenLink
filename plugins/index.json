@@ -109,7 +109,7 @@
     {
       "id": "com.zenlink.tool.starguide",
       "name": "寻星取景器",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "code": "AST-07",
       "category": "天文与星空",
       "tagline": "按方位和高度找目标星座，查看镜头真实视场并辅助对位",
@@ -126,13 +126,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "新增全屏取景模式（星图与取景框全屏显示，带目标、方位高度、转向引导与夜视/跟随控制）与目标选择弹窗（支持分类与搜索）；优化横屏双栏布局。修复：关闭朝向跟随后正确释放方向传感器监听；目标选择弹窗与全屏取景补充焦点管理、Tab 循环与键盘可访问性。",
+      "releaseNotes": "修复目标选择弹窗显示异常：弹窗高度保持稳定，搜索与筛选时列表不再跳动或超出屏幕，横竖屏及键盘弹出时列表可正常滚动。",
       "files": 12,
       "file": "starguide.zltool",
-      "size": 287205,
-      "totalBytes": 471768,
+      "size": 290980,
+      "totalBytes": 479929,
       "sizeTier": "normal",
-      "sha256": "fc21ddc3b844b85ba7876f33b13d1dd0eaf999e018f3f2c6d428d39921fb10ae"
+      "sha256": "518b79b07e3260c17c0e74396051a449da3ac3f404eecb0d69b599425d0ffd68"
     },
     {
       "id": "com.zenlink.tool.startrail",
@@ -839,7 +839,7 @@
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -857,13 +857,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "首次发布：记录机位坐标与照片，独立机位地图页按离线省·市·县边界显示分布，一键跳转高德查看位置与导航，支持机位文件导入导出及暂存给其他插件。优化：离线地图边界数据改为首次打开地图时按需加载，缩短启动时间；机位列表照片按可视区域懒加载并限制缓存占用，搜索输入防抖，全国地图省名标签自动避让重叠。",
+      "releaseNotes": "界面全新改版：机位列表改为照片卡片，详情、导航与分享入口更清晰；新建机位时根据当前经纬度自动填入所在地区，主题、月份、时间与标签支持一键选择。",
       "files": 8,
       "file": "shotspot.zltool",
-      "size": 791944,
-      "totalBytes": 2006735,
+      "size": 807015,
+      "totalBytes": 2058887,
       "sizeTier": "normal",
-      "sha256": "27a1790e4e923e88f606c2e9df4bac5cc7ea1d9aedae4f32fb28c488610cad3b"
+      "sha256": "e777ddddb4c2d29bc9414290435ba6307e8269b0fd8ae78046429d21060fa55d"
     }
   ]
 }
