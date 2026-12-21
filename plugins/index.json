@@ -1,13 +1,13 @@
 {
   "format": 2,
   "project": "ZenLink",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "count": 35,
   "plugins": [
     {
       "id": "com.zenlink.tool.moonphase",
       "name": "月相与银河窗口",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "code": "AST-01",
       "category": "天文与星空",
       "tagline": "月相、月出月落、银河核心可见时段与无月窗口",
@@ -26,15 +26,15 @@
       "releaseNotes": "月相日历组件补充每日照明度数据，用于看板自定义月相图标日历图。",
       "files": 10,
       "file": "moonphase.zltool",
-      "size": 328764,
-      "totalBytes": 740096,
+      "size": 330221,
+      "totalBytes": 751270,
       "sizeTier": "normal",
-      "sha256": "b2cbe8273db0df9714c698784af5cade809e9e859f1c6350ac0b27cd6d7b26b7"
+      "sha256": "470c7c18ab12518ed8e3c340201b84c8c1f24d416c6ee368357904687a59a3da"
     },
     {
       "id": "com.zenlink.tool.ndcalc",
       "name": "曝光与 ND 长曝光计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "GEN-01",
       "category": "风光与通用计算",
       "tagline": "基准快门 × ND 倍数换算目标快门，附长曝光与噪点提醒",
@@ -53,15 +53,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "ndcalc.zltool",
-      "size": 331312,
-      "totalBytes": 740384,
+      "size": 332771,
+      "totalBytes": 751558,
       "sizeTier": "normal",
-      "sha256": "4e9db8506d249809353fbd86673cd86b54d723265bfbfbfce5cf51ca92945889"
+      "sha256": "9c56e93f558d4d10b792d6e4a127542ddce68525772b1cbb76ab779e97dea171"
     },
     {
       "id": "com.zenlink.tool.portrait",
       "name": "人像焦段与机位指南",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-01",
       "category": "人像",
       "tagline": "35–200mm 各焦段拍特写/半身/全身的拍摄距离与透视建议",
@@ -77,15 +77,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "portrait.zltool",
-      "size": 144438,
-      "totalBytes": 189898,
+      "size": 145868,
+      "totalBytes": 200928,
       "sizeTier": "normal",
-      "sha256": "f5c4e0dfd9f9349de8aaebc703a9ce638c29880a78ece0d1828a7f517ffcf1cc"
+      "sha256": "2ffd611555c324106b6c8464dab9fcf7e5a8207853a4f6c29531511f8046fac5"
     },
     {
       "id": "com.zenlink.tool.shutterangle",
       "name": "快门角度与防频闪计算器",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "VID-01",
       "category": "视频",
       "tagline": "帧率 ↔ 快门角度/速度换算，50/60Hz 防频闪快门速查",
@@ -101,15 +101,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "shutterangle.zltool",
-      "size": 127212,
-      "totalBytes": 173279,
+      "size": 128643,
+      "totalBytes": 184309,
       "sizeTier": "normal",
-      "sha256": "f5335e63798a7b0be3a72a507dc75b25278c4ab2423c3c20280dfbe796d9559e"
+      "sha256": "d7fa7e7b8c50c080af9ae0508e10506adca93c9ae1147fd7a99f99f195e255fd"
     },
     {
       "id": "com.zenlink.tool.starguide",
       "name": "寻星取景器",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "code": "AST-07",
       "category": "天文与星空",
       "tagline": "按方位和高度找目标星座，查看镜头真实视场并辅助对位",
@@ -129,15 +129,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 12,
       "file": "starguide.zltool",
-      "size": 295822,
-      "totalBytes": 487504,
+      "size": 297344,
+      "totalBytes": 500514,
       "sizeTier": "normal",
-      "sha256": "a5fe88d8d5b950e562af0bc1f1efc56e457d6511d1de603a0d1688d222ada18d"
+      "sha256": "ae46c1290edac487a8f7d4d64082c564b1e1dca7c15526f5a9a9a80dd02e1187"
     },
     {
       "id": "com.zenlink.tool.startrail",
       "name": "星轨拍摄计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "AST-06",
       "category": "天文与星空",
       "tagline": "按单张曝光与间隔估算张数、星轨长度与存储",
@@ -156,15 +156,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "startrail.zltool",
-      "size": 334248,
-      "totalBytes": 741255,
+      "size": 335706,
+      "totalBytes": 752429,
       "sizeTier": "normal",
-      "sha256": "4f1a5380d8e15d24c935177c53a885ac1a636adbef1ea98cb62dd787b85f5a95"
+      "sha256": "a21fd6705643a5cf1f6d27aebd4c22e98f3bd13b624d7b481cc0f47830897263"
     },
     {
       "id": "com.zenlink.tool.shootcheck",
       "name": "拍摄前检查工作流",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "code": "GEN-08",
       "category": "风光与通用计算",
       "tagline": "分步检查拍摄计划、现场清单与分享计划",
@@ -182,15 +182,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "shootcheck.zltool",
-      "size": 135331,
-      "totalBytes": 187904,
+      "size": 136762,
+      "totalBytes": 198934,
       "sizeTier": "normal",
-      "sha256": "01240b37a45cc11969109991339d799d6981f62b0a4aa3387cdbe2b8f643e8cc"
+      "sha256": "f01036b9dce220ac0b41bc176935810d0095f9bde3d09b5ad1c40b693610fb02"
     },
     {
       "id": "com.zenlink.tool.astrostack",
       "name": "星空曝光与堆栈计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "AST-03",
       "category": "天文与星空",
       "tagline": "星空安全快门、星轨堆栈张数与月亮曝光估算",
@@ -209,15 +209,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "astrostack.zltool",
-      "size": 343448,
-      "totalBytes": 751058,
+      "size": 344906,
+      "totalBytes": 762232,
       "sizeTier": "normal",
-      "sha256": "4fa5cb6b31af52b06e4befb86bf0a150f48cb3bf3e54f196dbbd91330edf9ee3"
+      "sha256": "292a7f54712b492cc64f0e4fdabe756d1df1f258f988c5c3b0e52b0a7981cccc"
     },
     {
       "id": "com.zenlink.tool.printsize",
       "name": "像素与打印尺寸",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "code": "GEN-05",
       "category": "风光与通用计算",
       "tagline": "像素、DPI 与可打印厘米/英寸尺寸互算",
@@ -233,15 +233,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "printsize.zltool",
-      "size": 324385,
-      "totalBytes": 723104,
+      "size": 325841,
+      "totalBytes": 734278,
       "sizeTier": "normal",
-      "sha256": "e0598086fd28991f3f04b28c8ccacd456ef6f0702a2e6dafb2cc800db57cd20c"
+      "sha256": "a960d317995dcb1d5907ee2d5a2ae35dc7ff1ce2999c34c57026b2d6832a6837"
     },
     {
       "id": "com.zenlink.tool.skyevent",
       "name": "天象日历",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "AST-04",
       "category": "天文与星空",
       "tagline": "2026–2027 流星雨、日月食、满月与行星合月速查",
@@ -257,15 +257,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。",
       "files": 10,
       "file": "skyevent.zltool",
-      "size": 366879,
-      "totalBytes": 774288,
+      "size": 368332,
+      "totalBytes": 785465,
       "sizeTier": "normal",
-      "sha256": "c9f992f56236f3d50475af21646ba18fd4abbed9eeb1156b93235a51d32a9706"
+      "sha256": "54fb181cf467c67ad40d59481b505a5713a2bd4ea1131b7032f1438a46fe90eb"
     },
     {
       "id": "com.zenlink.tool.evshift",
       "name": "曝光等效换算",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "GEN-06",
       "category": "风光与通用计算",
       "tagline": "光圈、快门与 ISO 互算场景 EV 与等曝光组合",
@@ -283,15 +283,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "evshift.zltool",
-      "size": 324295,
-      "totalBytes": 727055,
+      "size": 325753,
+      "totalBytes": 738229,
       "sizeTier": "normal",
-      "sha256": "18bab8fd9bd88cdcb4c4021ede00592013d7ae8ad1eaa77798926ca418b65ccd"
+      "sha256": "4c34e60ebf06b31ef01137b5c7ea31d8f7b58de4cb794fc658305a7b79aa2bbb"
     },
     {
       "id": "com.zenlink.tool.cardcalc",
       "name": "存储卡可拍张数",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "code": "GEN-07",
       "category": "风光与通用计算",
       "tagline": "按卡容量与 RAW/JPEG 大小估算可拍张数与天数",
@@ -307,15 +307,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "cardcalc.zltool",
-      "size": 322479,
-      "totalBytes": 721574,
+      "size": 323935,
+      "totalBytes": 732748,
       "sizeTier": "normal",
-      "sha256": "95cda90048b279cd15c72d9bcd933a12189ba3c12a21cb4f5d5b7546762320bc"
+      "sha256": "7e7f95a29c3ac0a9c1695b401e045ef0c3516f6a16cdbf275ef0d9007820178d"
     },
     {
       "id": "com.zenlink.tool.lightpollution",
       "name": "光污染与暗空查询",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "code": "AST-05",
       "category": "天文与星空",
       "tagline": "离线光污染地图、Bortle 等级与 SQM 对照",
@@ -333,15 +333,15 @@
       "releaseNotes": "重新设计界面：新增离线光污染地图，可点按选点、拖动缩放、使用当前定位或手动经纬度估算 Bortle 等级；长说明与参考表默认折叠，页面更简洁。",
       "files": 8,
       "file": "lightpollution.zltool",
-      "size": 266778,
-      "totalBytes": 363858,
+      "size": 268273,
+      "totalBytes": 375772,
       "sizeTier": "normal",
-      "sha256": "d673d1e036e88f3e7f38c773298ef9db9734e5fc80e7b91835c747cc7a4596fa"
+      "sha256": "2402c010f8dec81d4bd51c855b62963a4f39cb87c547b9b54caa3704b902cb91"
     },
     {
       "id": "com.zenlink.tool.dofcalc",
       "name": "景深 / 超焦距 / 对焦堆栈",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "GEN-02",
       "category": "风光与通用计算",
       "tagline": "画幅、焦距、光圈与距离算景深，附微距堆栈步进",
@@ -359,15 +359,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "dofcalc.zltool",
-      "size": 336153,
-      "totalBytes": 744651,
+      "size": 337612,
+      "totalBytes": 755825,
       "sizeTier": "normal",
-      "sha256": "47c11fac36f4dcf1e2e5ea5428fe980c4a514e9fab8553f2aa31afea241a9cf5"
+      "sha256": "4ecdc86341ccc976b86fccd8f9f570b067a172df2736546da2f522f5e75a1bc3"
     },
     {
       "id": "com.zenlink.tool.wbguide",
       "name": "白平衡与色温速查",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "GEN-04",
       "category": "风光与通用计算",
       "tagline": "常见光源色温、白平衡预设与偏色修正方向",
@@ -383,15 +383,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "wbguide.zltool",
-      "size": 174460,
-      "totalBytes": 221962,
+      "size": 175892,
+      "totalBytes": 232992,
       "sizeTier": "normal",
-      "sha256": "ed09b52c412d99fcf6419e7780a666e40cc81c6993491c196119e6a2a9ae1d93"
+      "sha256": "9d9db6667f770ec6f3c13b2015c19add908729b09207b989812e4a4278334b1f"
     },
     {
       "id": "com.zenlink.tool.tides",
       "name": "潮汐与滩涂窗口",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "code": "BIRD-01",
       "category": "观鸟与自然",
       "tagline": "沿海站点近似潮汐、低潮窗口与月相潮汐关系",
@@ -410,15 +410,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 10,
       "file": "tides.zltool",
-      "size": 370506,
-      "totalBytes": 778054,
+      "size": 371963,
+      "totalBytes": 789228,
       "sizeTier": "normal",
-      "sha256": "d620f1cc6eaa509be846eda5f2bf7e0f470b1b3ecc13ddf94c9e99756c41c6c6"
+      "sha256": "c96d92e62c8fe4a046dbad375702475524de5599fe3f873c5a3b30a62a25b216"
     },
     {
       "id": "com.zenlink.tool.colorcast",
       "name": "色温校正与滤镜换算",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-08",
       "category": "人像",
       "tagline": "按色温差推荐 CTO/CTB 滤色片组合",
@@ -434,15 +434,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "colorcast.zltool",
-      "size": 131851,
-      "totalBytes": 174416,
+      "size": 133282,
+      "totalBytes": 185446,
       "sizeTier": "normal",
-      "sha256": "fc5c45dc9f56f18578b5887ce01ce19bb364b7a0a4ce95c407e29487eec6d9de"
+      "sha256": "78bc7010a68e7ef953946a51ab67a638c9eea400382a274853016f9658513024"
     },
     {
       "id": "com.zenlink.tool.flashcalc",
       "name": "闪光灯 / 补光功率计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "POR-03",
       "category": "人像",
       "tagline": "GN、距离、ISO、ND 与高速同步换算输出档位",
@@ -460,15 +460,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "flashcalc.zltool",
-      "size": 338544,
-      "totalBytes": 748694,
+      "size": 340000,
+      "totalBytes": 759868,
       "sizeTier": "normal",
-      "sha256": "92938baa5e7696c697244f2b65cac2b88cd8fc2777f27d5aa0734ec8fa485d28"
+      "sha256": "5671b68d11eb988f62632abf3360d8bd59ebfa485b05d53b55859fa7aaea13a0"
     },
     {
       "id": "com.zenlink.tool.timecode",
       "name": "时间码与帧数换算",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "VID-08",
       "category": "视频",
       "tagline": "时间码、总帧数与时长互算，支持常用视频帧率",
@@ -484,15 +484,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "timecode.zltool",
-      "size": 119544,
-      "totalBytes": 164923,
+      "size": 120976,
+      "totalBytes": 175953,
       "sizeTier": "normal",
-      "sha256": "40ff5f4a77a6b923b39ddeae7049a7028e50067e8d4039245f2f844ec3ffc64d"
+      "sha256": "72bf63b6af5a4e04854f22dca3f8b1ad82642062792a4476d5bdfb505f45e8bb"
     },
     {
       "id": "com.zenlink.tool.lighting",
       "name": "人像布光图解",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-04",
       "category": "人像",
       "tagline": "经典布光光位、光比与灯位示意",
@@ -508,15 +508,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "lighting.zltool",
-      "size": 181872,
-      "totalBytes": 231548,
+      "size": 183305,
+      "totalBytes": 242578,
       "sizeTier": "normal",
-      "sha256": "70b2adfddbec730e5513efa502f5e62b6fd51a3973a38175de7ce5642b268aca"
+      "sha256": "ef04d8997863c411e799c06cc2657b34f3fe6c030e51563c43696ed39fc6f7a8"
     },
     {
       "id": "com.zenlink.tool.skinwb",
       "name": "肤色与白平衡速查",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-05",
       "category": "人像",
       "tagline": "各光线场景白平衡、肤色偏色诊断与修正方向",
@@ -532,15 +532,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "skinwb.zltool",
-      "size": 177915,
-      "totalBytes": 225008,
+      "size": 179346,
+      "totalBytes": 236038,
       "sizeTier": "normal",
-      "sha256": "dec9d54923ba30fc0c3f32146211cb1c330ad24596da57ef11e343579cc8d90d"
+      "sha256": "0e5a2917eeedebcf7e5325e2c87663ead8b60b9fdcadf102ac40e945444f7b57"
     },
     {
       "id": "com.zenlink.tool.posing",
       "name": "人像摆姿与引导口令卡",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-06",
       "category": "人像",
       "tagline": "单人/情侣/儿童/团体姿态卡、手眼要点与破冰口令",
@@ -556,15 +556,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "posing.zltool",
-      "size": 206072,
-      "totalBytes": 253463,
+      "size": 207506,
+      "totalBytes": 264499,
       "sizeTier": "normal",
-      "sha256": "19a15e9f429a41edb142bf8dbfa20fa8fa8090b7cd26552273aec96e8467c771"
+      "sha256": "396fea420e66999e6ca03469b8ff87cf9bc21466ed27ee52eaeb24c39d9f3ea7"
     },
     {
       "id": "com.zenlink.tool.idspec",
       "name": "证件照 / 形象照规格助手",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "POR-07",
       "category": "人像",
       "tagline": "一寸/二寸/护照/签证尺寸、像素与打印排版张数",
@@ -580,15 +580,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "idspec.zltool",
-      "size": 151758,
-      "totalBytes": 198362,
+      "size": 153192,
+      "totalBytes": 209392,
       "sizeTier": "normal",
-      "sha256": "2a5ee088fdcdf85040dae5bb093ad5ec96343c5b8fb1007ae1f0b4295ca3c7a6"
+      "sha256": "11973e5f8be59c12dda5e3a6ac93c14d6fbdcd0e39439bf7dc91e21c931f3e23"
     },
     {
       "id": "com.zenlink.tool.focusmarks",
       "name": "跟焦标记与视频景深",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "VID-03",
       "category": "视频",
       "tagline": "景深范围、超焦距与可打印跟焦刻度条",
@@ -604,15 +604,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "focusmarks.zltool",
-      "size": 142532,
-      "totalBytes": 192586,
+      "size": 143969,
+      "totalBytes": 203622,
       "sizeTier": "normal",
-      "sha256": "d44f7a8adbb2cfc922b58bdcbfc115d4915e1da43ca1cb5640f68f2c0bc3bad4"
+      "sha256": "b1bdbb7b5a9d7be70769092a66c9d0a837865e87fcb564868306835e203c1352"
     },
     {
       "id": "com.zenlink.tool.slate",
       "name": "场记板与场记本",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "code": "VID-04",
       "category": "视频",
       "tagline": "全屏电子场记板、镜头记录与表格导出",
@@ -630,15 +630,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "slate.zltool",
-      "size": 132375,
-      "totalBytes": 183933,
+      "size": 133808,
+      "totalBytes": 194963,
       "sizeTier": "normal",
-      "sha256": "940d04016da9e160206825652dabc2b953cdaca893ba46340c29a63ede5a70d5"
+      "sha256": "244166ab284a096e82f718f07f49bc4319a6634469e6bc257396953aaa9a73ba"
     },
     {
       "id": "com.zenlink.tool.videocodec",
       "name": "尼康 Z 视频规格与编码速查",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "VID-05",
       "category": "视频",
       "tagline": "Z8/Z9/Z6III/ZR 等内录编码、裁切与存储卡速查",
@@ -654,15 +654,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "videocodec.zltool",
-      "size": 153385,
-      "totalBytes": 198838,
+      "size": 154816,
+      "totalBytes": 209868,
       "sizeTier": "normal",
-      "sha256": "66b478d667216f8523686b44f8f6dcb90c6b78b9aebe80bf37f5e7f821956fa4"
+      "sha256": "c45bc3cb6066c76512c56f4ff357d63ece8d35055fb7dc42b9e7ae1c13744c7c"
     },
     {
       "id": "com.zenlink.tool.shotlistvideo",
       "name": "分镜 / B-roll / 采访清单",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "code": "VID-06",
       "category": "视频",
       "tagline": "分镜模板、B-roll 必拍、采访问题与竖屏安全区",
@@ -678,15 +678,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 7,
       "file": "shotlistvideo.zltool",
-      "size": 191083,
-      "totalBytes": 237818,
+      "size": 192512,
+      "totalBytes": 248848,
       "sizeTier": "normal",
-      "sha256": "2db48ca0fae041e3db0f84820cca79d52f3d8359e7174c6c79a6fe52ab09e9bd"
+      "sha256": "a723a1a1d65e3cacc8f69fd621ec869fa97e13611484244a43fd98d985b823f7"
     },
     {
       "id": "com.zenlink.tool.timelapse",
       "name": "延时与移动延时计算器",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "code": "VID-07",
       "category": "视频",
       "tagline": "间隔/张数算成片时长与存储，移动延时算步距行程",
@@ -704,15 +704,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "timelapse.zltool",
-      "size": 353725,
-      "totalBytes": 770223,
+      "size": 355185,
+      "totalBytes": 781401,
       "sizeTier": "normal",
-      "sha256": "b63da05436006c78d0c306a0b0b37b555f11238d100b5c25dc327758fbc42271"
+      "sha256": "87c0137db734a60ba9bb39ea022ce20409115e6a0d86bb587bfba0ca7d7ff3fc"
     },
     {
       "id": "com.zenlink.tool.sunrise",
       "name": "日出日落与黄金时刻",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "code": "AST-02",
       "category": "天文与星空",
       "tagline": "日出日落、黄金与蓝调时刻、晨昏三阶段、太阳方位与影子长度",
@@ -731,15 +731,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 10,
       "file": "sunrise.zltool",
-      "size": 341258,
-      "totalBytes": 765678,
+      "size": 342715,
+      "totalBytes": 776852,
       "sizeTier": "normal",
-      "sha256": "1da069af6f3dcc0ef066a952a474148a3f4ff5b7f504ba63c027cec91be1759f"
+      "sha256": "b1fb713bc42cb90477311b07caf1baaa08bf189c2b307d48fc1aac6fc1a40ccb"
     },
     {
       "id": "com.zenlink.tool.framing",
       "name": "构图视野计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "GEN-03",
       "category": "风光与通用计算",
       "tagline": "按画幅、焦距、距离算月亮/太阳/鸟体画面占比与拍满所需焦距",
@@ -757,15 +757,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "framing.zltool",
-      "size": 343364,
-      "totalBytes": 766827,
+      "size": 344824,
+      "totalBytes": 778003,
       "sizeTier": "normal",
-      "sha256": "82c9d9ebfbb49a456c1f3588bcc26bc0185b1d62d75d168125339d6fed14dcdc"
+      "sha256": "f479e5dbdcb0ea4c96e71314f8888a0e1dc40586db1daf853b7041a7d13fafa3"
     },
     {
       "id": "com.zenlink.tool.bokeh",
       "name": "人像景深与背景虚化计算器",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "POR-02",
       "category": "人像",
       "tagline": "算景深、背景弥散圆大小，以及全身/半身/特写背景多远能虚化",
@@ -783,15 +783,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "bokeh.zltool",
-      "size": 337312,
-      "totalBytes": 747293,
+      "size": 338767,
+      "totalBytes": 758469,
       "sizeTier": "normal",
-      "sha256": "5eecfd7376761dd05beb96c371947849520e99171414cc51fc2c942dade3fc6b"
+      "sha256": "ec86dbffa79292c034b4455c0af58a784c7b22e8ba74590b7c09b6fbc6383fee"
     },
     {
       "id": "com.zenlink.tool.videobitrate",
       "name": "视频码率 / 时长 / 存储计算器",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "code": "VID-02",
       "category": "视频",
       "tagline": "码率与时长算文件体积、剩余存储可录时长、存储卡速度等级",
@@ -807,15 +807,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。",
       "files": 10,
       "file": "videobitrate.zltool",
-      "size": 327917,
-      "totalBytes": 734807,
+      "size": 329374,
+      "totalBytes": 745981,
       "sizeTier": "normal",
-      "sha256": "2134ae442456c3c46cc8a3843664fc22b1ef71e208615dde7958bdd79af14f6d"
+      "sha256": "5461bfcb13931503f0a22fea725da538a7433da4d0baf4447300bb8f18697baf"
     },
     {
       "id": "com.zenlink.tool.birdwatch",
       "name": "鸟况与迁徙日历",
-      "version": "1.3.2",
+      "version": "1.3.3",
       "code": "BIRD-02",
       "category": "观鸟与自然",
       "tagline": "全国鸟种地图下钻到县、地区记录统计、候鸟迁徙日历与鸟种分布图",
@@ -831,15 +831,15 @@
       "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。",
       "files": 13,
       "file": "birdwatch.zltool",
-      "size": 1306576,
-      "totalBytes": 3288515,
+      "size": 1308037,
+      "totalBytes": 3299706,
       "sizeTier": "normal",
-      "sha256": "6d5216a45e5acd8c6f1c4469e730019b5157719218c4d544d164cfaad1a03533"
+      "sha256": "e11bffb144455830450910dfdb9751b3c386b88463b26e9710dfdd6bce8e6410"
     },
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -860,15 +860,15 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 8,
       "file": "shotspot.zltool",
-      "size": 814167,
-      "totalBytes": 2075149,
+      "size": 815770,
+      "totalBytes": 2088913,
       "sizeTier": "normal",
-      "sha256": "0e7386076dc181e386a0ad42388a117cfd4ec6a85ffec5e354118e859c7c9819"
+      "sha256": "cf5a0f273137fea8c844d5a8fa1a96917e85afec9c24740600d4296d09358227"
     },
     {
       "id": "com.zenlink.tool.pclook",
       "name": "尼康预设对比",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "code": "GEN-10",
       "category": "风光与通用计算",
       "tagline": "选尼康优化校准预设，拖动分割线看前后对比",
@@ -884,10 +884,10 @@
       "releaseNotes": "界面精简：长说明与参考表默认折叠。",
       "files": 11,
       "file": "pclook.zltool",
-      "size": 235816,
-      "totalBytes": 374228,
+      "size": 237246,
+      "totalBytes": 385258,
       "sizeTier": "normal",
-      "sha256": "ca832d808b1a4ac253cc66734e774ed568d292d59420a1c66cc30c506e81030d"
+      "sha256": "16984baa670135a81f62e002623f65aed9a60fd9eccc5ddbe433c1c607346f13"
     }
   ]
 }
