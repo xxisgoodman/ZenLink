@@ -1,14 +1,14 @@
 {
-  "version": "0.23.78",
-  "tag": "v0.23.78",
-  "notes": "- 看板卡片去掉渐变与插画背景，统一为纯色卡片；月相日历、鸟类热度与天象日历改为紧凑的 4×2 布局\n- 「光污染与暗空查询」插件重做：新增离线光污染地图，支持点按选点、拖动平移与缩放，查看 Bortle 等级、SQM 与银河可见度；支持当前定位、手动经纬度与国内暗空目的地参考\n- 插件界面整体精简：长说明与参考表默认折叠，移除星空堆栈、景深、ND、打印尺寸、延时与码率等计算器中多余的图表，页面更紧凑\n- 天象日历默认展示 12 条事件，可点「显示更多」继续展开；鸟类分布详情去掉冗余统计图与趋势图\n- 修复色温插件在需要加冷时色片推荐与计算异常的问题",
-  "apkName": "ZenLink-0.23.78.apk",
-  "sizeBytes": 16986078,
-  "sha256": "62a1954bcbf9c69ea68ff590e60b14580a7f6e4f135948c1cd1ec2924e0f30b9",
+  "version": "0.24.0",
+  "tag": "v0.24.0",
+  "notes": "- 看板新增 5 种数据可视化：本地作品近 7 天导入改为日历热力图，月相日历改为每日自定义月相图标日历图，全年鸟类热度改为全年日历热力图，重点地区鸟种数改为中国地图柱状变形动画，月面照明改为潮汐进度样式\n- 看板编辑模式支持点击页码圆点切换页面继续拖动卡片，编辑面板新增「全部显示」与已显示数量提示，被隐藏的卡片可一键恢复显示\n- 插件页自动检测在线更新，发现新版本时在插件列表顶部提示并可直接前往更新；「安装与关于」页无需展开在线列表即可看到更新卡片，支持查看更新说明、单独更新或一键更新普通插件\n- 月相与银河窗口插件更新至 1.3.4，为月相日历组件补充每日照明度数据",
+  "apkName": "ZenLink-0.24.0.apk",
+  "sizeBytes": 20112921,
+  "sha256": "0a0170bd98b62844fd3985ec31bf630771469bbc03a61fcf8b34b8623b296f82",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.23.78/ZenLink-0.23.78.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.23.78/ZenLink-0.23.78.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.0/ZenLink-0.24.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.0/ZenLink-0.24.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-21T06:58:14+08:00"
+  "generatedAt": "2026-12-22T06:53:37+08:00"
 }
