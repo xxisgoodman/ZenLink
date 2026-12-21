@@ -161,14 +161,15 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 ### 5.1 基本要求
 
 - 单页/多页均可，但**所有 HTML/CSS/JS/数据与第三方库都在包内**；默认离线运行，只有声明并获得 `network` 权限后才可请求外部 HTTPS 数据接口（见 §6.5），不得远程加载核心脚本、样式、字体或图表库。
-- 图表默认使用本地打包的 ECharts（见 §7.3），字体默认使用本地打包的 Maple Font 子集（见 §7.2）。
+- 图表默认使用本地打包的 ECharts（见 §7.3）；正文字体与 App 的 Mochi 规范一致（系统 Noto Sans），数值等宽仍用本地打包的 Maple Font 子集（见 §7.2）。
 - 必须包含 `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">`。
 - 适配竖屏手机（约 320–430dp 宽）与横屏；避免固定像素宽度导致横向滚动。
-- 背景建议使用 App 同款深色配色：
-  - 背景 `#08090A` / 面板 `#18191C` / 卡片 `#1B1C1F`
-  - 主文字 `#F4F4F5` / 次文字 `#8A8A8E`
-  - 主强调色（黄）`#FFE100` / 强调色上的深色文字 `#141005`
-  - 危险色 `#F04E52` / 成功色 `#2EC76B`
+- 背景与组件统一使用 `assets/zenlink-sdk.css` 的 Mochi v2 设计 Token：
+  - 背景 `#0B100E` / 卡片 `#161D1A` / 次级面板 `#1C2421` / 高层面板 `#242D29`
+  - 主文字 `#E4ECE8` / 次级文字 `#BFC9C4` / 弱文字 `#8B9792`
+  - 主强调色（青绿，seed #2B6A5A）`#8BD5C2` / 强调色上的深色文字 `#06231E`
+  - 危险色 `#FF9E9E` / 成功色 `#9BE3B0` / 警告色 `#F4C97A` / 信息色 `#8FB8FF`
+  - 圆角：小 12px / 中 18px / 分组卡片 26px
 - 所有可点击控件触控区域 ≥ 44×44 px；输入框使用 `font-size: 16px` 以上避免 iOS/Android 自动缩放。
 - 需要确认/输入时，可声明 `dialog` 权限并使用 `ZL.dialog()` 或页面 `alert()/confirm()/prompt()`（由宿主原生弹窗统一呈现）；未声明 `dialog` 时不要依赖弹窗做关键交互，改用页内提示或状态条。
 - 不要依赖 `history.pushState` 或页面跳转；导航由 App 顶栏返回键负责。
@@ -670,18 +671,19 @@ ZL.exchange.clear();                    // 清空交接区
 
 ### 7.1 视觉与体验
 
-- 与 App 一致的深色 HUD 风格：深底、细描边圆角卡片（12–18px）、黄色 `#FFE100` 只用于主按钮与关键数字、正文灰白分级。
-- 顶部不要自造假标题栏（App 已有返回键 + 插件名 + `code · category` + 离线标签）；页面从内容开始即可。
-- 卡片间距 10–12px，页面左右留白 16–18px，底部留 28–32px 安全区。
+- 与 App 的 Mochi 设计系统一致：深色分组底、26px 大圆角卡片、青绿色强调色 `#8BD5C2`、Noto Sans 正文（15px / 1.55）与数字等宽 Maple Font；不使用旧版黄色 HUD 皮肤。
+- 组件统一走 SDK 类名（`.card` / `.chips` / `.chip` / `.btn` / `.field` / `.kv` / `.pill` / `.fold` / `.table-wrap` / `.zl-steps` / `.zl-check` / `.zl-toast`），不要在插件里自造一套按钮或卡片风格。
+- 顶部不要自造假标题栏（App 已有 MochiTitleBar：返回键 + 插件名 + `code · category` + 离线标签）；页面从内容开始即可。
+- 卡片间距 14px，页面左右留白 16px，底部留 32px 安全区。
 - 数值输入使用 `inputmode="decimal"` 或 `"numeric"`，方便手机数字键盘。
 - 结果区域保持稳定高度，避免每次输入导致页面跳动。
 - 重要结果/表格较长时可横向滚动容器 `overflow-x:auto`，不要让整个页面横向滚动。
 - 文案面向普通拍摄用户：简洁、易懂、少用开发术语，不解释插件如何工作（详见 §5.1.1）；不使用营销夸张词；数据口径不确定时在页面底部标注「估算/仅供参考」。
 - 需要打印的刻度条可加 `@media print` 样式，但默认按手机屏幕优化。
 
-### 7.2 字体规范（Maple Font）
+### 7.2 字体规范（Mochi 正文 + Maple 数字）
 
-插件默认字体统一使用 [Maple Font](https://github.com/subframe7536/maple-font)（推荐 `Maple Mono NF CN` 或 `Maple Mono CN`，覆盖中文、英文、数字与符号，等宽数字适合参数表与计算器）。
+正文与标题跟随 App 的 Mochi 规范使用系统 Noto Sans（`font-family: "Noto Sans SC", "Noto Sans CJK SC", system-ui, sans-serif`）；数值、参数表、时间码等需要等宽对齐的文本使用随包打包的 [Maple Font](https://github.com/subframe7536/maple-font) 子集（`--zl-mono`，推荐 `Maple Mono NF CN` 或 `Maple Mono CN`）。
 
 - **随包本地化**：把字体子集文件放在包内（如 `assets/fonts/maple-subset.woff2`），用 `@font-face` 引入；禁止使用在线字体 CDN 或 Google Fonts。
 - **按需子集化**：完整 Maple Font 体积较大，需按插件实际用到的汉字、数字、符号生成子集（建议 `woff2`），避免触及单文件 16 MB / 总大小 32 MB / 160 个文件的上限。
@@ -697,7 +699,9 @@ ZL.exchange.clear();                    // 清空交接区
 }
 
 :root {
-  font-family: "Maple Mono NF CN", "Maple Mono CN", ui-monospace, "Noto Sans CJK SC", system-ui, monospace;
+  --zl-font: "Noto Sans SC", "Noto Sans CJK SC", "Noto Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --zl-mono: "Maple Mono NF CN", "Maple Mono CN", ui-monospace, "Noto Sans CJK SC", monospace;
+  font-family: var(--zl-font);
   font-variant-numeric: tabular-nums;
 }
 ```
@@ -708,7 +712,7 @@ ZL.exchange.clear();                    // 清空交接区
 
 - 将 `echarts.min.js` 放到包内（如 `vendor/echarts.min.js`），通过 `<script src="vendor/echarts.min.js"></script>` 引入；体积紧张时可用 ECharts 官方在线定制构建，只包含所需图表与组件。
 - 页面无图表需求时不要打包 ECharts；不要为了一个小进度条引入整套图表库。
-- 使用 App 深色配色：坐标轴/网格 `#2A2B30` 或 `rgba(255,255,255,.08)`，次要文字 `#8A8A8E`，主数据 `#FFE100`，危险/异常 `#F04E52`，正常/成功 `#2EC76B`；图表文字使用 Maple Font。
+- 使用 App 深色 Mochi 配色：坐标轴 `#3A4540` / 网格 `rgba(255,255,255,.08)`，次要文字 `#8B9792`，主数据 `#8BD5C2`，危险/异常 `#FF9E9E`，正常/成功 `#9BE3B0`，警告 `#F4C97A`；图表文字用 Noto Sans，数值刻度可用 Maple Font。
 - 移动端优先：容器给定明确高度，监听容器尺寸变化调用 `chart.resize()`；图表外提供关键数值或可展开的数据表，避免只能靠触摸提示读数。
 - 地图类图表不要请求在线 GeoJSON，所需地图数据必须本地打包；数据为空或网络失败时显示空状态/离线提示，不要显示破损画布。
 - 页面关闭或切换时调用 `chart.dispose()`，移除 resize 监听，避免内存泄漏。
