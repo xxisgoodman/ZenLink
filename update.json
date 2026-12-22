@@ -1,14 +1,14 @@
 {
-  "version": "0.45.0",
-  "tag": "v0.45.0",
-  "notes": "- 新增购买订单引导、设备码安全预填、激活码导入、兑换失败保留与换机申请流程",
-  "apkName": "ZenLink-0.45.0.apk",
+  "version": "0.46.0",
+  "tag": "v0.46.0",
+  "notes": "- 新增退款分情处理、教程来源标记、兼容报告隐私处理、一次性推荐与价格实验规则",
+  "apkName": "ZenLink-0.46.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "18ba4e1287975956d099d8166b4b574bb6db8c837b071b46f0419e83673d9de9",
+  "sha256": "aef597da92153040ed3f90267f84e1dc0488bc5443c5f746767d78a344945f11",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.45.0/ZenLink-0.45.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.45.0/ZenLink-0.45.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.46.0/ZenLink-0.46.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.46.0/ZenLink-0.46.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T05:40:58+08:00"
+  "generatedAt": "2026-12-23T05:53:11+08:00"
 }
