@@ -1,14 +1,14 @@
 {
-  "version": "0.33.0",
-  "tag": "v0.33.0",
-  "notes": "- 相册投影单次遍历并新增字节预算图片缓存，取景帧内容不变时复用解码，插件 WebView 记录首屏与生命周期耗时",
-  "apkName": "ZenLink-0.33.0.apk",
+  "version": "0.34.0",
+  "tag": "v0.34.0",
+  "notes": "- 新增受保护文件删除保护、多机位档案规则、持久化传图任务、续传内容校验与原子发布",
+  "apkName": "ZenLink-0.34.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "74944d3449feab94dcaae8742cc1b46d565047fb97cf2a0267aa747a15259c4e",
+  "sha256": "2918924be0c5177d78ba23b77178ae8fff57044a393c2f856bc2f750236babd6",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.33.0/ZenLink-0.33.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.33.0/ZenLink-0.33.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.34.0/ZenLink-0.34.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.34.0/ZenLink-0.34.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T03:05:30+08:00"
+  "generatedAt": "2026-12-23T03:19:11+08:00"
 }
