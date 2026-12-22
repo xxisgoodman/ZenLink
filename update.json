@@ -1,14 +1,14 @@
 {
-  "version": "0.24.3",
-  "tag": "v0.24.3",
-  "notes": "- 整套界面统一使用同一套语义色：浅色、深色、纯黑和高对比度下，状态提示、插件主题与页面卡片保持一致\n- 普通页面跟随系统字体大小放大（最高 2 倍），设置、列表和说明文字更大更清楚；取景界面保持紧凑布局\n- 横屏刘海屏下，顶栏标题、返回和关闭等关键按钮会避开挖孔，页面背景仍铺满屏幕\n- 统一弹窗、半屏面板与全屏页面的使用规则：短确认用弹窗，短操作用半屏，长内容用全屏",
-  "apkName": "ZenLink-0.24.3.apk",
+  "version": "0.24.4",
+  "tag": "v0.24.4",
+  "notes": "- 修复横屏时授权与激活、支持作者、关于与帮助、工作台与看板页面的内容宽度和左右边距不一致的问题，统一为居中内容列\n- 授权规则明确为只影响插件功能：下载与自动导入不再有任何每日限额判断",
+  "apkName": "ZenLink-0.24.4.apk",
   "sizeBytes": 20092145,
-  "sha256": "f7a14ed889bab9dd3957ebfbbf64a565428c6ccceb964b6e1cf7667d769582e6",
+  "sha256": "f7293f30ce3f14cf62ff679250bbe0472ddd5d543a478a10167c0f5b172c8935",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.3/ZenLink-0.24.3.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.3/ZenLink-0.24.3.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.4/ZenLink-0.24.4.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.4/ZenLink-0.24.4.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-22T22:01:53+08:00"
+  "generatedAt": "2026-12-22T22:56:35+08:00"
 }
