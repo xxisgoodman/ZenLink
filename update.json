@@ -1,14 +1,14 @@
 {
-  "version": "0.24.1",
-  "tag": "v0.24.1",
-  "notes": "- 界面整体改用 Mochi 设计：圆角分组卡片、胶囊按钮、统一字阶与浅色/深色主题，主页面标题统一到顶栏居中显示\n- 设置、外观、连接、授权与关于页面统一布局和切换动效，外观中的主题模式、取色算法、纯黑背景、玻璃材质与顶栏样式即时生效\n- 首次使用引导改为全屏左右滑动分页：应用介绍、使用前注意事项、连接相机前必读与准备就绪\n- 重新设计 WiFi 与蓝牙配对流程：配对模式选择、已配对相机卡片、推荐说明弹窗、配对步骤图文引导；WiFi 地址支持一键粘贴、自动规整、格式校验与最近成功地址\n- 插件中心统一界面风格：安装与关于、在线市场与更新、权限中心、插件管理与权限确认弹窗；插件空态可直接进入在线市场，连接失败时可一键复制诊断信息\n- 插件界面跟随 App 浅色/深色主题，图表与组件样式同步更新；修复横屏页面留白与刘海遮挡等问题",
-  "apkName": "ZenLink-0.24.1.apk",
+  "version": "0.24.2",
+  "tag": "v0.24.2",
+  "notes": "- 相册页顶栏改为居中标题，多选时直接显示已选数量、全选和完成；离线相册空态改用分组卡片样式\n- 看板卡片的圆角与配色统一，成功、提醒和蓝调时段等状态色会随浅色 / 深色主题自动调整，更容易分辨\n- 修复「寻章摘影」看板卡片只显示 4 枚徽章时上下留出大片空白的问题",
+  "apkName": "ZenLink-0.24.2.apk",
   "sizeBytes": 20092145,
-  "sha256": "d2306240cf3ed1a74b08c60bf47faff097feaf92c1ec77ab420c55bc1658169c",
+  "sha256": "1f926bc99d0cd00ae98b55733c809ae32229c8107c9cf3c8abc60b7acbaa2825",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.1/ZenLink-0.24.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.1/ZenLink-0.24.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.2/ZenLink-0.24.2.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.2/ZenLink-0.24.2.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-22T16:11:38+08:00"
+  "generatedAt": "2026-12-22T20:59:27+08:00"
 }
