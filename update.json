@@ -1,14 +1,14 @@
 {
-  "version": "0.24.4",
-  "tag": "v0.24.4",
-  "notes": "- 修复横屏时授权与激活、支持作者、关于与帮助、工作台与看板页面的内容宽度和左右边距不一致的问题，统一为居中内容列\n- 授权规则明确为只影响插件功能：下载与自动导入不再有任何每日限额判断",
-  "apkName": "ZenLink-0.24.4.apk",
+  "version": "0.25.0",
+  "tag": "v0.25.0",
+  "notes": "- 横屏只在拍摄主页、即时取景、照片与视频查看以及地图、星图、分镜类插件中可用，其他页面固定为竖屏\n- Wi-Fi 连接改用统一的会话状态与代号：快速切换相机、连接中取消或连续重连时，旧连接的延迟回调不再影响新会话\n- 取景与下载的取消改为在帧/事务边界收尾，超时后自动结束任务并重建会话，避免相机卡住",
+  "apkName": "ZenLink-0.25.0.apk",
   "sizeBytes": 20092145,
-  "sha256": "f7293f30ce3f14cf62ff679250bbe0472ddd5d543a478a10167c0f5b172c8935",
+  "sha256": "ebf4083da4411399371ee6923d2516362138834953bb1b1fa2af63938b36ebba",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.24.4/ZenLink-0.24.4.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.24.4/ZenLink-0.24.4.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.25.0/ZenLink-0.25.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.25.0/ZenLink-0.25.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-22T22:56:35+08:00"
+  "generatedAt": "2026-12-22T23:40:43+08:00"
 }
