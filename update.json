@@ -1,14 +1,14 @@
 {
-  "version": "0.50.1",
-  "tag": "v0.50.1",
-  "notes": "- 修复设置页面闪退，Wi-Fi 配对失败后正确关闭机身会话，重试与兼容模式不再误报「机身拒绝」",
-  "apkName": "ZenLink-0.50.1.apk",
-  "sizeBytes": 20124909,
-  "sha256": "c6ee512188b2a7488eed62e9e87b2442e0b0c16aac345fcecd63479c2312b566",
+  "version": "0.51.0",
+  "tag": "v0.51.0",
+  "notes": "- 新增 USB-C PTP 立项门禁、云协作隐私边界、第三方作者发布与结算规则；补充插件降级三态测试、逐包真机回归矩阵与报告",
+  "apkName": "ZenLink-0.51.0.apk",
+  "sizeBytes": 20124913,
+  "sha256": "fe4f87b240891ecc08ad6eff1de5d4e121ccbd1dd2b670723fa5749657425d8a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.50.1/ZenLink-0.50.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.50.1/ZenLink-0.50.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.51.0/ZenLink-0.51.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.51.0/ZenLink-0.51.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T07:38:57+08:00"
+  "generatedAt": "2026-12-23T07:53:25+08:00"
 }
