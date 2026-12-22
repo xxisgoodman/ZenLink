@@ -1,14 +1,14 @@
 {
-  "version": "0.43.0",
-  "tag": "v0.43.0",
-  "notes": "- 新增方案统一标识、状态分片重组、启动分期、组件目录与性能发布门禁",
-  "apkName": "ZenLink-0.43.0.apk",
+  "version": "0.44.0",
+  "tag": "v0.44.0",
+  "notes": "- 新增桥接能力协商、流式文件授权、相机订阅、受控参数建议与插件签名校验",
+  "apkName": "ZenLink-0.44.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "350fb48b4a90330028f68e9ea4b6e2c451b3d2f70f285fc8db8a70c0b972e2b3",
+  "sha256": "0f4027fdd4e085d43c958bcf2e06e06b038b4d06ba76f249cecec20b710a59b8",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.43.0/ZenLink-0.43.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.43.0/ZenLink-0.43.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.44.0/ZenLink-0.44.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.44.0/ZenLink-0.44.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T05:15:13+08:00"
+  "generatedAt": "2026-12-23T05:26:28+08:00"
 }
