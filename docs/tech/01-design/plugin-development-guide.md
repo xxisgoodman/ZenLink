@@ -164,12 +164,12 @@ zip 包内可以把 `manifest.json` 与入口文件直接放在 zip 根目录，
 - 图表默认使用本地打包的 ECharts（见 §7.3）；正文字体与 App 的 Mochi 规范一致（系统 Noto Sans），数值等宽仍用本地打包的 Maple Font 子集（见 §7.2）。
 - 必须包含 `<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">`。
 - 适配竖屏手机（约 320–430dp 宽）与横屏；避免固定像素宽度导致横向滚动。
-- 背景与组件统一使用 `assets/zenlink-sdk.css` 的 Mochi v2 设计 Token：
-  - 背景 `#0B100E` / 卡片 `#161D1A` / 次级面板 `#1C2421` / 高层面板 `#242D29`
-  - 主文字 `#E4ECE8` / 次级文字 `#BFC9C4` / 弱文字 `#8B9792`
-  - 主强调色（青绿，seed #2B6A5A）`#8BD5C2` / 强调色上的深色文字 `#06231E`
-  - 危险色 `#FF9E9E` / 成功色 `#9BE3B0` / 警告色 `#F4C97A` / 信息色 `#8FB8FF`
-  - 圆角：小 12px / 中 18px / 分组卡片 26px
+- 背景与组件统一使用 `assets/zenlink-sdk.css` 的 v3 语义变量（`--zl-*`）：颜色由宿主按当前主题（浅色 / 深色 / 纯黑 / 高对比）注入，**禁止在插件里写死深色十六进制背景或文字色**：
+  - 画布与容器：`--zl-bg` / `--zl-surface` / `--zl-surface-2` / `--zl-surface-3`
+  - 文字：`--zl-ink` / `--zl-ink-2` / `--zl-muted`
+  - 强调与状态：`--zl-accent` / `--zl-accent-ink` / `--zl-accent-wash`，`--zl-good` / `--zl-warn` / `--zl-err` / `--zl-info` 及 `-wash` 底色
+  - 主题跟随：宿主注入 `data-theme` 与变量并触发 `zenlink:theme` 事件，SDK 提供 `ZenLinkTheme.apply(theme, colors)`；切换主题即时更新，无需重新加载
+  - 圆角：小 12px / 中 18px / 分组卡片 26px；层级优先用容器底色分层，不再用 1dp 描边卡片
 - 所有可点击控件触控区域 ≥ 44×44 px；输入框使用 `font-size: 16px` 以上避免 iOS/Android 自动缩放。
 - 需要确认/输入时，可声明 `dialog` 权限并使用 `ZL.dialog()` 或页面 `alert()/confirm()/prompt()`（由宿主原生弹窗统一呈现）；未声明 `dialog` 时不要依赖弹窗做关键交互，改用页内提示或状态条。
 - 不要依赖 `history.pushState` 或页面跳转；导航由 App 顶栏返回键负责。
@@ -671,7 +671,7 @@ ZL.exchange.clear();                    // 清空交接区
 
 ### 7.1 视觉与体验
 
-- 与 App 的 Mochi 设计系统一致：深色分组底、26px 大圆角卡片、青绿色强调色 `#8BD5C2`、Noto Sans 正文（15px / 1.55）与数字等宽 Maple Font；不使用旧版黄色 HUD 皮肤。
+- 与 App 的 Mochi 设计系统一致（v3）：26px 无描边分组卡、胶囊按钮、`--zl-*` 语义色自动跟随浅色/深色主题，Noto Sans 正文（15px / 1.55）与数字等宽 Maple Font；不写死颜色、不使用旧版黄色 HUD 皮肤。
 - 组件统一走 SDK 类名（`.card` / `.chips` / `.chip` / `.btn` / `.field` / `.kv` / `.pill` / `.fold` / `.table-wrap` / `.zl-steps` / `.zl-check` / `.zl-toast`），不要在插件里自造一套按钮或卡片风格。
 - 顶部不要自造假标题栏（App 已有 MochiTitleBar：返回键 + 插件名 + `code · category` + 离线标签）；页面从内容开始即可。
 - 卡片间距 14px，页面左右留白 16px，底部留 32px 安全区。
@@ -712,7 +712,7 @@ ZL.exchange.clear();                    // 清空交接区
 
 - 将 `echarts.min.js` 放到包内（如 `vendor/echarts.min.js`），通过 `<script src="vendor/echarts.min.js"></script>` 引入；体积紧张时可用 ECharts 官方在线定制构建，只包含所需图表与组件。
 - 页面无图表需求时不要打包 ECharts；不要为了一个小进度条引入整套图表库。
-- 使用 App 深色 Mochi 配色：坐标轴 `#3A4540` / 网格 `rgba(255,255,255,.08)`，次要文字 `#8B9792`，主数据 `#8BD5C2`，危险/异常 `#FF9E9E`，正常/成功 `#9BE3B0`，警告 `#F4C97A`；图表文字用 Noto Sans，数值刻度可用 Maple Font。
+- 图表跟随宿主主题：使用 `assets/zenlink-echarts-theme.js`（浅/深两套并随 `zenlink:theme` 热切换），坐标轴/网格/文字/数据色取自 `--zl-*` 变量映射，不写死十六进制颜色；图表文字用 Noto Sans，数值刻度可用 Maple Font。
 - 移动端优先：容器给定明确高度，监听容器尺寸变化调用 `chart.resize()`；图表外提供关键数值或可展开的数据表，避免只能靠触摸提示读数。
 - 地图类图表不要请求在线 GeoJSON，所需地图数据必须本地打包；数据为空或网络失败时显示空状态/离线提示，不要显示破损画布。
 - 页面关闭或切换时调用 `chart.dispose()`，移除 resize 监听，避免内存泄漏。
