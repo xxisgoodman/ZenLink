@@ -1,14 +1,14 @@
 {
-  "version": "0.27.0",
-  "tag": "v0.27.0",
-  "notes": "- B 门与间隔拍摄会保存任务状态：应用异常退出后重新打开会提示上次拍摄进度，并且不会自动重新打开快门",
-  "apkName": "ZenLink-0.27.0.apk",
+  "version": "0.27.1",
+  "tag": "v0.27.1",
+  "notes": "- 插件开发规范更新为跟随浅色/深色主题的语义变量，并补充插件能力矩阵、体积预算与无障碍检查文档",
+  "apkName": "ZenLink-0.27.1.apk",
   "sizeBytes": 20108529,
-  "sha256": "960c7cccf5c3c0db138e16ef5b3e5178f1d94e162a64806b05f6f42b2b11866e",
+  "sha256": "f763616ca9c7151af38d0edcecab35600a50bf30f0464c64ff5e8dd843e064cf",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.27.0/ZenLink-0.27.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.27.0/ZenLink-0.27.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.27.1/ZenLink-0.27.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.27.1/ZenLink-0.27.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T00:39:14+08:00"
+  "generatedAt": "2026-12-23T00:58:14+08:00"
 }
