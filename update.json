@@ -1,14 +1,14 @@
 {
-  "version": "0.42.0",
-  "tag": "v0.42.0",
-  "notes": "- 新增示例项目、单个插件推荐、成功复盘摘要、试用到期提醒与项目回访规则",
-  "apkName": "ZenLink-0.42.0.apk",
+  "version": "0.43.0",
+  "tag": "v0.43.0",
+  "notes": "- 新增方案统一标识、状态分片重组、启动分期、组件目录与性能发布门禁",
+  "apkName": "ZenLink-0.43.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "f61cbbae62e4ebceedab1a867ab5c6f1511e9456d5e5842ffe609ab295d7d8b4",
+  "sha256": "350fb48b4a90330028f68e9ea4b6e2c451b3d2f70f285fc8db8a70c0b972e2b3",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.42.0/ZenLink-0.42.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.42.0/ZenLink-0.42.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.43.0/ZenLink-0.43.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.43.0/ZenLink-0.43.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T05:02:58+08:00"
+  "generatedAt": "2026-12-23T05:15:13+08:00"
 }
