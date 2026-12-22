@@ -1,14 +1,14 @@
 {
-  "version": "0.39.0",
-  "tag": "v0.39.0",
-  "notes": "- 新增顶栏槽位规则、分享预览任务模型、窗口安全区与触控热区规则，并补充应用无障碍静态扫描",
-  "apkName": "ZenLink-0.39.0.apk",
+  "version": "0.40.0",
+  "tag": "v0.40.0",
+  "notes": "- 激活页改为展示可完成的拍摄结果，补充购买约定与定位说明，新增试用起算与首次成功任务规则",
+  "apkName": "ZenLink-0.40.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "250ca8f5e4e7d6bc84d231d427d16dc9be53043519363a02b01e22717b1a3a7d",
+  "sha256": "e7c034d8cb4991ce1a401bdec2e85dd29bdef6a164eda665d9015003b560c8cc",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.39.0/ZenLink-0.39.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.39.0/ZenLink-0.39.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.40.0/ZenLink-0.40.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.40.0/ZenLink-0.40.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T04:24:53+08:00"
+  "generatedAt": "2026-12-23T04:39:15+08:00"
 }
