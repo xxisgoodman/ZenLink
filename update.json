@@ -1,14 +1,14 @@
 {
-  "version": "0.26.0",
-  "tag": "v0.26.0",
-  "notes": "- 手机离开相机 Wi-Fi 后会等待回到同一网段再自动重连；回到相机网络或 Wi-Fi 地址变化时会重新绑定网络并立即连接\n- 自动查找相机时增加 PTP/IP 握手校验，同网段其他只开放 15740 端口的服务不会被误认成相机\n- 配对过程会保存进度，锁屏、旋转或短暂断网后可从最近步骤继续；配对后相机重启 Wi-Fi 的等待不再被误判为失败\n- 连接相机后显示机身与固件的支持等级：已验证、理论支持或未验证",
-  "apkName": "ZenLink-0.26.0.apk",
+  "version": "0.26.1",
+  "tag": "v0.26.1",
+  "notes": "- 更新包增加发布前版本与签名一致性校验，并建立真机验收与截图记录规范，降低误发包风险",
+  "apkName": "ZenLink-0.26.1.apk",
   "sizeBytes": 20108529,
-  "sha256": "a5d385538cdfb56fe0cf22ed1d1f48f173387f5f74d160298155a13712d74b3e",
+  "sha256": "8915cc6a8d86e30fac4fcc9fb63f7614dd848ce65c68d5f9cbedc6973e784cea",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.26.0/ZenLink-0.26.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.26.0/ZenLink-0.26.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.26.1/ZenLink-0.26.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.26.1/ZenLink-0.26.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T00:01:00+08:00"
+  "generatedAt": "2026-12-23T00:19:09+08:00"
 }
