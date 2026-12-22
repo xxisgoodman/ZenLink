@@ -1,14 +1,14 @@
 {
-  "version": "0.47.0",
-  "tag": "v0.47.0",
-  "notes": "- 新增试用模型比较、转化流程、分组回本、隐私分析同意与老用户权益规则",
-  "apkName": "ZenLink-0.47.0.apk",
+  "version": "0.48.0",
+  "tag": "v0.48.0",
+  "notes": "- 扫描与配对状态改用统一状态徽标，插件市场加载、错误与空态统一五态组件，激活页价值卡接入字阶与间距令牌",
+  "apkName": "ZenLink-0.48.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "32c72a556ae7aa2ca1cbbdee0e434c6e2eccf04d37bec77943c97150653d4e11",
+  "sha256": "c1edb7aedf71d8d8d03efc40310ea541088d355443bd4c16faca6d364d1d9199",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.47.0/ZenLink-0.47.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.47.0/ZenLink-0.47.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.48.0/ZenLink-0.48.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.48.0/ZenLink-0.48.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T06:07:20+08:00"
+  "generatedAt": "2026-12-23T06:21:53+08:00"
 }
