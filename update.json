@@ -1,14 +1,14 @@
 {
-  "version": "0.40.0",
-  "tag": "v0.40.0",
-  "notes": "- 激活页改为展示可完成的拍摄结果，补充购买约定与定位说明，新增试用起算与首次成功任务规则",
-  "apkName": "ZenLink-0.40.0.apk",
+  "version": "0.41.0",
+  "tag": "v0.41.0",
+  "notes": "- 新增实际窗口布局、折叠屏形态、平板双窗格、横屏重排与状态恢复规则",
+  "apkName": "ZenLink-0.41.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "e7c034d8cb4991ce1a401bdec2e85dd29bdef6a164eda665d9015003b560c8cc",
+  "sha256": "0e83fe0914686d83b7fb7dbc89efab2780eab7bb86baefab6d82c05b250b632d",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.40.0/ZenLink-0.40.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.40.0/ZenLink-0.40.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.41.0/ZenLink-0.41.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.41.0/ZenLink-0.41.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T04:39:15+08:00"
+  "generatedAt": "2026-12-23T04:50:04+08:00"
 }
