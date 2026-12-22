@@ -1,14 +1,14 @@
 {
-  "version": "0.36.0",
-  "tag": "v0.36.0",
-  "notes": "- 新增场景拍摄方案、拍后批次导出流程、插件动作路由、视频导出边界与隐私诊断包",
-  "apkName": "ZenLink-0.36.0.apk",
+  "version": "0.37.0",
+  "tag": "v0.37.0",
+  "notes": "- 新增定位送达与采用区分、拍摄时刻定位插值、前台服务占用规则、相机状态推送与项目事件授权",
+  "apkName": "ZenLink-0.37.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "a0c4e1677a1188302f9c47d19a5d307d72f907281aec6f1e1e8d2859ef008afd",
+  "sha256": "b7d477fc7923758d1357ca4fbf75591019f27b245fccbed6a12b62ffdca576da",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.36.0/ZenLink-0.36.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.36.0/ZenLink-0.36.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.37.0/ZenLink-0.37.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.37.0/ZenLink-0.37.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T03:48:45+08:00"
+  "generatedAt": "2026-12-23T04:00:45+08:00"
 }
