@@ -1,14 +1,14 @@
 {
-  "version": "0.48.0",
-  "tag": "v0.48.0",
-  "notes": "- 扫描与配对状态改用统一状态徽标，插件市场加载、错误与空态统一五态组件，激活页价值卡接入字阶与间距令牌",
-  "apkName": "ZenLink-0.48.0.apk",
+  "version": "0.49.0",
+  "tag": "v0.49.0",
+  "notes": "- 主界面连接与定位状态改用统一状态徽标，检查更新页状态、按钮与帮助文档空态接入统一组件，固件页主按钮与固件读取状态同步统一",
+  "apkName": "ZenLink-0.49.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "c1edb7aedf71d8d8d03efc40310ea541088d355443bd4c16faca6d364d1d9199",
+  "sha256": "e80523b948b7b28afa5553038c73279dc45013d7a7e5b50f3b8cd3b1c2d657fd",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.48.0/ZenLink-0.48.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.48.0/ZenLink-0.48.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.49.0/ZenLink-0.49.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.49.0/ZenLink-0.49.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T06:21:53+08:00"
+  "generatedAt": "2026-12-23T06:42:55+08:00"
 }
