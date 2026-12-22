@@ -1,14 +1,14 @@
 {
-  "version": "0.30.0",
-  "tag": "v0.30.0",
-  "notes": "- 新增玻璃与纯黑降级规则，统一导航动效、反馈等级、任务真实进度与图表动效策略",
-  "apkName": "ZenLink-0.30.0.apk",
+  "version": "0.31.0",
+  "tag": "v0.31.0",
+  "notes": "- 插件卡片增加项目、过期与动作协议，新增受控深链、域名白名单、权限使用记录与轻量事件约束",
+  "apkName": "ZenLink-0.31.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "91cf014cdefac41fc7fc9a639e4e0000d4daf9d2540a8ad336811ef86d891914",
+  "sha256": "57c5b00f14d2b750fa77b8bd0e2535d78ba7cabcea5d7b6a5241f932e87383b8",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.30.0/ZenLink-0.30.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.30.0/ZenLink-0.30.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.31.0/ZenLink-0.31.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.31.0/ZenLink-0.31.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T02:00:53+08:00"
+  "generatedAt": "2026-12-23T02:22:59+08:00"
 }
