@@ -1,14 +1,14 @@
 {
-  "version": "0.27.1",
-  "tag": "v0.27.1",
-  "notes": "- 插件开发规范更新为跟随浅色/深色主题的语义变量，并补充插件能力矩阵、体积预算与无障碍检查文档",
-  "apkName": "ZenLink-0.27.1.apk",
+  "version": "0.28.0",
+  "tag": "v0.28.0",
+  "notes": "- 建立状态色完整配对与对比度校验，拆分正文、辅助、数值、仪表四套字阶，统一圆角与间距密度规则，底部面板按内容与键盘高度选择档位",
+  "apkName": "ZenLink-0.28.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "f763616ca9c7151af38d0edcecab35600a50bf30f0464c64ff5e8dd843e064cf",
+  "sha256": "7ef1e508223c048808e29d884f9d62d977327902994b585bf1d82a26cdeb8685",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.27.1/ZenLink-0.27.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.27.1/ZenLink-0.27.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.28.0/ZenLink-0.28.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.28.0/ZenLink-0.28.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T00:58:14+08:00"
+  "generatedAt": "2026-12-23T01:24:28+08:00"
 }
