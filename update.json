@@ -1,14 +1,14 @@
 {
-  "version": "0.46.0",
-  "tag": "v0.46.0",
-  "notes": "- 新增退款分情处理、教程来源标记、兼容报告隐私处理、一次性推荐与价格实验规则",
-  "apkName": "ZenLink-0.46.0.apk",
+  "version": "0.47.0",
+  "tag": "v0.47.0",
+  "notes": "- 新增试用模型比较、转化流程、分组回本、隐私分析同意与老用户权益规则",
+  "apkName": "ZenLink-0.47.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "aef597da92153040ed3f90267f84e1dc0488bc5443c5f746767d78a344945f11",
+  "sha256": "32c72a556ae7aa2ca1cbbdee0e434c6e2eccf04d37bec77943c97150653d4e11",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.46.0/ZenLink-0.46.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.46.0/ZenLink-0.46.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.47.0/ZenLink-0.47.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.47.0/ZenLink-0.47.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T05:53:11+08:00"
+  "generatedAt": "2026-12-23T06:07:20+08:00"
 }
