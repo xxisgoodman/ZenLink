@@ -1,14 +1,14 @@
 {
-  "version": "0.28.0",
-  "tag": "v0.28.0",
-  "notes": "- 建立状态色完整配对与对比度校验，拆分正文、辅助、数值、仪表四套字阶，统一圆角与间距密度规则，底部面板按内容与键盘高度选择档位",
-  "apkName": "ZenLink-0.28.0.apk",
+  "version": "0.29.0",
+  "tag": "v0.29.0",
+  "notes": "- 统一全应用线性图标风格并补状态、按钮与表单规则，新增列表加载、空、错误、部分数据与离线五态组件，支持跟随系统减少动态效果",
+  "apkName": "ZenLink-0.29.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "7ef1e508223c048808e29d884f9d62d977327902994b585bf1d82a26cdeb8685",
+  "sha256": "e3718e81f416f15fd98e3a999cacc01ca3df605f8eb35604a5d6343774b03856",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.28.0/ZenLink-0.28.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.28.0/ZenLink-0.28.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.29.0/ZenLink-0.29.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.29.0/ZenLink-0.29.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T01:24:28+08:00"
+  "generatedAt": "2026-12-23T01:46:07+08:00"
 }
