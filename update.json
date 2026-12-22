@@ -1,14 +1,14 @@
 {
-  "version": "0.31.0",
-  "tag": "v0.31.0",
-  "notes": "- 插件卡片增加项目、过期与动作协议，新增受控深链、域名白名单、权限使用记录与轻量事件约束",
-  "apkName": "ZenLink-0.31.0.apk",
+  "version": "0.32.0",
+  "tag": "v0.32.0",
+  "notes": "- 插件新增依赖与冲突声明、更新兼容检查、本机使用价值统计，在线市场增加相机、离线与免权限筛选",
+  "apkName": "ZenLink-0.32.0.apk",
   "sizeBytes": 20108529,
-  "sha256": "57c5b00f14d2b750fa77b8bd0e2535d78ba7cabcea5d7b6a5241f932e87383b8",
+  "sha256": "08ed0496b1961fe79fc6e2d44aea40adfe1f37dbebc0f599f9afeb5317816dce",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.31.0/ZenLink-0.31.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.31.0/ZenLink-0.31.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.32.0/ZenLink-0.32.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.32.0/ZenLink-0.32.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T02:22:59+08:00"
+  "generatedAt": "2026-12-23T02:43:04+08:00"
 }
