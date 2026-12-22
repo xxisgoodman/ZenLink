@@ -1,14 +1,14 @@
 {
-  "version": "0.25.0",
-  "tag": "v0.25.0",
-  "notes": "- 横屏只在拍摄主页、即时取景、照片与视频查看以及地图、星图、分镜类插件中可用，其他页面固定为竖屏\n- Wi-Fi 连接改用统一的会话状态与代号：快速切换相机、连接中取消或连续重连时，旧连接的延迟回调不再影响新会话\n- 取景与下载的取消改为在帧/事务边界收尾，超时后自动结束任务并重建会话，避免相机卡住",
-  "apkName": "ZenLink-0.25.0.apk",
-  "sizeBytes": 20092145,
-  "sha256": "ebf4083da4411399371ee6923d2516362138834953bb1b1fa2af63938b36ebba",
+  "version": "0.26.0",
+  "tag": "v0.26.0",
+  "notes": "- 手机离开相机 Wi-Fi 后会等待回到同一网段再自动重连；回到相机网络或 Wi-Fi 地址变化时会重新绑定网络并立即连接\n- 自动查找相机时增加 PTP/IP 握手校验，同网段其他只开放 15740 端口的服务不会被误认成相机\n- 配对过程会保存进度，锁屏、旋转或短暂断网后可从最近步骤继续；配对后相机重启 Wi-Fi 的等待不再被误判为失败\n- 连接相机后显示机身与固件的支持等级：已验证、理论支持或未验证",
+  "apkName": "ZenLink-0.26.0.apk",
+  "sizeBytes": 20108529,
+  "sha256": "a5d385538cdfb56fe0cf22ed1d1f48f173387f5f74d160298155a13712d74b3e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.25.0/ZenLink-0.25.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.25.0/ZenLink-0.25.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.26.0/ZenLink-0.26.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.26.0/ZenLink-0.26.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-22T23:40:43+08:00"
+  "generatedAt": "2026-12-23T00:01:00+08:00"
 }
