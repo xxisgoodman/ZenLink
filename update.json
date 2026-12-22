@@ -1,14 +1,14 @@
 {
-  "version": "0.50.0",
-  "tag": "v0.50.0",
-  "notes": "- 统一拍摄、定位、插件与设置四页的界面风格：标题栏滚动渐隐与玻璃取样一致，页面内容宽度与卡片圆角统一，插件分组标题与空态沿用设置页样式与统一状态组件",
-  "apkName": "ZenLink-0.50.0.apk",
-  "sizeBytes": 20124913,
-  "sha256": "b41b39ff70160fa643c91981760c13ef98f0eb2c5fa6d04c1c11d3dae6eb08fc",
+  "version": "0.50.1",
+  "tag": "v0.50.1",
+  "notes": "- 修复设置页面闪退，Wi-Fi 配对失败后正确关闭机身会话，重试与兼容模式不再误报「机身拒绝」",
+  "apkName": "ZenLink-0.50.1.apk",
+  "sizeBytes": 20124909,
+  "sha256": "c6ee512188b2a7488eed62e9e87b2442e0b0c16aac345fcecd63479c2312b566",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.50.0/ZenLink-0.50.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.50.0/ZenLink-0.50.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.50.1/ZenLink-0.50.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.50.1/ZenLink-0.50.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T07:05:05+08:00"
+  "generatedAt": "2026-12-23T07:38:57+08:00"
 }
