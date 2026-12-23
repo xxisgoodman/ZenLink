@@ -1,14 +1,14 @@
 {
-  "version": "0.61.1",
-  "tag": "v0.61.1",
-  "notes": "- 修复自动查找相机时使用临时主机标识导致机身拒绝配对的问题；查找与配对现在使用同一个本机标识",
-  "apkName": "ZenLink-0.61.1.apk",
+  "version": "0.62.0",
+  "tag": "v0.62.0",
+  "notes": "- 暗空查询与机位分享接入统一计算核心，Bortle 等级按钮更易点按",
+  "apkName": "ZenLink-0.62.0.apk",
   "sizeBytes": 20124917,
-  "sha256": "a46363ec5e46d30e896bcefcdfdf46c5af7d4c6000f4858a96f16446fd02816b",
+  "sha256": "9a907f83de7cec871503fcf116b75b2fbba4cd4dc855fcb6570de782e5ff1ce0",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.61.1/ZenLink-0.61.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.61.1/ZenLink-0.61.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.62.0/ZenLink-0.62.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.62.0/ZenLink-0.62.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T13:15:14+08:00"
+  "generatedAt": "2026-12-23T13:52:20+08:00"
 }
