@@ -241,7 +241,7 @@
     {
       "id": "com.zenlink.tool.skyevent",
       "name": "天象日历",
-      "version": "1.3.7",
+      "version": "1.3.8",
       "code": "AST-04",
       "category": "天文与星空",
       "tagline": "2026–2027 流星雨、日月食、满月与行星合月速查",
@@ -254,13 +254,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "天象收藏按钮加大触控区域，更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "行星合月计算的轨道根数模型接入共享计算核心。 天象收藏按钮加大触控区域，更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 11,
       "file": "skyevent.zltool",
-      "size": 392310,
-      "totalBytes": 839461,
+      "size": 393866,
+      "totalBytes": 844703,
       "sizeTier": "normal",
-      "sha256": "e2236ebe7893eba80bcf0417f355f96ff99c716bac08f7f177e37fd916829e6e"
+      "sha256": "62810e7519e0be016855ed2fa76fdb12b1fd245214efed5a15beb1b63246676e"
     },
     {
       "id": "com.zenlink.tool.evshift",
