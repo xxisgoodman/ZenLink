@@ -85,7 +85,7 @@
     {
       "id": "com.zenlink.tool.shutterangle",
       "name": "快门角度与防频闪计算器",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "code": "VID-01",
       "category": "视频",
       "tagline": "帧率 ↔ 快门角度/速度换算，50/60Hz 防频闪快门速查",
@@ -98,13 +98,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 7,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 8,
       "file": "shutterangle.zltool",
-      "size": 136672,
-      "totalBytes": 200869,
+      "size": 154511,
+      "totalBytes": 236452,
       "sizeTier": "normal",
-      "sha256": "554f7bb8542c43819b74dc36c578eb5e50819103fbc1133bb9889df06343f477"
+      "sha256": "d35f3871ceb7639428ce06ec61c19d0294824fb5b0571907ecd28844b33a1e8a"
     },
     {
       "id": "com.zenlink.tool.starguide",
@@ -418,7 +418,7 @@
     {
       "id": "com.zenlink.tool.colorcast",
       "name": "色温校正与滤镜换算",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "code": "POR-08",
       "category": "人像",
       "tagline": "按色温差推荐 CTO/CTB 滤色片组合",
@@ -431,13 +431,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 7,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 8,
       "file": "colorcast.zltool",
-      "size": 140146,
-      "totalBytes": 200858,
+      "size": 157824,
+      "totalBytes": 235986,
       "sizeTier": "normal",
-      "sha256": "1e860b76c0b6a8aaffc791715132866445ba6e5fb6d67aca90ce9f44092d90b8"
+      "sha256": "ae09ac28be423e793a936367a570a7cbd182f910ad0e4eff833cfa2aff7903fc"
     },
     {
       "id": "com.zenlink.tool.flashcalc",
@@ -468,7 +468,7 @@
     {
       "id": "com.zenlink.tool.timecode",
       "name": "时间码与帧数换算",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "code": "VID-08",
       "category": "视频",
       "tagline": "时间码、总帧数与时长互算，支持常用视频帧率",
@@ -481,13 +481,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 7,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 8,
       "file": "timecode.zltool",
-      "size": 129300,
-      "totalBytes": 192819,
+      "size": 147826,
+      "totalBytes": 228940,
       "sizeTier": "normal",
-      "sha256": "b4b1f326c84e62c6c8cd204c34ed06dff32729213862177133e3e070706ec79b"
+      "sha256": "088387f8ee0cb3074a5735aaef733ebd8193355f4c1e6a7df713a00638f503cf"
     },
     {
       "id": "com.zenlink.tool.lighting",
@@ -588,7 +588,7 @@
     {
       "id": "com.zenlink.tool.focusmarks",
       "name": "跟焦标记与视频景深",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "code": "VID-03",
       "category": "视频",
       "tagline": "景深范围、超焦距与可打印跟焦刻度条",
@@ -601,13 +601,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 7,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 8,
       "file": "focusmarks.zltool",
-      "size": 150806,
-      "totalBytes": 219106,
+      "size": 166979,
+      "totalBytes": 252908,
       "sizeTier": "normal",
-      "sha256": "bca5c4934e07a0fe2fe2a25c7accb0bf90b52f1e86ae39d26437dcfc61fddaff"
+      "sha256": "bddadc45c3bc53857fee488ed72699059d720e0b77f738a175bd256f5d9b9811"
     },
     {
       "id": "com.zenlink.tool.slate",
