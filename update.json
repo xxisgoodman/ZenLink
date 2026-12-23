@@ -1,14 +1,14 @@
 {
-  "version": "0.74.1",
-  "tag": "v0.74.1",
-  "notes": "- 插件详情新增网络域名、建议依赖、互斥插件、交接数据、受控动作、看板入口及宿主版本兼容信息，联网与依赖边界更清楚\n- 授权说明补充老用户权益迁移提示与定价基线；支持作者页新增赞赏凭证编号与 7 天核对退回规则示例\n- 隐私条款新增「查看团队版筹备说明」，展示启动条件、成员席位示例与成本估算示例\n- 内置示例项目支持一键复制示例数据，并注明仅用于演示、不代表实拍结果",
-  "apkName": "ZenLink-0.74.1.apk",
-  "sizeBytes": 20368244,
-  "sha256": "fd35b4cf766a760bbf66149fc216b543bba4f619abdffc68113f7359c3a35061",
+  "version": "0.74.2",
+  "tag": "v0.74.2",
+  "notes": "- 相册位置详情显示定位来源（前后定位点插值或最近记录点）；受机身保护的照片在预览中标注保护并禁用删除\n- 机位复盘导出坐标可选精确、模糊 0.1° 或隐藏，隐私提示随选择更新\n- 插件详情新增定位权限用途、离线可用与包级别信息；视频场记新增帧率输入与范围校验\n- 隐私条款匿名统计范围支持开启/关闭同意与清除记录（默认关闭，仅保存偏好不实际上报）；授权说明补充试用提醒与推荐规则，市场说明补充广告位与赞助披露",
+  "apkName": "ZenLink-0.74.2.apk",
+  "sizeBytes": 20373632,
+  "sha256": "dfe594bb87103ed7fa5a91d3a200c33fb7e06bf1662c7fdc05e57e444f6b0276",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.1/ZenLink-0.74.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.1/ZenLink-0.74.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.2/ZenLink-0.74.2.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.2/ZenLink-0.74.2.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T05:43:10+08:00"
+  "generatedAt": "2026-12-24T06:12:12+08:00"
 }
