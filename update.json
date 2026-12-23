@@ -1,14 +1,14 @@
 {
-  "version": "0.59.0",
-  "tag": "v0.59.0",
-  "notes": "- 按最新徽章表格规则优化获得条件：42 枚自评可手动补章、28 枚暂不开放、慢门流水改为 B 门拍摄解锁、微距世界改为连接微距镜头解锁，徽章系列与文案对齐最新表格",
-  "apkName": "ZenLink-0.59.0.apk",
+  "version": "0.59.1",
+  "tag": "v0.59.1",
+  "notes": "- 修复 Wi-Fi「机身拒绝（init fail=1）」的指引与主机标识：清除 App 数据不再改变新安装的主机标识；明确需在相机删除并重建 Wi-Fi 网络配置文件",
+  "apkName": "ZenLink-0.59.1.apk",
   "sizeBytes": 20124917,
-  "sha256": "8ecc2e3a1114b01c4dee4eb9e54299c8157dc8f60e9faaa797b9ba5fa59f8f11",
+  "sha256": "c87b691bfb6c48a542740f270762f18d0abc9b889431e8f14f732e6a402ab675",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.59.0/ZenLink-0.59.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.59.0/ZenLink-0.59.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.59.1/ZenLink-0.59.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.59.1/ZenLink-0.59.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T09:57:33+08:00"
+  "generatedAt": "2026-12-23T10:16:16+08:00"
 }
