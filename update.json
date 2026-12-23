@@ -1,14 +1,14 @@
 {
-  "version": "0.73.2",
-  "tag": "v0.73.2",
-  "notes": "- 拍后选片改为批量导出流程：显示导出进度与成功/失败数量，失败项可单独重试且不会重复保存已成功照片\n- 间隔拍摄可按单张大小估算预计存储占用；视频场记可填写码率与镜头时长，估算每分钟占用与时长\n- 拍摄方案的参数建议可逐项点按确认对照并汇总已确认项；相册勾选照片时减少重复计算，滑动更顺畅\n- 离线数据包补充更新期与无需重装 App 的说明；隐私说明明确云协作删除请求与联网天气数据类型，按键反馈遵循系统触觉开关",
-  "apkName": "ZenLink-0.73.2.apk",
+  "version": "0.73.3",
+  "tag": "v0.73.3",
+  "notes": "- 视频场记可填写实际素材文件名，未匹配或重复的素材能手动指派给镜头或取消匹配，交付清单同步更新\n- 拍后选片可在弹窗内切换 JPG / RAW / JPG+RAW 导出格式；插件详情在声明系统通知权限时显示当前是否处于 22:00–07:00 静默时段\n- 授权页新增订单发码记录：本机保存订单号、产品与状态，等待发码超过 10 分钟可复制重发请求；Pro 示例可点按查看完成步骤，授权说明补充设备名额与离线激活\n- 拍摄检查显示最近项目事件；插件动作只在确认后执行，退出插件页立即停止相机事件订阅；隐私说明列出团队版启动条件",
+  "apkName": "ZenLink-0.73.3.apk",
   "sizeBytes": 20348148,
-  "sha256": "5bcb3c21f8115433a1d4eec0c3e768efc53d0b60abeb5e459ebba4ee08ebcfe8",
+  "sha256": "98bd81889d917cb9c1cf178d57c49fb2bdd0e80b2da4b72fa59e0dd5bac9b130",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.73.2/ZenLink-0.73.2.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.73.2/ZenLink-0.73.2.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.73.3/ZenLink-0.73.3.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.73.3/ZenLink-0.73.3.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T03:26:04+08:00"
+  "generatedAt": "2026-12-24T04:02:08+08:00"
 }
