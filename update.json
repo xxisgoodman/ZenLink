@@ -1,14 +1,14 @@
 {
-  "version": "0.54.0",
-  "tag": "v0.54.0",
-  "notes": "- 新增插件计算核心纯函数与数值测试；落地拍摄检查、星空计划、日出出发与延时执行四类场景工作流规则",
-  "apkName": "ZenLink-0.54.0.apk",
+  "version": "0.55.0",
+  "tag": "v0.55.0",
+  "notes": "- 新增观鸟外拍助手、视频现场工作台、人像拍摄交流包、机位复盘与数据年历更新规则",
+  "apkName": "ZenLink-0.55.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "18e7a5f40efcb49e04e0fd7e2cbc1b89e3682400fe990d93fb9e1f8bb7c63823",
+  "sha256": "c0de9218c49e8cdeb570d14623e6a0b5f12f27daf3f38f2d268449645661c75b",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.54.0/ZenLink-0.54.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.54.0/ZenLink-0.54.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.55.0/ZenLink-0.55.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.55.0/ZenLink-0.55.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T08:28:28+08:00"
+  "generatedAt": "2026-12-23T08:42:04+08:00"
 }
