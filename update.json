@@ -1,14 +1,14 @@
 {
-  "version": "0.74.2",
-  "tag": "v0.74.2",
-  "notes": "- 相册位置详情显示定位来源（前后定位点插值或最近记录点）；受机身保护的照片在预览中标注保护并禁用删除\n- 机位复盘导出坐标可选精确、模糊 0.1° 或隐藏，隐私提示随选择更新\n- 插件详情新增定位权限用途、离线可用与包级别信息；视频场记新增帧率输入与范围校验\n- 隐私条款匿名统计范围支持开启/关闭同意与清除记录（默认关闭，仅保存偏好不实际上报）；授权说明补充试用提醒与推荐规则，市场说明补充广告位与赞助披露",
-  "apkName": "ZenLink-0.74.2.apk",
-  "sizeBytes": 20373632,
-  "sha256": "dfe594bb87103ed7fa5a91d3a200c33fb7e06bf1662c7fdc05e57e444f6b0276",
+  "version": "0.74.3",
+  "tag": "v0.74.3",
+  "notes": "- 修复底部导航切换页面时内容直接跳变、与底栏选中动效不同步的问题\n- 主题新增与 demo app 一致的标签页景深切换动效：新页缩放淡入、旧页淡出退让，切回保留页面状态，减弱动态效果时直接到位",
+  "apkName": "ZenLink-0.74.3.apk",
+  "sizeBytes": 20375304,
+  "sha256": "8271b491d59d30e3edc2d0258f4c6117f533004f8a9731d895a865637918e407",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.2/ZenLink-0.74.2.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.2/ZenLink-0.74.2.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.3/ZenLink-0.74.3.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.3/ZenLink-0.74.3.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T06:12:12+08:00"
+  "generatedAt": "2026-12-24T06:42:54+08:00"
 }
