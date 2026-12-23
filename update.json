@@ -1,14 +1,14 @@
 {
-  "version": "0.69.0",
-  "tag": "v0.69.0",
-  "notes": "- 工作台新增拍摄方案模板与拍摄项目：按星空、日出、人像、观鸟、延时查看日程、参数建议、检查清单和风险提示，可保存为项目并查看未完成任务、标记交付与复盘摘要\n- 授权页新增购买申请复制（设备码中间隐藏）；连接诊断新增脱敏兼容性报告复制，不包含序列号与精确位置\n- 相册预览在传输记录过期或手机副本缺失时明确提示并可重新下载；未完成传图任务会保留并显示在工作台待续传卡片\n- 更新检查与 LUT 目录扫描延后到首帧后启动；横屏相册、插件市场与 Wi-Fi 配对页按窗口尺寸压缩头部并折叠次要说明",
-  "apkName": "ZenLink-0.69.0.apk",
-  "sizeBytes": 20188329,
-  "sha256": "747c72fe54eb9b3b0b6d3479f3e19818908689fadec4d93313a5e073da7f13c8",
+  "version": "0.70.0",
+  "tag": "v0.70.0",
+  "notes": "- 授权页新增换机申请单：校验订单号、新旧设备码与原因后复制脱敏申请；限时码兑换按网络、重复兑换、设备不匹配、过期、签名与服务异常分类提示，网络失败保留输入可重试\n- 工作台新增首次成功任务卡：串起连接相机、拍摄测试片、传图与回看，记录各步耗时并跨重启保留，可随时查看摘要或重新开始\n- 帮助文档在平板与宽屏横屏下改为左右双栏；相册新增拍后选片，可先标记本次新增照片再只保存已标记项\n- 插件页面可读取协商后的 API 能力与回退标记；插件通知遵守 22:00–07:00 静默与限频；视频套 LUT 对 10-bit/HEVC/超 4K/高帧率走 1080p 兜底并拒绝无效时长；前台服务通知显示后台租约（蓝牙/Wi-Fi/下载）",
+  "apkName": "ZenLink-0.70.0.apk",
+  "sizeBytes": 20222281,
+  "sha256": "176d4ae4e876584fe9c9c30a3e7a7933fc82d59f19cd985b1ca26254f75af0c2",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.69.0/ZenLink-0.69.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.69.0/ZenLink-0.69.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.70.0/ZenLink-0.70.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.70.0/ZenLink-0.70.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T21:39:25+08:00"
+  "generatedAt": "2026-12-23T23:03:14+08:00"
 }
