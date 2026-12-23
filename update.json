@@ -1,14 +1,14 @@
 {
-  "version": "0.51.0",
-  "tag": "v0.51.0",
-  "notes": "- 新增 USB-C PTP 立项门禁、云协作隐私边界、第三方作者发布与结算规则；补充插件降级三态测试、逐包真机回归矩阵与报告",
-  "apkName": "ZenLink-0.51.0.apk",
+  "version": "0.52.0",
+  "tag": "v0.52.0",
+  "notes": "- 新增付费包装与设备授权规则：永久买断保持默认对照、一年码限时权益、场景包与 Pro 双轨升级、显式多设备名额",
+  "apkName": "ZenLink-0.52.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "fe4f87b240891ecc08ad6eff1de5d4e121ccbd1dd2b670723fa5749657425d8a",
+  "sha256": "ce986d7697f0fcfe2f49269816457fa822ad48c7e68a68ffa60ad6565eed6f7a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.51.0/ZenLink-0.51.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.51.0/ZenLink-0.51.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.52.0/ZenLink-0.52.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.52.0/ZenLink-0.52.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T07:53:25+08:00"
+  "generatedAt": "2026-12-23T08:04:01+08:00"
 }
