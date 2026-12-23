@@ -1,13 +1,13 @@
 {
   "format": 2,
   "project": "ZenLink",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "count": 35,
   "plugins": [
     {
       "id": "com.zenlink.tool.moonphase",
       "name": "月相与银河窗口",
-      "version": "1.3.6",
+      "version": "1.3.7",
       "code": "AST-01",
       "category": "天文与星空",
       "tagline": "月相、月出月落、银河核心可见时段与无月窗口",
@@ -23,18 +23,18 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "月相日历组件补充每日照明度数据，用于看板自定义月相图标日历图。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 月相日历组件补充每日照明度数据，用于看板自定义月相图标日历图。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "moonphase.zltool",
-      "size": 339200,
-      "totalBytes": 770066,
+      "size": 346603,
+      "totalBytes": 781438,
       "sizeTier": "normal",
-      "sha256": "5f00d3e28f5d7b1be6e9d2b0f5796fd7d80100111c9bab9c07c81580948dd057"
+      "sha256": "9d43a9e0d29851affacf296596c31f16ac17b610a59fb4b4ba5d605bcfe62083"
     },
     {
       "id": "com.zenlink.tool.ndcalc",
       "name": "曝光与 ND 长曝光计算器",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "code": "GEN-01",
       "category": "风光与通用计算",
       "tagline": "基准快门 × ND 倍数换算目标快门，附长曝光与噪点提醒",
@@ -50,13 +50,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "ndcalc.zltool",
-      "size": 341340,
-      "totalBytes": 769938,
+      "size": 350549,
+      "totalBytes": 783089,
       "sizeTier": "normal",
-      "sha256": "1192fc1cb1098c3eb23494f04ac1fd6da47b754b41f5169ddd69693ee7e940f5"
+      "sha256": "bcb4e69ce991c42261fcad144d7bd6a63655d7f264278921e0e674cfb150f6c4"
     },
     {
       "id": "com.zenlink.tool.portrait",
@@ -137,7 +137,7 @@
     {
       "id": "com.zenlink.tool.startrail",
       "name": "星轨拍摄计算器",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "code": "AST-06",
       "category": "天文与星空",
       "tagline": "按单张曝光与间隔估算张数、星轨长度与存储",
@@ -153,13 +153,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "startrail.zltool",
-      "size": 344394,
-      "totalBytes": 770937,
+      "size": 353851,
+      "totalBytes": 784874,
       "sizeTier": "normal",
-      "sha256": "6fd15dab9cfe85ab9d2601c16908c9a1ac7b2858b4f54899fce78790c7240460"
+      "sha256": "cd64279a6afa812707ecbcab431cf13b11c2cb6d6a43ee1cb634818e990d41fd"
     },
     {
       "id": "com.zenlink.tool.shootcheck",
@@ -341,7 +341,7 @@
     {
       "id": "com.zenlink.tool.dofcalc",
       "name": "景深 / 超焦距 / 对焦堆栈",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "code": "GEN-02",
       "category": "风光与通用计算",
       "tagline": "画幅、焦距、光圈与距离算景深，附微距堆栈步进",
@@ -356,13 +356,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "dofcalc.zltool",
-      "size": 346582,
-      "totalBytes": 774609,
+      "size": 354751,
+      "totalBytes": 786987,
       "sizeTier": "normal",
-      "sha256": "a03d0aa70c32c12f594a652397920f011271f9b844c1bb9762a2452ef8542c85"
+      "sha256": "4af1a0d14a12453676b0f2f7a1e748d1d6d44cac685969be9165ca95c1eba8f7"
     },
     {
       "id": "com.zenlink.tool.wbguide",
@@ -391,7 +391,7 @@
     {
       "id": "com.zenlink.tool.tides",
       "name": "潮汐与滩涂窗口",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "code": "BIRD-01",
       "category": "观鸟与自然",
       "tagline": "沿海站点近似潮汐、低潮窗口与月相潮汐关系",
@@ -407,13 +407,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "tides.zltool",
-      "size": 377946,
-      "totalBytes": 805024,
+      "size": 384403,
+      "totalBytes": 815648,
       "sizeTier": "normal",
-      "sha256": "3c600a3298552539a459b436c24cf0f3e70bbd6d139d7af38167bb70ce575e00"
+      "sha256": "d428e4288edc839f61984eb6585c61e25ee08b9e35ac03b6c42c52529b4612d2"
     },
     {
       "id": "com.zenlink.tool.colorcast",
@@ -791,7 +791,7 @@
     {
       "id": "com.zenlink.tool.videobitrate",
       "name": "视频码率 / 时长 / 存储计算器",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "code": "VID-02",
       "category": "视频",
       "tagline": "码率与时长算文件体积、剩余存储可录时长、存储卡速度等级",
@@ -804,13 +804,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "videobitrate.zltool",
-      "size": 337384,
-      "totalBytes": 763805,
+      "size": 346887,
+      "totalBytes": 777807,
       "sizeTier": "normal",
-      "sha256": "5de4061b4e79a5c32c67ebc350413dc714be22fda2d006606c02d2ff9069d0fd"
+      "sha256": "f1bcc1b59a6d244bbdd4026118d135a1863c1e6f8398119decbcd39184ece7b3"
     },
     {
       "id": "com.zenlink.tool.birdwatch",
