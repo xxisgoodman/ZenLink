@@ -1,14 +1,14 @@
 {
-  "version": "0.71.0",
-  "tag": "v0.71.0",
-  "notes": "- 隐私条款补充云协作与联网天气的数据边界：云协作默认关闭，仅同步白名单项目元数据且永远排除照片、精确位置、序列号与联系方式；联网天气数据源须通过许可、准确率与模糊定位评估，预报、实测、估算分开标注\n- 拍摄项目支持开拍前、拍摄过程与结束复盘检查清单，并可将项目生成经规范校验的交接文档，查看可接收插件、复制内容或撤销\n- 工作台新增人像沟通单与日出出发计划：按景别和光线生成机位、光位、口令与参数参考，按日出和路程倒推出发时间并附检查清单，均可一键复制\n- 取景页在链路延迟高、取景帧老化、掉帧多或手机温度偏高时提示优化建议，不改变用户选择的画质档位\n- 插件可申请宿主任务（下载、计时、导出、提醒）并跨页面保留，也可按已创建项目发布脱敏事件；工作台可查看并取消进行中的插件任务",
-  "apkName": "ZenLink-0.71.0.apk",
+  "version": "0.71.1",
+  "tag": "v0.71.1",
+  "notes": "- 拍摄检查的步骤与勾选结果现在按项目保存，关闭后重新打开可继续；修正检查页状态提示",
+  "apkName": "ZenLink-0.71.1.apk",
   "sizeBytes": 20261669,
-  "sha256": "37c299179bb94cc0203aca41533a4a674d18cc6bf72322232b6acf347fee9742",
+  "sha256": "455c93e12ab836aa77806e6e448e51b69562bb8737ac4c7d3d2e5bc987d8b80a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.71.0/ZenLink-0.71.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.71.0/ZenLink-0.71.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.71.1/ZenLink-0.71.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.71.1/ZenLink-0.71.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T00:03:07+08:00"
+  "generatedAt": "2026-12-24T00:31:20+08:00"
 }
