@@ -1,14 +1,14 @@
 {
-  "version": "0.66.0",
-  "tag": "v0.66.0",
-  "notes": "- 定位补写改为前后定位点线性插值；连接诊断可复制脱敏摘要，GPS 卡片区分已发送待验证、过期与 EXIF 已验证\n- 插件权限显示最近使用记录，更新新增权限前先确认；激活码导入校验保留 NM2 码原始格式并给出下一步提示，试用最后 48 小时温和提醒\n- 插件安装/更新进度改用统一任务进度组件；内容页按当前窗口实际宽度适配分屏与旋转",
-  "apkName": "ZenLink-0.66.0.apk",
-  "sizeBytes": 20148137,
-  "sha256": "5bc5fc5faa5f4fc95f3fc0cec6baa9daed0574b4d0001e19a9384428e00d5c3d",
+  "version": "0.67.0",
+  "tag": "v0.67.0",
+  "notes": "- 本地相册改为增量扫描，未变化文件复用已解析元数据；LUT 与配方导出统一强度归一化、记录导出追溯并明确不支持原因\n- Wi-Fi 多相机切换前确认并保留各自档案；插件管理显示依赖/冲突与循环依赖，存在互斥时暂停打开\n- 顶栏按钮提升至 48dp 命中区并保持标题槽居中；键盘与导航栏底部留白只取较大值，旋屏后恢复相册选择/预览与激活码草稿\n- 授权页补充购买发码流程与分场景退款说明；支持作者页明确赞赏与功能购买分开记账",
+  "apkName": "ZenLink-0.67.0.apk",
+  "sizeBytes": 20151693,
+  "sha256": "b6e3a9eaeb12e20ad1b06e38e26a278194c4aac563a65019d67ae6bfdbde0618",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.66.0/ZenLink-0.66.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.66.0/ZenLink-0.66.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.67.0/ZenLink-0.67.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.67.0/ZenLink-0.67.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T16:18:22+08:00"
+  "generatedAt": "2026-12-23T17:20:04+08:00"
 }
