@@ -1,14 +1,14 @@
 {
-  "version": "0.63.0",
-  "tag": "v0.63.0",
-  "notes": "- 机位分享接入高德坐标换算，时间码输入栏与天象、光污染按钮更易点按",
-  "apkName": "ZenLink-0.63.0.apk",
+  "version": "0.64.0",
+  "tag": "v0.64.0",
+  "notes": "- 修复工作台「打开定位」后底部导航高亮不更新；机位分享搜索与筛选按钮加大触控区",
+  "apkName": "ZenLink-0.64.0.apk",
   "sizeBytes": 20124917,
-  "sha256": "36e2d5bb285e93193e6fad157ad70fd90c6ab3a6beb8d594917add303ebe64b0",
+  "sha256": "7d7f5210234d5d11fe2aad4956fb6319dbf0aed9388567bb8e371b9d2075e665",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.63.0/ZenLink-0.63.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.63.0/ZenLink-0.63.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.64.0/ZenLink-0.64.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.64.0/ZenLink-0.64.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T14:21:33+08:00"
+  "generatedAt": "2026-12-23T14:43:04+08:00"
 }
