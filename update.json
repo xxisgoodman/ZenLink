@@ -1,14 +1,14 @@
 {
-  "version": "0.72.0",
-  "tag": "v0.72.0",
-  "notes": "- 工作台新增星空拍摄计划、观鸟外拍计划、视频场记与机位复盘：生成本地计划、焦距估算、交付清单和机位对比并可一键复制，星空计划可保存为拍摄项目；长表单自动改为全屏页\n- 间隔拍摄开始前先显示计划确认（张数、间隔、成片时长），确认后才会启动\n- 帮助文档在折叠屏展开时按铰链姿态留出铰链间距；在线说明书链接附带来源标记，不含设备或个人信息\n- 插件选择与导出文件时增加 URI、类型和大小校验并附带一次性授权令牌与分块数；插件详情显示兼容性验证状态，缺少真机回归签字时明确标注未验",
-  "apkName": "ZenLink-0.72.0.apk",
-  "sizeBytes": 20308113,
-  "sha256": "dc9ef3578411e9de370be035df6aa4abab0cb60ec362c70e42c3062f241c6a09",
+  "version": "0.73.0",
+  "tag": "v0.73.0",
+  "notes": "- 设置新增 USB-C 直连说明页：当前未通过 Phase 0 真机探测，不开放连接入口也不添加 USB 权限；新增离线数据包状态页，可查看星空事件、观鸟、视频编码与器材规格数据的版本、许可、校验结果和离线可用状态\n- 插件安装增加发布者签名校验：未签名旧包保留兼容提示，篡改、未知密钥或不支持的算法会被拒绝；插件详情显示作者审核与兼容性验证状态\n- 插件市场按完整性规则筛选与排序，拍摄流程保持零广告；插件可提交相机参数建议，经宿主校验并逐项确认后返回，不会直接写入相机\n- 项目交接文档支持逐个插件设置信任，只有已信任的插件可在导入时自动进行；隐私条款补充团队版默认不需要账号云的边界说明与默认关闭的匿名统计说明",
+  "apkName": "ZenLink-0.73.0.apk",
+  "sizeBytes": 20330372,
+  "sha256": "109a69db63857ef43654283b45f294f15ce5876a3049d0d53eb093bf8c643db4",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.72.0/ZenLink-0.72.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.72.0/ZenLink-0.72.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.73.0/ZenLink-0.73.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.73.0/ZenLink-0.73.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T01:10:35+08:00"
+  "generatedAt": "2026-12-24T01:53:06+08:00"
 }
