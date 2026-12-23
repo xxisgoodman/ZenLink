@@ -1,14 +1,14 @@
 {
-  "version": "0.60.1",
-  "tag": "v0.60.1",
-  "notes": "- 修复从设置页切换其他页面后底部导航高亮不切换；修复部分插件卡片内容挤压、表格与日期栏过窄；右上角按钮间距加大\n- 全部插件同步新版卡片与表格样式，旧版插件在应用内更新即可生效",
-  "apkName": "ZenLink-0.60.1.apk",
-  "sizeBytes": 20124913,
-  "sha256": "a08b710f59dee8c3ae82fac433e7a360e18b581433444cb16f8373fa5abf8d2f",
+  "version": "0.61.0",
+  "tag": "v0.61.0",
+  "notes": "- 快门角度、时间码、跟焦景深与色温校色四个插件接入统一计算核心，换算与边界处理更稳定",
+  "apkName": "ZenLink-0.61.0.apk",
+  "sizeBytes": 20124917,
+  "sha256": "fafe2e5821e0805aaef3e7010bc77c52494320b7c3144b5443d9734449136a3e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.60.1/ZenLink-0.60.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.60.1/ZenLink-0.60.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.61.0/ZenLink-0.61.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.61.0/ZenLink-0.61.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T12:10:08+08:00"
+  "generatedAt": "2026-12-23T12:50:04+08:00"
 }
