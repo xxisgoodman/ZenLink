@@ -1,14 +1,14 @@
 {
-  "version": "0.64.0",
-  "tag": "v0.64.0",
-  "notes": "- 修复工作台「打开定位」后底部导航高亮不更新；机位分享搜索与筛选按钮加大触控区",
-  "apkName": "ZenLink-0.64.0.apk",
+  "version": "0.65.0",
+  "tag": "v0.65.0",
+  "notes": "- 天象日历的行星合月与月球黄经推算接入统一计算核心",
+  "apkName": "ZenLink-0.65.0.apk",
   "sizeBytes": 20124917,
-  "sha256": "7d7f5210234d5d11fe2aad4956fb6319dbf0aed9388567bb8e371b9d2075e665",
+  "sha256": "1c476e73a3f635b2ccb2298cb81e9536e4041c437cff49881eb2fb1fee53aa6d",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.64.0/ZenLink-0.64.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.64.0/ZenLink-0.64.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.65.0/ZenLink-0.65.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.65.0/ZenLink-0.65.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T14:43:04+08:00"
+  "generatedAt": "2026-12-23T15:08:12+08:00"
 }
