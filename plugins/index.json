@@ -315,7 +315,7 @@
     {
       "id": "com.zenlink.tool.lightpollution",
       "name": "光污染与暗空查询",
-      "version": "1.3.4",
+      "version": "1.3.5",
       "code": "AST-05",
       "category": "天文与星空",
       "tagline": "离线光污染地图、Bortle 等级与 SQM 对照",
@@ -330,13 +330,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 重新设计界面：新增离线光污染地图，可点按选点、拖动缩放、使用当前定位或手动经纬度估算 Bortle 等级；长说明与参考表默认折叠，页面更简洁。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "暗空估算接入共享计算核心，Bortle 选择按钮更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 重新设计界面：新增离线光污染地图，可点按选点、拖动缩放、使用当前定位或手动经纬度估算 Bortle 等级；长说明与参考表默认折叠，页面更简洁。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 9,
       "file": "lightpollution.zltool",
-      "size": 284578,
-      "totalBytes": 415678,
+      "size": 286177,
+      "totalBytes": 421372,
       "sizeTier": "normal",
-      "sha256": "2c22f6745129752a7f8d33d7a15aa41e7d90ecdd154ff6c6e362965cd2565b5b"
+      "sha256": "1386499c85c7ee30ffa310508a7e8de14e6ef927b7a8268a2d5c7d41bd53e144"
     },
     {
       "id": "com.zenlink.tool.dofcalc",
@@ -839,7 +839,7 @@
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -857,13 +857,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 8,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 9,
       "file": "shotspot.zltool",
-      "size": 819233,
-      "totalBytes": 2102647,
+      "size": 831671,
+      "totalBytes": 2133893,
       "sizeTier": "normal",
-      "sha256": "a246d9a95bfec9fb8bc0605780ea15ba5e0e90db151186f2720cd4e1c85c7a99"
+      "sha256": "8fc7338941663ff60f987d2ec0517fd4961330338924f2bac0bc7b7cc677019c"
     },
     {
       "id": "com.zenlink.tool.pclook",
