@@ -1,14 +1,14 @@
 {
-  "version": "0.74.3",
-  "tag": "v0.74.3",
-  "notes": "- 修复底部导航切换页面时内容直接跳变、与底栏选中动效不同步的问题\n- 主题新增与 demo app 一致的标签页景深切换动效：新页缩放淡入、旧页淡出退让，切回保留页面状态，减弱动态效果时直接到位",
-  "apkName": "ZenLink-0.74.3.apk",
-  "sizeBytes": 20375304,
-  "sha256": "8271b491d59d30e3edc2d0258f4c6117f533004f8a9731d895a865637918e407",
+  "version": "0.74.4",
+  "tag": "v0.74.4",
+  "notes": "- 继续优化不同页面与不同层级的切换动画：二三级页面统一为 Mochi 侧推，新页全幅推入、旧页退让 30% 并淡到 0.72，返回时对称恢复\n- 设置分类页与全屏子页共用同一套页面动效并遵循减弱动态效果设置，减少层级切换的突兀感",
+  "apkName": "ZenLink-0.74.4.apk",
+  "sizeBytes": 20375900,
+  "sha256": "3b421689d34089005164404df1d25f6d640e04b98f440539ca569695693da821",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.3/ZenLink-0.74.3.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.3/ZenLink-0.74.3.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.4/ZenLink-0.74.4.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.4/ZenLink-0.74.4.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T06:42:54+08:00"
+  "generatedAt": "2026-12-24T07:04:41+08:00"
 }
