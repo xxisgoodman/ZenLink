@@ -217,7 +217,7 @@
     {
       "id": "com.zenlink.tool.printsize",
       "name": "像素与打印尺寸",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "code": "GEN-05",
       "category": "风光与通用计算",
       "tagline": "像素、DPI 与可打印厘米/英寸尺寸互算",
@@ -230,13 +230,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "printsize.zltool",
-      "size": 334293,
-      "totalBytes": 752546,
+      "size": 347329,
+      "totalBytes": 776783,
       "sizeTier": "normal",
-      "sha256": "05fa7cb5f24972fae8c6a16383a4abbe3d9b960105d98175a4986381ee58860d"
+      "sha256": "65849b4af246dc2133412a94c260bdc259c739a5a378bb7e190431bd97891369"
     },
     {
       "id": "com.zenlink.tool.skyevent",
@@ -291,7 +291,7 @@
     {
       "id": "com.zenlink.tool.cardcalc",
       "name": "存储卡可拍张数",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "code": "GEN-07",
       "category": "风光与通用计算",
       "tagline": "按卡容量与 RAW/JPEG 大小估算可拍张数与天数",
@@ -304,13 +304,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "cardcalc.zltool",
-      "size": 331843,
-      "totalBytes": 750468,
+      "size": 343095,
+      "totalBytes": 772817,
       "sizeTier": "normal",
-      "sha256": "00bea6c397fd15733664c88ed1a94b468da4c228e76b7162b75fa7ee37b01bce"
+      "sha256": "9e6575f78e11314c639fb3ed0b3b4cac012c189c479765a8cd197eaed3f1618c"
     },
     {
       "id": "com.zenlink.tool.lightpollution",
@@ -686,7 +686,7 @@
     {
       "id": "com.zenlink.tool.timelapse",
       "name": "延时与移动延时计算器",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "code": "VID-07",
       "category": "视频",
       "tagline": "间隔/张数算成片时长与存储，移动延时算步距行程",
@@ -701,13 +701,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
-      "files": 10,
+      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "files": 11,
       "file": "timelapse.zltool",
-      "size": 362844,
-      "totalBytes": 798922,
+      "size": 371715,
+      "totalBytes": 819066,
       "sizeTier": "normal",
-      "sha256": "26973268ed98793c21b727874fb7eecc0ec031b03543897c51c088ba112b3fd4"
+      "sha256": "5bb5c38db929c4e960d0f6ff382cff732e87da21647527dfb020b0f66a1e06dd"
     },
     {
       "id": "com.zenlink.tool.sunrise",
