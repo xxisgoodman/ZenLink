@@ -1,14 +1,14 @@
 {
-  "version": "0.71.1",
-  "tag": "v0.71.1",
-  "notes": "- 拍摄检查的步骤与勾选结果现在按项目保存，关闭后重新打开可继续；修正检查页状态提示",
-  "apkName": "ZenLink-0.71.1.apk",
-  "sizeBytes": 20261669,
-  "sha256": "455c93e12ab836aa77806e6e448e51b69562bb8737ac4c7d3d2e5bc987d8b80a",
+  "version": "0.72.0",
+  "tag": "v0.72.0",
+  "notes": "- 工作台新增星空拍摄计划、观鸟外拍计划、视频场记与机位复盘：生成本地计划、焦距估算、交付清单和机位对比并可一键复制，星空计划可保存为拍摄项目；长表单自动改为全屏页\n- 间隔拍摄开始前先显示计划确认（张数、间隔、成片时长），确认后才会启动\n- 帮助文档在折叠屏展开时按铰链姿态留出铰链间距；在线说明书链接附带来源标记，不含设备或个人信息\n- 插件选择与导出文件时增加 URI、类型和大小校验并附带一次性授权令牌与分块数；插件详情显示兼容性验证状态，缺少真机回归签字时明确标注未验",
+  "apkName": "ZenLink-0.72.0.apk",
+  "sizeBytes": 20308113,
+  "sha256": "dc9ef3578411e9de370be035df6aa4abab0cb60ec362c70e42c3062f241c6a09",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.71.1/ZenLink-0.71.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.71.1/ZenLink-0.71.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.72.0/ZenLink-0.72.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.72.0/ZenLink-0.72.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T00:31:20+08:00"
+  "generatedAt": "2026-12-24T01:10:35+08:00"
 }
