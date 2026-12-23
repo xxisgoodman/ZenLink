@@ -1,14 +1,14 @@
 {
-  "version": "0.73.4",
-  "tag": "v0.73.4",
-  "notes": "- 插件详情新增发布者签名状态与兼容性待验维度，签名与真机回归缺项一目了然；检查更新与固件操作处理中显示进度指示\n- 观鸟外拍计划可填写观测数量与现场备注并保存到项目；机位复盘保留项目照片引用并明确默认不上传\n- 拍摄方案的已对照建议按场景保存，下次打开继续保留；工作台项目回访改为每周最多提醒一次，查看后一周内不重复提示\n- 配对确认失败或异常时更可靠地释放机身会话，减少再次配对被拒；支持作者页面明确赞赏不授予权益与 7 天内误付核对",
-  "apkName": "ZenLink-0.73.4.apk",
-  "sizeBytes": 20348148,
-  "sha256": "4be50530357873c3a4cc3ce06a18794cad196fa384f7f42342f7bf39bb58ca2c",
+  "version": "0.74.0",
+  "tag": "v0.74.0",
+  "notes": "- 授权说明新增「方案与权益说明」，可查看永久买断、一年码、场景包免费与增值内容、升级补差示意和设备名额；订单发码记录支持标记已收到激活码、已激活或删除记录\n- 离线数据包新增市场新版本检查与更新期示例日期；隐私条款新增「匿名统计范围」说明，可查看白名单事件与脱敏示例\n- 分享弹窗切换效果时同步更新分享任务，并在导出失败后可直接重试；支持作者说明明确赞赏与购买功能单独记账\n- 拍摄检查在无相机可用时显示手动提示；已交付项目复盘显示非阻塞的 Pro 提示；插件详情作者审核列出具体缺项",
+  "apkName": "ZenLink-0.74.0.apk",
+  "sizeBytes": 20364536,
+  "sha256": "d5f01293ea7e1afad9a7ca047b5a0a1f319c2f66f48e54361f320de67396d5af",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.73.4/ZenLink-0.73.4.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.73.4/ZenLink-0.73.4.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.0/ZenLink-0.74.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.0/ZenLink-0.74.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T04:39:24+08:00"
+  "generatedAt": "2026-12-24T05:16:30+08:00"
 }
