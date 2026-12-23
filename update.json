@@ -1,14 +1,14 @@
 {
-  "version": "0.62.0",
-  "tag": "v0.62.0",
-  "notes": "- 暗空查询与机位分享接入统一计算核心，Bortle 等级按钮更易点按",
-  "apkName": "ZenLink-0.62.0.apk",
+  "version": "0.63.0",
+  "tag": "v0.63.0",
+  "notes": "- 机位分享接入高德坐标换算，时间码输入栏与天象、光污染按钮更易点按",
+  "apkName": "ZenLink-0.63.0.apk",
   "sizeBytes": 20124917,
-  "sha256": "9a907f83de7cec871503fcf116b75b2fbba4cd4dc855fcb6570de782e5ff1ce0",
+  "sha256": "36e2d5bb285e93193e6fad157ad70fd90c6ab3a6beb8d594917add303ebe64b0",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.62.0/ZenLink-0.62.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.62.0/ZenLink-0.62.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.63.0/ZenLink-0.63.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.63.0/ZenLink-0.63.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T13:52:20+08:00"
+  "generatedAt": "2026-12-23T14:21:33+08:00"
 }
