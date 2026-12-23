@@ -241,7 +241,7 @@
     {
       "id": "com.zenlink.tool.skyevent",
       "name": "天象日历",
-      "version": "1.3.6",
+      "version": "1.3.7",
       "code": "AST-04",
       "category": "天文与星空",
       "tagline": "2026–2027 流星雨、日月食、满月与行星合月速查",
@@ -254,13 +254,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "天象收藏按钮加大触控区域，更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 界面精简：移除冗余图表，长说明与参考表默认折叠，页面更紧凑。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 11,
       "file": "skyevent.zltool",
-      "size": 388132,
-      "totalBytes": 830334,
+      "size": 392310,
+      "totalBytes": 839461,
       "sizeTier": "normal",
-      "sha256": "c58661c06f873ccb4711d53dd57ad0238e12d12904dab99f7e0a4a6c765d2bb1"
+      "sha256": "e2236ebe7893eba80bcf0417f355f96ff99c716bac08f7f177e37fd916829e6e"
     },
     {
       "id": "com.zenlink.tool.evshift",
@@ -315,7 +315,7 @@
     {
       "id": "com.zenlink.tool.lightpollution",
       "name": "光污染与暗空查询",
-      "version": "1.3.5",
+      "version": "1.3.6",
       "code": "AST-05",
       "category": "天文与星空",
       "tagline": "离线光污染地图、Bortle 等级与 SQM 对照",
@@ -330,13 +330,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "暗空估算接入共享计算核心，Bortle 选择按钮更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 重新设计界面：新增离线光污染地图，可点按选点、拖动缩放、使用当前定位或手动经纬度估算 Bortle 等级；长说明与参考表默认折叠，页面更简洁。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "地图缩放按钮加大触控区域，更易点按。 暗空估算接入共享计算核心，Bortle 选择按钮更易点按。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 计算核心接入统一纯函数库，数值与边界处理更稳定。 重新设计界面：新增离线光污染地图，可点按选点、拖动缩放、使用当前定位或手动经纬度估算 Bortle 等级；长说明与参考表默认折叠，页面更简洁。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 9,
       "file": "lightpollution.zltool",
-      "size": 286177,
-      "totalBytes": 421372,
+      "size": 287780,
+      "totalBytes": 424103,
       "sizeTier": "normal",
-      "sha256": "1386499c85c7ee30ffa310508a7e8de14e6ef927b7a8268a2d5c7d41bd53e144"
+      "sha256": "af0fae1b0ea25530021b4c15d2722ef8db98238e71fc93eb6c670cb2cb14f22f"
     },
     {
       "id": "com.zenlink.tool.dofcalc",
@@ -468,7 +468,7 @@
     {
       "id": "com.zenlink.tool.timecode",
       "name": "时间码与帧数换算",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "code": "VID-08",
       "category": "视频",
       "tagline": "时间码、总帧数与时长互算，支持常用视频帧率",
@@ -481,13 +481,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "时间码输入栏改为整行铺开，数值更好输入。 计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 8,
       "file": "timecode.zltool",
-      "size": 147826,
-      "totalBytes": 228940,
+      "size": 149504,
+      "totalBytes": 233116,
       "sizeTier": "normal",
-      "sha256": "088387f8ee0cb3074a5735aaef733ebd8193355f4c1e6a7df713a00638f503cf"
+      "sha256": "d1f96394c6589f1166d0aa0f2f879b25ff0817735a72a51be3daebd7cd8c85bf"
     },
     {
       "id": "com.zenlink.tool.lighting",
@@ -839,7 +839,7 @@
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.13",
+      "version": "1.0.14",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -857,13 +857,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "高德坐标换算接入统一计算核心。 计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 9,
       "file": "shotspot.zltool",
-      "size": 831671,
-      "totalBytes": 2133893,
+      "size": 832974,
+      "totalBytes": 2136427,
       "sizeTier": "normal",
-      "sha256": "8fc7338941663ff60f987d2ec0517fd4961330338924f2bac0bc7b7cc677019c"
+      "sha256": "b846ede9d8b5dc33ea7274e92cf281b6c1cbfa5789e429e85f6e22ce27cfd921"
     },
     {
       "id": "com.zenlink.tool.pclook",
