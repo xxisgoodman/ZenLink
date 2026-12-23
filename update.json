@@ -1,14 +1,14 @@
 {
-  "version": "0.59.1",
-  "tag": "v0.59.1",
-  "notes": "- 修复 Wi-Fi「机身拒绝（init fail=1）」的指引与主机标识：清除 App 数据不再改变新安装的主机标识；明确需在相机删除并重建 Wi-Fi 网络配置文件",
-  "apkName": "ZenLink-0.59.1.apk",
-  "sizeBytes": 20124917,
-  "sha256": "c87b691bfb6c48a542740f270762f18d0abc9b889431e8f14f732e6a402ab675",
+  "version": "0.60.0",
+  "tag": "v0.60.0",
+  "notes": "- 日出日落、人像、天象日历与光污染插件接入统一计算核心，无效日期、极区和极端坐标下的计算更稳定",
+  "apkName": "ZenLink-0.60.0.apk",
+  "sizeBytes": 20124913,
+  "sha256": "4d45e3a5f2d416c33b2a110d02b3132976d5c87b441eda494469e7cbe773152c",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.59.1/ZenLink-0.59.1.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.59.1/ZenLink-0.59.1.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.60.0/ZenLink-0.60.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.60.0/ZenLink-0.60.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T10:16:16+08:00"
+  "generatedAt": "2026-12-23T10:53:09+08:00"
 }
