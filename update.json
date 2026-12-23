@@ -1,14 +1,14 @@
 {
-  "version": "0.58.0",
-  "tag": "v0.58.0",
-  "notes": "- 延时拍摄、存储卡与打印尺寸插件接入统一计算核心，计算与边界处理更稳定",
-  "apkName": "ZenLink-0.58.0.apk",
-  "sizeBytes": 20124913,
-  "sha256": "3c974d69082019bbdd9121df8e0fb166e52d766cbd447d0ba0679b5cce4fecc5",
+  "version": "0.59.0",
+  "tag": "v0.59.0",
+  "notes": "- 按最新徽章表格规则优化获得条件：42 枚自评可手动补章、28 枚暂不开放、慢门流水改为 B 门拍摄解锁、微距世界改为连接微距镜头解锁，徽章系列与文案对齐最新表格",
+  "apkName": "ZenLink-0.59.0.apk",
+  "sizeBytes": 20124917,
+  "sha256": "8ecc2e3a1114b01c4dee4eb9e54299c8157dc8f60e9faaa797b9ba5fa59f8f11",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.58.0/ZenLink-0.58.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.58.0/ZenLink-0.58.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.59.0/ZenLink-0.59.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.59.0/ZenLink-0.59.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T09:34:04+08:00"
+  "generatedAt": "2026-12-23T09:57:33+08:00"
 }
