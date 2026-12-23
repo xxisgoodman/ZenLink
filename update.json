@@ -1,14 +1,14 @@
 {
-  "version": "0.65.0",
-  "tag": "v0.65.0",
-  "notes": "- 天象日历的行星合月与月球黄经推算接入统一计算核心",
-  "apkName": "ZenLink-0.65.0.apk",
-  "sizeBytes": 20124917,
-  "sha256": "1c476e73a3f635b2ccb2298cb81e9536e4041c437cff49881eb2fb1fee53aa6d",
+  "version": "0.66.0",
+  "tag": "v0.66.0",
+  "notes": "- 定位补写改为前后定位点线性插值；连接诊断可复制脱敏摘要，GPS 卡片区分已发送待验证、过期与 EXIF 已验证\n- 插件权限显示最近使用记录，更新新增权限前先确认；激活码导入校验保留 NM2 码原始格式并给出下一步提示，试用最后 48 小时温和提醒\n- 插件安装/更新进度改用统一任务进度组件；内容页按当前窗口实际宽度适配分屏与旋转",
+  "apkName": "ZenLink-0.66.0.apk",
+  "sizeBytes": 20148137,
+  "sha256": "5bc5fc5faa5f4fc95f3fc0cec6baa9daed0574b4d0001e19a9384428e00d5c3d",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.65.0/ZenLink-0.65.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.65.0/ZenLink-0.65.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.66.0/ZenLink-0.66.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.66.0/ZenLink-0.66.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T15:08:12+08:00"
+  "generatedAt": "2026-12-23T16:18:22+08:00"
 }
