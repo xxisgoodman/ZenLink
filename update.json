@@ -1,14 +1,14 @@
 {
-  "version": "0.56.0",
-  "tag": "v0.56.0",
-  "notes": "- 六个计算插件接入统一计算核心，激活说明补充一年码不自动续费，支持作者页明确赞赏不解锁功能",
-  "apkName": "ZenLink-0.56.0.apk",
+  "version": "0.57.0",
+  "tag": "v0.57.0",
+  "notes": "- 五个计算插件接入统一计算核心（曝光、视角、天文、虚化、闪光），数值与边界处理更稳定",
+  "apkName": "ZenLink-0.57.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "e6300c367a5cbbcf6d8eac234d88957364ebd698d7ce68199bbab303212001af",
+  "sha256": "bb477404424474997dc43daaa5511d29e2a14dabb1a8e746dbb72a9ec409e9d0",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.56.0/ZenLink-0.56.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.56.0/ZenLink-0.56.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.57.0/ZenLink-0.57.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.57.0/ZenLink-0.57.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T09:00:32+08:00"
+  "generatedAt": "2026-12-23T09:18:51+08:00"
 }
