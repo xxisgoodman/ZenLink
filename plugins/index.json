@@ -839,7 +839,7 @@
     {
       "id": "com.zenlink.tool.shotspot",
       "name": "机位分享",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "code": "GEN-09",
       "category": "风光与通用计算",
       "tagline": "记录机位坐标、照片与拍摄要点，离线看分布，一键跳高德",
@@ -857,13 +857,13 @@
       "authorUrl": "https://github.com/xxisgoodman/ZenLink",
       "license": "MIT",
       "sourceUrl": "",
-      "releaseNotes": "高德坐标换算接入统一计算核心。 计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
+      "releaseNotes": "搜索与筛选按钮加大触控高度，更易点按。 高德坐标换算接入统一计算核心。 计算核心接入统一纯函数库，数值与边界处理更稳定。 修复窄屏下卡片内表格挤压、输入框样式缺失与日期栏过窄。 界面精简：长说明与参考表默认折叠。 跟随 App 浅色/深色主题，组件统一为 Mochi 风格。",
       "files": 9,
       "file": "shotspot.zltool",
-      "size": 832974,
-      "totalBytes": 2136427,
+      "size": 833141,
+      "totalBytes": 2136617,
       "sizeTier": "normal",
-      "sha256": "b846ede9d8b5dc33ea7274e92cf281b6c1cbfa5789e429e85f6e22ce27cfd921"
+      "sha256": "81073acd8b1a799292684dd6613e3af13b8183d94e426cf27287c6409bfc016c"
     },
     {
       "id": "com.zenlink.tool.pclook",
