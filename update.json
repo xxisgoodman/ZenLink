@@ -1,14 +1,14 @@
 {
-  "version": "0.60.0",
-  "tag": "v0.60.0",
-  "notes": "- 日出日落、人像、天象日历与光污染插件接入统一计算核心，无效日期、极区和极端坐标下的计算更稳定",
-  "apkName": "ZenLink-0.60.0.apk",
+  "version": "0.60.1",
+  "tag": "v0.60.1",
+  "notes": "- 修复从设置页切换其他页面后底部导航高亮不切换；修复部分插件卡片内容挤压、表格与日期栏过窄；右上角按钮间距加大\n- 全部插件同步新版卡片与表格样式，旧版插件在应用内更新即可生效",
+  "apkName": "ZenLink-0.60.1.apk",
   "sizeBytes": 20124913,
-  "sha256": "4d45e3a5f2d416c33b2a110d02b3132976d5c87b441eda494469e7cbe773152c",
+  "sha256": "a08b710f59dee8c3ae82fac433e7a360e18b581433444cb16f8373fa5abf8d2f",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.60.0/ZenLink-0.60.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.60.0/ZenLink-0.60.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.60.1/ZenLink-0.60.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.60.1/ZenLink-0.60.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T10:53:09+08:00"
+  "generatedAt": "2026-12-23T12:10:08+08:00"
 }
