@@ -1,14 +1,14 @@
 {
-  "version": "0.52.0",
-  "tag": "v0.52.0",
-  "notes": "- 新增付费包装与设备授权规则：永久买断保持默认对照、一年码限时权益、场景包与 Pro 双轨升级、显式多设备名额",
-  "apkName": "ZenLink-0.52.0.apk",
+  "version": "0.53.0",
+  "tag": "v0.53.0",
+  "notes": "- 新增联网天气与极光数据源评估、多人版准入、年度数据维护、赞赏分账与市场推荐标注规则",
+  "apkName": "ZenLink-0.53.0.apk",
   "sizeBytes": 20124913,
-  "sha256": "ce986d7697f0fcfe2f49269816457fa822ad48c7e68a68ffa60ad6565eed6f7a",
+  "sha256": "e653fa0d5910ed84b52c38f7f39550b01e28b9cc709cec80bc5abf0fa80ec90c",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.52.0/ZenLink-0.52.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.52.0/ZenLink-0.52.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.53.0/ZenLink-0.53.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.53.0/ZenLink-0.53.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-23T08:04:01+08:00"
+  "generatedAt": "2026-12-23T08:14:56+08:00"
 }
