@@ -1,14 +1,14 @@
 {
-  "version": "0.74.14",
-  "tag": "v0.74.14",
-  "notes": "- 修复停留在拍摄页或从取景页返回时，页面会跟随手机倾斜自动横屏的问题；现在主页固定竖屏，只有即时取景、查看照片与视频、个别插件支持横屏\n- 重新设计了授权与激活页的输入激活码区域：输入框、校验提示、粘贴按钮与底部激活按钮采用统一的卡片和按钮样式，复制设备码、订单记录、换机申请等入口也更容易点按\n- 从底部导航进入设置页时，现在会播放与切换拍摄、定位、插件一致的缩放淡入动画，底栏选中胶囊也会平滑滑到设置",
-  "apkName": "ZenLink-0.74.14.apk",
-  "sizeBytes": 20395440,
-  "sha256": "23d0377944fb7d4334bed52c1182199aa138ca022c4f4624a18a96d31228b43f",
+  "version": "0.74.15",
+  "tag": "v0.74.15",
+  "notes": "- 重新整理了相册页顶部：全部/今天/已下载、搜索框、媒体类型、分组方式与排序统一为圆角胶囊样式，选中项用柔和的品牌色区分，横屏下也换成同样清爽的两行工具栏\n- 相册缩略图改为圆角并留出更舒展的间距，选择圆圈、格式角标和下载条更清晰；底部的分享、套用 LUT、删除、取消、选片、下载格式与错误页重试等操作都扩大了点按区域\n- 相册的日期分组标题、离线提示与加载文字统一了字号层级和间距，长标题与数量显示更整齐",
+  "apkName": "ZenLink-0.74.15.apk",
+  "sizeBytes": 20397348,
+  "sha256": "1439ee7856c977da353cf44519399dd457585faa88a7b4604bd0785ca9c98d5a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.14/ZenLink-0.74.14.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.14/ZenLink-0.74.14.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.15/ZenLink-0.74.15.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.15/ZenLink-0.74.15.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T14:57:20+08:00"
+  "generatedAt": "2026-12-24T16:01:25+08:00"
 }
