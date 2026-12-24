@@ -1,14 +1,14 @@
 {
-  "version": "0.74.24",
-  "tag": "v0.74.24",
-  "notes": "- 进入和退出插件页面改为淡入淡出，不再与普通二级页面共用左右侧推动画\n- 主页面切换时，页面标题与页面内容使用同一套淡入与缩放节奏，标题切换不再单独做模糊替换",
-  "apkName": "ZenLink-0.74.24.apk",
-  "sizeBytes": 20418804,
-  "sha256": "0cb343b59e03d49840f291c8dec3ebdb4e4d4a7ce69fa9d01d4c452c58ad1866",
+  "version": "0.74.25",
+  "tag": "v0.74.25",
+  "notes": "- 录像规格写入也会先显示「写入中」，再根据机身回读给出已生效、被机身改写、被拒绝或未读回确认的结果；快速连点只保留最后一次写入\n- 相机模式、拍摄面板、色温和录像规格写入期间会占用参数写入状态，避免与触控对焦或批量刷新交叉",
+  "apkName": "ZenLink-0.74.25.apk",
+  "sizeBytes": 20435188,
+  "sha256": "e3c93585c4229bd8befc1d6fa4e219d4c474e4ae86e15e707dfff9aee515d529",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.24/ZenLink-0.74.24.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.24/ZenLink-0.74.24.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.25/ZenLink-0.74.25.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.25/ZenLink-0.74.25.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T23:41:25+08:00"
+  "generatedAt": "2026-12-25T00:14:31+08:00"
 }
