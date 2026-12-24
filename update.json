@@ -1,14 +1,14 @@
 {
-  "version": "0.74.29",
-  "tag": "v0.74.29",
-  "notes": "- 相机卡片有多张机身图时显示当前张数指示，系统大字体下状态说明可完整换行显示；关闭界面动效或装饰动画后，未连接相机时的机身展示与看板徽章轮播会停止自动切换\n- 首页工作台场景筛选、快捷操作、看板卡片与分页圆点，以及相册选择栏、本地照片预览和视频播放控件补上统一的按压反馈",
-  "apkName": "ZenLink-0.74.29.apk",
+  "version": "0.74.30",
+  "tag": "v0.74.30",
+  "notes": "- 看板「寻章摘影」只有一排徽章时，徽章图标会自动放大，减少卡片内多余空白\n- 相机管理、对焦弹窗、分享面板、插件更新入口和蓝牙相机列表的操作按钮补上统一的按压反馈",
+  "apkName": "ZenLink-0.74.30.apk",
   "sizeBytes": 20435188,
-  "sha256": "3cdc5dd66f428c5561d2f8a7c6d1769c2e7ee26a1d308d0c9904b4c2eeb53d7a",
+  "sha256": "984e6fa3ee6571ebaa1baa9fcad516afb25611eb2e540916c140a09b1e601cc2",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.29/ZenLink-0.74.29.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.29/ZenLink-0.74.29.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.30/ZenLink-0.74.30.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.30/ZenLink-0.74.30.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T02:48:22+08:00"
+  "generatedAt": "2026-12-25T03:17:23+08:00"
 }
