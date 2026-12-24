@@ -1,14 +1,14 @@
 {
-  "version": "0.74.35",
-  "tag": "v0.74.35",
-  "notes": "- 照片预览放大或缩小后，画面底部会显示当前倍率和「还原」按钮，轻点即可回到正常大小\n- 照片预览顶栏的分享按钮改为固定显示，暂不可分享时置灰，后台副本加载完成时标题栏不再突然挤压文件名",
-  "apkName": "ZenLink-0.74.35.apk",
-  "sizeBytes": 20435188,
-  "sha256": "52bfff98ffd089f14950afe226236ca7201ed8d23a7a0eb423eb6faa3ef174f2",
+  "version": "0.74.36",
+  "tag": "v0.74.36",
+  "notes": "- 横屏照片预览的返回、信息、分享、下载、删除按钮和直方图弹窗的关闭键点击区更大，按下时有统一的缩放和触感\n- 照片参数栏切换照片时过渡更柔和，并跟随系统的减弱动效设置",
+  "apkName": "ZenLink-0.74.36.apk",
+  "sizeBytes": 20435184,
+  "sha256": "5a38f580707e0d9ea3a0a37373e2b6093da4720ba59a476fe4f9aba8cbabd3e2",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.35/ZenLink-0.74.35.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.35/ZenLink-0.74.35.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.36/ZenLink-0.74.36.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.36/ZenLink-0.74.36.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T05:34:59+08:00"
+  "generatedAt": "2026-12-25T05:59:58+08:00"
 }
