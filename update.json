@@ -1,14 +1,14 @@
 {
-  "version": "0.74.39",
-  "tag": "v0.74.39",
-  "notes": "- 插件页的分类筛选、更新提示、收藏、管理与权限开关等入口补齐读屏按钮和复选状态说明，分类选中过渡跟随系统的减弱动效设置\n- 插件页的操作提示条右侧新增关闭按钮，看完后可手动收起，不再一直留在列表顶部\n- 插件安装与关于页的本地快照展开箭头改为平滑旋转，权限开关在读屏下会报出已允许或未允许",
-  "apkName": "ZenLink-0.74.39.apk",
-  "sizeBytes": 20435188,
-  "sha256": "a8716ec52e28cf5d1ae0a68354dcc1d06e92a0a3fa7b3578845fd5950a32e95e",
+  "version": "0.74.40",
+  "tag": "v0.74.40",
+  "notes": "- 分享与导出面板的关闭、模式切换、LUT、优化校准、配方、重试和左右对比分隔条补齐读屏按钮与选中状态，导出中和失败提示出现时读屏会主动播报\n- 左右对比分隔条的点击区加宽，读屏可左右移动分隔条或恢复等分，并读出当前原图与效果预览的占比\n- 分享导出失败时的「重试」按钮和 LUT 列表每行放大到更易点按的高度",
+  "apkName": "ZenLink-0.74.40.apk",
+  "sizeBytes": 20435184,
+  "sha256": "0004389814f8dfa1055e79704dccc987728a239b16e8c55ffa01be5865c3a0d0",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.39/ZenLink-0.74.39.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.39/ZenLink-0.74.39.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.40/ZenLink-0.74.40.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.40/ZenLink-0.74.40.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T07:20:39+08:00"
+  "generatedAt": "2026-12-25T07:41:44+08:00"
 }
