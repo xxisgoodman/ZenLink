@@ -1,14 +1,14 @@
 {
-  "version": "0.74.19",
-  "tag": "v0.74.19",
-  "notes": "- 相册的错误页和空状态统一为应用列表状态样式；搜索内容、筛选条件、媒体类型、分组方式和排序在旋转屏幕后保持\n- 相册预览的格式切换、保存和位置卡按键加入统一按压反馈；横屏左右对比时避让状态栏、刘海和导航栏\n- 设置中的更新源地址会校验 http/https 格式，输入不合法时在输入框下方给出提示\n- 关闭装饰动画或界面动效后，首页骨架与月潮、扫描雷达、相册下载扫描和预览加载动画停止循环；扫描雷达只在扫描进行时运行",
-  "apkName": "ZenLink-0.74.19.apk",
+  "version": "0.74.20",
+  "tag": "v0.74.20",
+  "notes": "- 配方库、在线插件市场和帮助中心的空结果页改用统一的状态样式，说明文字和「清除筛选」操作更清晰；配方收藏按钮加大了点按范围\n- 设置页的搜索词、分类位置以及密钥、更新源、相册字段等弹窗状态在旋转屏幕后保持，不会因为旋屏被关闭或丢失输入\n- 相册的选择栏、筛选与排序、清空搜索等按键加入统一按压反馈；取景对焦框的呼吸动画在关闭装饰动画后停止",
+  "apkName": "ZenLink-0.74.20.apk",
   "sizeBytes": 20418804,
-  "sha256": "f110a43e57700777504c54b5d14b174c93f83338f8d724721c84da74129cc8bb",
+  "sha256": "a6ac84697c61e8bdf12afc7c854348f3f6893ed2c7af0fdf4db9ff0a63b459ee",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.19/ZenLink-0.74.19.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.19/ZenLink-0.74.19.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.20/ZenLink-0.74.20.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.20/ZenLink-0.74.20.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T20:27:57+08:00"
+  "generatedAt": "2026-12-24T21:14:43+08:00"
 }
