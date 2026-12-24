@@ -1,14 +1,14 @@
 {
-  "version": "0.74.38",
-  "tag": "v0.74.38",
-  "notes": "- 视频加载时显示半透明提示卡和「正在打开视频…」或「正在从相机读取视频…」文字，等待时有明确说明；拖动进度条时滑块上方会浮出当前目标时间\n- 视频播放期间屏幕保持常亮，暂停、播完或退出后恢复；播放与暂停图标切换改为平滑淡入淡出，并跟随系统的减弱动效设置\n- 静音、倍速和播放按钮的读屏说明区分当前状态和操作，播放失败提示可换行显示完整原因",
-  "apkName": "ZenLink-0.74.38.apk",
+  "version": "0.74.39",
+  "tag": "v0.74.39",
+  "notes": "- 插件页的分类筛选、更新提示、收藏、管理与权限开关等入口补齐读屏按钮和复选状态说明，分类选中过渡跟随系统的减弱动效设置\n- 插件页的操作提示条右侧新增关闭按钮，看完后可手动收起，不再一直留在列表顶部\n- 插件安装与关于页的本地快照展开箭头改为平滑旋转，权限开关在读屏下会报出已允许或未允许",
+  "apkName": "ZenLink-0.74.39.apk",
   "sizeBytes": 20435188,
-  "sha256": "cc87397f3eb6f72f615a3a8fa3132eb93507fd3a5c1207a1f0d6a6a87d8e60fd",
+  "sha256": "a8716ec52e28cf5d1ae0a68354dcc1d06e92a0a3fa7b3578845fd5950a32e95e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.38/ZenLink-0.74.38.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.38/ZenLink-0.74.38.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.39/ZenLink-0.74.39.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.39/ZenLink-0.74.39.apk"
   ],
-  "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T06:56:06+08:00"
+  "backupUrl": "",
+  "generatedAt": "2026-12-25T07:18:30+08:00"
 }
