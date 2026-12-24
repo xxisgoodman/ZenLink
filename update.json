@@ -1,14 +1,14 @@
 {
-  "version": "0.74.10",
-  "tag": "v0.74.10",
-  "notes": "- 插件里的筛选标签、可点选的表格行、观鸟地区与鸟种列表和光污染目的地列表扩大了点按区域，短标签与密集表格更容易稳定点按\n- 以上调整同步到全部内置插件，小屏下保持原有排版，不产生横向滚动",
-  "apkName": "ZenLink-0.74.10.apk",
-  "sizeBytes": 20394328,
-  "sha256": "a9dd6349ea27508b4176c75e1a9839ed2fb7dce70ce702f72a9e708b3a4d62fe",
+  "version": "0.74.11",
+  "tag": "v0.74.11",
+  "notes": "- 观星指南横屏时的夜视开关和目标选择弹窗分类标签放大到更易点按的尺寸\n- 拍摄点编辑页的月份清空、添加照片、移除照片以及详情页实拍折叠栏也统一为更易点按的尺寸",
+  "apkName": "ZenLink-0.74.11.apk",
+  "sizeBytes": 20395440,
+  "sha256": "651ccdd53df6b1905d0c22637876ef46ef7ae86e609c3c8126878bf06960351b",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.10/ZenLink-0.74.10.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.10/ZenLink-0.74.10.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.11/ZenLink-0.74.11.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.11/ZenLink-0.74.11.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T12:13:16+08:00"
+  "generatedAt": "2026-12-24T12:46:20+08:00"
 }
