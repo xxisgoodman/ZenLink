@@ -1,14 +1,14 @@
 {
-  "version": "0.74.37",
-  "tag": "v0.74.37",
-  "notes": "- 视频预览的播放、暂停、重播、倍速和静音按钮都能被读屏正确识别，暂停与重播改用更直观的图标\n- 视频播放失败时会显示原因和「重试」按钮，网络恢复后可以直接重试，不用退出再重新打开视频\n- 超过一小时的视频时间轴会显示小时，切换倍速或静音后对应按钮会高亮提示当前状态，进度条滑块在拖动时过渡更平滑",
-  "apkName": "ZenLink-0.74.37.apk",
+  "version": "0.74.38",
+  "tag": "v0.74.38",
+  "notes": "- 视频加载时显示半透明提示卡和「正在打开视频…」或「正在从相机读取视频…」文字，等待时有明确说明；拖动进度条时滑块上方会浮出当前目标时间\n- 视频播放期间屏幕保持常亮，暂停、播完或退出后恢复；播放与暂停图标切换改为平滑淡入淡出，并跟随系统的减弱动效设置\n- 静音、倍速和播放按钮的读屏说明区分当前状态和操作，播放失败提示可换行显示完整原因",
+  "apkName": "ZenLink-0.74.38.apk",
   "sizeBytes": 20435188,
-  "sha256": "15d36bc1af1b65ace515131bd672284dc168cc4d378acc57c581cee46c3d204f",
+  "sha256": "cc87397f3eb6f72f615a3a8fa3132eb93507fd3a5c1207a1f0d6a6a87d8e60fd",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.37/ZenLink-0.74.37.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.37/ZenLink-0.74.37.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.38/ZenLink-0.74.38.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.38/ZenLink-0.74.38.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T06:30:23+08:00"
+  "generatedAt": "2026-12-25T06:56:06+08:00"
 }
