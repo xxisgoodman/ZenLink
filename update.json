@@ -1,14 +1,14 @@
 {
-  "version": "0.74.7",
-  "tag": "v0.74.7",
-  "notes": "- 插件页的复选框改为圆形勾选圈，按钮、筛选标签与顶部提示条统一为与演示应用一致的胶囊样式和主题色，选中状态更醒目\n- 插件里的筛选标签和部分小按钮放大到更易点按的尺寸，补齐控件读屏名称；使用键盘操作时，输入框、按钮和日期按钮会显示清晰的焦点圈\n- 插件日历弹层支持用方向键切换日期并自动跟随跨月，小屏或横屏时弹层可上下滚动，时间选择与完成按钮更容易点按",
-  "apkName": "ZenLink-0.74.7.apk",
-  "sizeBytes": 20394324,
-  "sha256": "13c683d418d1bdf81b9804559b55bc2758ea7151640175b7196a5eb72b18b51e",
+  "version": "0.74.8",
+  "tag": "v0.74.8",
+  "notes": "- 插件里的预设方案、筛选标签和可点选的表格行支持键盘操作：用键盘聚焦后按回车或空格即可选择，当前选中的行与标签会向读屏报出状态\n- 鸟况与迁徙日历的两张地图补充了文字说明，读屏可了解地图用途与下方列表的操作方式；地区和鸟种列表项可用键盘展开、选择，并保留焦点位置\n- 统一插件内标签与表格行的焦点提示和字体样式，键盘操作时焦点位置一目了然，取消选择也会正确报出状态",
+  "apkName": "ZenLink-0.74.8.apk",
+  "sizeBytes": 20394328,
+  "sha256": "40c53075bc089d2edfbf61b3f0ec5b21f0ed0e7e4f722a8ddfd03ec467e314f1",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.7/ZenLink-0.74.7.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.7/ZenLink-0.74.7.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.8/ZenLink-0.74.8.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.8/ZenLink-0.74.8.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T09:59:10+08:00"
+  "generatedAt": "2026-12-24T10:59:05+08:00"
 }
