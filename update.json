@@ -1,14 +1,14 @@
 {
-  "version": "0.74.6",
-  "tag": "v0.74.6",
-  "notes": "- 插件页面的日期选择改为与演示应用一致的圆角胶囊按钮，点按弹出整月日历，可切换月份，并支持可选日期范围与日期加时间的选择\n- 插件输入框、下拉框和滑块统一为演示应用的控件风格：无边框胶囊输入框、白色胶囊滑钮与随数值填充的主题色滑轨，深浅色和夜间主题同步适配",
-  "apkName": "ZenLink-0.74.6.apk",
-  "sizeBytes": 20394328,
-  "sha256": "93fe65cdc7d1a090bdf34d748f4fe29abc700b036c3b8ceb92fc62bbbd1a13ec",
+  "version": "0.74.7",
+  "tag": "v0.74.7",
+  "notes": "- 插件页的复选框改为圆形勾选圈，按钮、筛选标签与顶部提示条统一为与演示应用一致的胶囊样式和主题色，选中状态更醒目\n- 插件里的筛选标签和部分小按钮放大到更易点按的尺寸，补齐控件读屏名称；使用键盘操作时，输入框、按钮和日期按钮会显示清晰的焦点圈\n- 插件日历弹层支持用方向键切换日期并自动跟随跨月，小屏或横屏时弹层可上下滚动，时间选择与完成按钮更容易点按",
+  "apkName": "ZenLink-0.74.7.apk",
+  "sizeBytes": 20394324,
+  "sha256": "13c683d418d1bdf81b9804559b55bc2758ea7151640175b7196a5eb72b18b51e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.6/ZenLink-0.74.6.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.6/ZenLink-0.74.6.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.7/ZenLink-0.74.7.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.7/ZenLink-0.74.7.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T08:49:38+08:00"
+  "generatedAt": "2026-12-24T09:59:10+08:00"
 }
