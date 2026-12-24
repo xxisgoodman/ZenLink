@@ -1,14 +1,14 @@
 {
-  "version": "0.74.30",
-  "tag": "v0.74.30",
-  "notes": "- 看板「寻章摘影」只有一排徽章时，徽章图标会自动放大，减少卡片内多余空白\n- 相机管理、对焦弹窗、分享面板、插件更新入口和蓝牙相机列表的操作按钮补上统一的按压反馈",
-  "apkName": "ZenLink-0.74.30.apk",
+  "version": "0.74.31",
+  "tag": "v0.74.31",
+  "notes": "- 取景页的曝光调节、色温、自拍延时、录像键和取景信息档位切换补上统一的按压反馈，按下时缩放与全应用一致\n- 相册横屏工具栏、LUT 面板、监看面板和温度提醒等控件也同步统一按压反馈",
+  "apkName": "ZenLink-0.74.31.apk",
   "sizeBytes": 20435188,
-  "sha256": "984e6fa3ee6571ebaa1baa9fcad516afb25611eb2e540916c140a09b1e601cc2",
+  "sha256": "fae30726ecb2a8136d2eb031ac161d1e7c36dff368a02a975616c6d811c2ae87",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.30/ZenLink-0.74.30.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.30/ZenLink-0.74.30.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.31/ZenLink-0.74.31.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.31/ZenLink-0.74.31.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T03:17:23+08:00"
+  "generatedAt": "2026-12-25T03:42:15+08:00"
 }
