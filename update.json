@@ -1,14 +1,14 @@
 {
-  "version": "0.74.18",
-  "tag": "v0.74.18",
-  "notes": "- 更新弹窗移除下方的说明文字，只保留版本、更新内容、下载按钮与蒲公英下载通道入口，界面更简洁\n- 相册预览界面统一使用应用主题配色和圆角样式，在线与离线、竖屏与横屏的顶栏、参数栏、位置卡、页码和操作按钮保持一致；预览顶栏的图标按键加大了点按范围\n- 设置首页新增当前外观与版本概览卡，分类入口增加图标底色与说明；相册缩略图改用更大的圆角与间距，分组标题和数量标签更清晰\n- 分享与导出界面重新设计：顶部显示当前模式与文件名，底部新增输出格式与保存位置摘要；左右对比支持拖动中线调整比例、点按恢复等分，标签改为叠在画面上",
-  "apkName": "ZenLink-0.74.18.apk",
-  "sizeBytes": 20417840,
-  "sha256": "7c034f34689b1b6ae232d936fbf6b0e59d42bd8674a4581081082da5fc211b5c",
+  "version": "0.74.19",
+  "tag": "v0.74.19",
+  "notes": "- 相册的错误页和空状态统一为应用列表状态样式；搜索内容、筛选条件、媒体类型、分组方式和排序在旋转屏幕后保持\n- 相册预览的格式切换、保存和位置卡按键加入统一按压反馈；横屏左右对比时避让状态栏、刘海和导航栏\n- 设置中的更新源地址会校验 http/https 格式，输入不合法时在输入框下方给出提示\n- 关闭装饰动画或界面动效后，首页骨架与月潮、扫描雷达、相册下载扫描和预览加载动画停止循环；扫描雷达只在扫描进行时运行",
+  "apkName": "ZenLink-0.74.19.apk",
+  "sizeBytes": 20418804,
+  "sha256": "f110a43e57700777504c54b5d14b174c93f83338f8d724721c84da74129cc8bb",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.18/ZenLink-0.74.18.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.18/ZenLink-0.74.18.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.19/ZenLink-0.74.19.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.19/ZenLink-0.74.19.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T19:43:47+08:00"
+  "generatedAt": "2026-12-24T20:27:57+08:00"
 }
