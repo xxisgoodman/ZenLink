@@ -1,14 +1,14 @@
 {
-  "version": "0.74.32",
-  "tag": "v0.74.32",
-  "notes": "- 帮助文档、常见问题、首次启动提示里的折叠卡片补上按压反馈，按下时缩放和触感与全应用一致，仍不显示遮挡内容的涟漪\n- 在线说明书和常见问题展开、收起时改为平滑的高度过渡，并跟随系统的减弱动效设置",
-  "apkName": "ZenLink-0.74.32.apk",
+  "version": "0.74.33",
+  "tag": "v0.74.33",
+  "notes": "- 相册和离线相册的缩略图补上按压反馈，点按预览或长按选择时都有轻微缩放和触感；视频缩略图统一显示播放角标与格式标签\n- 相册搜索或筛选没有结果时改为统一的空状态提示，可直接点「清除筛选」恢复全部照片\n- 横屏相册选择照片时标题显示已选数量，离线空相册不再显示多余的搜索框，离线选择时也会显示操作提示",
+  "apkName": "ZenLink-0.74.33.apk",
   "sizeBytes": 20435188,
-  "sha256": "a267636460c0ac4ef898a060593eee5b1cc00a710626b093aece0c615963849d",
+  "sha256": "84b6cc82dd04ac92dfb74f20a56449dd61831c29b88a51303fa6ca788b3133e4",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.32/ZenLink-0.74.32.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.32/ZenLink-0.74.32.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.33/ZenLink-0.74.33.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.33/ZenLink-0.74.33.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T04:15:53+08:00"
+  "generatedAt": "2026-12-25T04:46:21+08:00"
 }
