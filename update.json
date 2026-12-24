@@ -1,14 +1,14 @@
 {
-  "version": "0.74.5",
-  "tag": "v0.74.5",
-  "notes": "- 优化全局弹窗：浅色下改为近白卡片、深色下保持浮起层次，弹窗出现时轻缩放淡入；动作较多时改为纵向全宽按钮，加载中保留主色并避免误关闭\n- 修复分享面板风格不统一：面板与选择项改用统一主题色、圆角和层次，分段切换与列表选择更清晰，长说明不再被单行截断，错误重试和导出进度更醒目\n- 分享面板新增滑入滑出并适配减弱动态效果，横屏右侧面板同步统一外观",
-  "apkName": "ZenLink-0.74.5.apk",
-  "sizeBytes": 20394324,
-  "sha256": "a421efdd51f164882e3e7e0c985d32dd3691937f084f8bc0de9b080478448e76",
+  "version": "0.74.6",
+  "tag": "v0.74.6",
+  "notes": "- 插件页面的日期选择改为与演示应用一致的圆角胶囊按钮，点按弹出整月日历，可切换月份，并支持可选日期范围与日期加时间的选择\n- 插件输入框、下拉框和滑块统一为演示应用的控件风格：无边框胶囊输入框、白色胶囊滑钮与随数值填充的主题色滑轨，深浅色和夜间主题同步适配",
+  "apkName": "ZenLink-0.74.6.apk",
+  "sizeBytes": 20394328,
+  "sha256": "93fe65cdc7d1a090bdf34d748f4fe29abc700b036c3b8ceb92fc62bbbd1a13ec",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.5/ZenLink-0.74.5.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.5/ZenLink-0.74.5.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.6/ZenLink-0.74.6.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.6/ZenLink-0.74.6.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T07:44:55+08:00"
+  "generatedAt": "2026-12-24T08:49:38+08:00"
 }
