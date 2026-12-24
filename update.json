@@ -1,14 +1,14 @@
 {
-  "version": "0.74.27",
-  "tag": "v0.74.27",
-  "notes": "- 取景页的对焦弹窗新增「AF-ON 立即对焦」按钮：按下后直接在当前对焦点合焦，不改对焦点；未连接或录像中禁用，机身拒绝时给出原因",
-  "apkName": "ZenLink-0.74.27.apk",
+  "version": "0.74.28",
+  "tag": "v0.74.28",
+  "notes": "- 拍照或对焦遇到正在写入参数、上一次对焦还没结束时，会先等当前动作完成再继续，不再立即提示失败；等待时间过长会说明原因",
+  "apkName": "ZenLink-0.74.28.apk",
   "sizeBytes": 20435188,
-  "sha256": "4da0b030dc44bae85622f97b2d19bfaa30b3bfc3613b5c2fec1cd2b055ae9735",
+  "sha256": "eb541e1bb5a9279e164d66b344ac880a145333ac71bc13051ea5fd012db51eec",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.27/ZenLink-0.74.27.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.27/ZenLink-0.74.27.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.28/ZenLink-0.74.28.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.28/ZenLink-0.74.28.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T01:09:12+08:00"
+  "generatedAt": "2026-12-25T01:59:45+08:00"
 }
