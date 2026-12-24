@@ -1,14 +1,14 @@
 {
-  "version": "0.74.13",
-  "tag": "v0.74.13",
-  "notes": "- 分享面板的关闭按钮、优化校准与配方分类选择、配方条目及格式切换，以及配方库的导出与筛选按钮、Wi-Fi 推荐说明和拍摄工具步进按钮都扩大了点按区域\n- 小屏上这些密集排列的选择项更容易点准，原有图标、配色与选中样式保持不变",
-  "apkName": "ZenLink-0.74.13.apk",
-  "sizeBytes": 20395444,
-  "sha256": "c7138f9e983a101db9b13df3c9a2abf5aa1d031036f3f1d7ce857c991766a370",
+  "version": "0.74.14",
+  "tag": "v0.74.14",
+  "notes": "- 修复停留在拍摄页或从取景页返回时，页面会跟随手机倾斜自动横屏的问题；现在主页固定竖屏，只有即时取景、查看照片与视频、个别插件支持横屏\n- 重新设计了授权与激活页的输入激活码区域：输入框、校验提示、粘贴按钮与底部激活按钮采用统一的卡片和按钮样式，复制设备码、订单记录、换机申请等入口也更容易点按\n- 从底部导航进入设置页时，现在会播放与切换拍摄、定位、插件一致的缩放淡入动画，底栏选中胶囊也会平滑滑到设置",
+  "apkName": "ZenLink-0.74.14.apk",
+  "sizeBytes": 20395440,
+  "sha256": "23d0377944fb7d4334bed52c1182199aa138ca022c4f4624a18a96d31228b43f",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.13/ZenLink-0.74.13.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.13/ZenLink-0.74.13.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.14/ZenLink-0.74.14.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.14/ZenLink-0.74.14.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T13:42:16+08:00"
+  "generatedAt": "2026-12-24T14:57:20+08:00"
 }
