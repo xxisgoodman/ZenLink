@@ -1,14 +1,14 @@
 {
-  "version": "0.74.21",
-  "tag": "v0.74.21",
-  "notes": "- 已配对的蓝牙相机和 Wi-Fi 相机列表为空时改用统一空状态样式，提示更清楚，配对入口保持原位\n- 设置页的数值调整弹窗、说明展开状态和滑杆选中值在旋转屏幕后保持，不会因旋屏重置",
-  "apkName": "ZenLink-0.74.21.apk",
+  "version": "0.74.22",
+  "tag": "v0.74.22",
+  "notes": "- 运行日志、连接诊断、插件页面加载失败以及工作台和仪表盘的空卡片提示统一使用应用状态样式，说明文字和图标更一致\n- 插件页面加载失败时仍可直接重新加载、清除数据并重试、复制诊断信息或返回插件列表；空状态在弹窗内使用更紧凑的排版",
+  "apkName": "ZenLink-0.74.22.apk",
   "sizeBytes": 20418804,
-  "sha256": "562461e2692086fd0ec2bb76f43ee24f0b4a3369839874acafad905795db760d",
+  "sha256": "7706aedfce61bfd6023642ec62e8a9d402b6a6015f19fefa0b898aee90cf5b01",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.21/ZenLink-0.74.21.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.21/ZenLink-0.74.21.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.22/ZenLink-0.74.22.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.22/ZenLink-0.74.22.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T21:54:37+08:00"
+  "generatedAt": "2026-12-24T22:32:44+08:00"
 }
