@@ -1,14 +1,14 @@
 {
-  "version": "0.74.31",
-  "tag": "v0.74.31",
-  "notes": "- 取景页的曝光调节、色温、自拍延时、录像键和取景信息档位切换补上统一的按压反馈，按下时缩放与全应用一致\n- 相册横屏工具栏、LUT 面板、监看面板和温度提醒等控件也同步统一按压反馈",
-  "apkName": "ZenLink-0.74.31.apk",
+  "version": "0.74.32",
+  "tag": "v0.74.32",
+  "notes": "- 帮助文档、常见问题、首次启动提示里的折叠卡片补上按压反馈，按下时缩放和触感与全应用一致，仍不显示遮挡内容的涟漪\n- 在线说明书和常见问题展开、收起时改为平滑的高度过渡，并跟随系统的减弱动效设置",
+  "apkName": "ZenLink-0.74.32.apk",
   "sizeBytes": 20435188,
-  "sha256": "fae30726ecb2a8136d2eb031ac161d1e7c36dff368a02a975616c6d811c2ae87",
+  "sha256": "a267636460c0ac4ef898a060593eee5b1cc00a710626b093aece0c615963849d",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.31/ZenLink-0.74.31.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.31/ZenLink-0.74.31.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.32/ZenLink-0.74.32.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.32/ZenLink-0.74.32.apk"
   ],
-  "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T03:42:15+08:00"
+  "backupUrl": "",
+  "generatedAt": "2026-12-25T04:14:13+08:00"
 }
