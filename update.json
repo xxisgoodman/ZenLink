@@ -1,14 +1,14 @@
 {
-  "version": "0.74.8",
-  "tag": "v0.74.8",
-  "notes": "- 插件里的预设方案、筛选标签和可点选的表格行支持键盘操作：用键盘聚焦后按回车或空格即可选择，当前选中的行与标签会向读屏报出状态\n- 鸟况与迁徙日历的两张地图补充了文字说明，读屏可了解地图用途与下方列表的操作方式；地区和鸟种列表项可用键盘展开、选择，并保留焦点位置\n- 统一插件内标签与表格行的焦点提示和字体样式，键盘操作时焦点位置一目了然，取消选择也会正确报出状态",
-  "apkName": "ZenLink-0.74.8.apk",
-  "sizeBytes": 20394328,
-  "sha256": "40c53075bc089d2edfbf61b3f0ec5b21f0ed0e7e4f722a8ddfd03ec467e314f1",
+  "version": "0.74.9",
+  "tag": "v0.74.9",
+  "notes": "- 为相册、照片预览、分享面板、实时取景、监看、看板、徽章与设置等页面的可点按入口补齐读屏动作说明：读屏会结合当前状态读出选择、删除、取消下载、展开位置信息等具体操作\n- 修复弹窗、分享面板与信息卡内层区域被读屏当成可点击按钮的问题，关闭遮罩层时读屏会明确播报关闭弹窗或关闭分享面板\n- 统一复核全部可点击入口的读屏提示，减少读屏时只播报点击或缺少动作说明的情况",
+  "apkName": "ZenLink-0.74.9.apk",
+  "sizeBytes": 20394324,
+  "sha256": "9f2f1c2730d2c77b676810bf62d1e32acb6238eca82349839f4b4f7c7cd42db9",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.8/ZenLink-0.74.8.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.8/ZenLink-0.74.8.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.9/ZenLink-0.74.9.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.9/ZenLink-0.74.9.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T10:59:05+08:00"
+  "generatedAt": "2026-12-24T11:33:37+08:00"
 }
