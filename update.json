@@ -1,14 +1,14 @@
 {
-  "version": "0.74.22",
-  "tag": "v0.74.22",
-  "notes": "- 运行日志、连接诊断、插件页面加载失败以及工作台和仪表盘的空卡片提示统一使用应用状态样式，说明文字和图标更一致\n- 插件页面加载失败时仍可直接重新加载、清除数据并重试、复制诊断信息或返回插件列表；空状态在弹窗内使用更紧凑的排版",
-  "apkName": "ZenLink-0.74.22.apk",
+  "version": "0.74.23",
+  "tag": "v0.74.23",
+  "notes": "- 调整曝光、快门、光圈、ISO、白平衡、色温和画质时先显示「写入中」，再根据机身回读给出已生效、被机身改写、被拒绝或未读回确认的结果；连续快速调节只保留最后一次写入\n- 拍照、B 门、间隔拍摄、录像和触控对焦之间增加互斥检查，动作冲突时会直接说明当前正在进行的操作，避免相互打断或卡住",
+  "apkName": "ZenLink-0.74.23.apk",
   "sizeBytes": 20418804,
-  "sha256": "7706aedfce61bfd6023642ec62e8a9d402b6a6015f19fefa0b898aee90cf5b01",
+  "sha256": "f40e5b29ac72ed7d9f3943c070b5981225f8f60bdacbd1b8ebc23a5d70671b46",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.22/ZenLink-0.74.22.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.22/ZenLink-0.74.22.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.23/ZenLink-0.74.23.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.23/ZenLink-0.74.23.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T22:32:44+08:00"
+  "generatedAt": "2026-12-24T23:02:49+08:00"
 }
