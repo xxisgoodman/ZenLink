@@ -1,14 +1,14 @@
 {
-  "version": "0.74.15",
-  "tag": "v0.74.15",
-  "notes": "- 重新整理了相册页顶部：全部/今天/已下载、搜索框、媒体类型、分组方式与排序统一为圆角胶囊样式，选中项用柔和的品牌色区分，横屏下也换成同样清爽的两行工具栏\n- 相册缩略图改为圆角并留出更舒展的间距，选择圆圈、格式角标和下载条更清晰；底部的分享、套用 LUT、删除、取消、选片、下载格式与错误页重试等操作都扩大了点按区域\n- 相册的日期分组标题、离线提示与加载文字统一了字号层级和间距，长标题与数量显示更整齐",
-  "apkName": "ZenLink-0.74.15.apk",
-  "sizeBytes": 20397348,
-  "sha256": "1439ee7856c977da353cf44519399dd457585faa88a7b4604bd0785ca9c98d5a",
+  "version": "0.74.16",
+  "tag": "v0.74.16",
+  "notes": "- 修复安装或更新插件后首次打开提示插件页面不可用的问题：插件版本更新后不再沿用旧页面状态，首次加载出错会自动重新加载\n- 优化插件页面的进入和退出动画：从插件列表或工作台进入时从原页面上方滑入，返回时滑回原页面，层次更连贯\n- 插件内的长说明文字默认收起为一行「说明」，需要时点按展开；全部插件同步更新，界面更清爽\n- 更新弹窗改为只在下载按钮内显示进度，去掉上方进度文字；下载中新增「后台下载」，关闭弹窗后继续下载并在完成后自动打开安装器\n- 外观设置新增「动效」分组：可分别开关界面动效与装饰动画；关闭界面动效后页面切换、弹窗和点按反馈直接到位，关闭装饰动画只停止呼吸、图表入场与进度流光",
+  "apkName": "ZenLink-0.74.16.apk",
+  "sizeBytes": 20401452,
+  "sha256": "43ae80efd6cd79c5812a33d233651e9cc54e5d422e7a92ae4fb6d3003cc433cc",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.15/ZenLink-0.74.15.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.15/ZenLink-0.74.15.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.16/ZenLink-0.74.16.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.16/ZenLink-0.74.16.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T16:01:25+08:00"
+  "generatedAt": "2026-12-24T17:23:49+08:00"
 }
