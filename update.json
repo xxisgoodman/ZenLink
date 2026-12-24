@@ -1,14 +1,14 @@
 {
-  "version": "0.74.11",
-  "tag": "v0.74.11",
-  "notes": "- 观星指南横屏时的夜视开关和目标选择弹窗分类标签放大到更易点按的尺寸\n- 拍摄点编辑页的月份清空、添加照片、移除照片以及详情页实拍折叠栏也统一为更易点按的尺寸",
-  "apkName": "ZenLink-0.74.11.apk",
-  "sizeBytes": 20395440,
-  "sha256": "651ccdd53df6b1905d0c22637876ef46ef7ae86e609c3c8126878bf06960351b",
+  "version": "0.74.12",
+  "tag": "v0.74.12",
+  "notes": "- 相册缩略图多选圈、设置说明按钮、Wi-Fi 地址粘贴、插件收藏与管理、插件评分星标，以及视频和本地照片预览的播放、导出、分享等控件都扩大了点按区域，图标大小保持原样，小屏更容易点准\n- 视频预览的播放、倍速、静音与进度拖动区域统一加高到更易操作的尺寸，观看视频时手势更稳定",
+  "apkName": "ZenLink-0.74.12.apk",
+  "sizeBytes": 20395444,
+  "sha256": "e2058ca8a5199926573d78d8ca3bccc2912b1bef8332ca90a6df34ddec7b49d1",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.11/ZenLink-0.74.11.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.11/ZenLink-0.74.11.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.12/ZenLink-0.74.12.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.12/ZenLink-0.74.12.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T12:46:20+08:00"
+  "generatedAt": "2026-12-24T13:17:49+08:00"
 }
