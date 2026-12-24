@@ -1,14 +1,14 @@
 {
-  "version": "0.74.33",
-  "tag": "v0.74.33",
-  "notes": "- 相册和离线相册的缩略图补上按压反馈，点按预览或长按选择时都有轻微缩放和触感；视频缩略图统一显示播放角标与格式标签\n- 相册搜索或筛选没有结果时改为统一的空状态提示，可直接点「清除筛选」恢复全部照片\n- 横屏相册选择照片时标题显示已选数量，离线空相册不再显示多余的搜索框，离线选择时也会显示操作提示",
-  "apkName": "ZenLink-0.74.33.apk",
+  "version": "0.74.34",
+  "tag": "v0.74.34",
+  "notes": "- 相册预览底部的地点卡展开、收起改为平滑高度过渡，箭头随展开状态旋转，地名补全和换页切换跟随系统的减弱动效设置\n- EXIF 信息弹窗的复制按钮点击区放大，横屏预览的保存、删除按钮和删除确认选项补齐按压反馈\n- 存储卡里没有照片时相册会给出说明，不再显示一片空白",
+  "apkName": "ZenLink-0.74.34.apk",
   "sizeBytes": 20435188,
-  "sha256": "84b6cc82dd04ac92dfb74f20a56449dd61831c29b88a51303fa6ca788b3133e4",
+  "sha256": "71dd5966bae6bb8e979bdbf13ca909f2816d334f34c0d5c2fcc4c656281049d4",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.33/ZenLink-0.74.33.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.33/ZenLink-0.74.33.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.34/ZenLink-0.74.34.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.34/ZenLink-0.74.34.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T04:46:21+08:00"
+  "generatedAt": "2026-12-25T05:11:21+08:00"
 }
