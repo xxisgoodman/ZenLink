@@ -1,14 +1,14 @@
 {
-  "version": "0.74.12",
-  "tag": "v0.74.12",
-  "notes": "- 相册缩略图多选圈、设置说明按钮、Wi-Fi 地址粘贴、插件收藏与管理、插件评分星标，以及视频和本地照片预览的播放、导出、分享等控件都扩大了点按区域，图标大小保持原样，小屏更容易点准\n- 视频预览的播放、倍速、静音与进度拖动区域统一加高到更易操作的尺寸，观看视频时手势更稳定",
-  "apkName": "ZenLink-0.74.12.apk",
+  "version": "0.74.13",
+  "tag": "v0.74.13",
+  "notes": "- 分享面板的关闭按钮、优化校准与配方分类选择、配方条目及格式切换，以及配方库的导出与筛选按钮、Wi-Fi 推荐说明和拍摄工具步进按钮都扩大了点按区域\n- 小屏上这些密集排列的选择项更容易点准，原有图标、配色与选中样式保持不变",
+  "apkName": "ZenLink-0.74.13.apk",
   "sizeBytes": 20395444,
-  "sha256": "e2058ca8a5199926573d78d8ca3bccc2912b1bef8332ca90a6df34ddec7b49d1",
+  "sha256": "c7138f9e983a101db9b13df3c9a2abf5aa1d031036f3f1d7ce857c991766a370",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.12/ZenLink-0.74.12.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.12/ZenLink-0.74.12.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.13/ZenLink-0.74.13.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.13/ZenLink-0.74.13.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T13:17:49+08:00"
+  "generatedAt": "2026-12-24T13:42:16+08:00"
 }
