@@ -1,14 +1,14 @@
 {
-  "version": "0.74.17",
-  "tag": "v0.74.17",
-  "notes": "- 重新整理了相册预览的顶部：返回、信息、分享和删除改为独立的圆形按键并加大点按范围，文件名更醒目，拍摄时间与机型的行距更舒展，在线与离线预览保持一致\n- 预览底部面板换成更大的圆角和顶部短横提示，拍摄参数与直方图更清楚：参数文字放大、直方图增加独立底衬，位置卡的边界和展开箭头更明确\n- 页码改为高对比胶囊，副本冲突提示改为带警示图标的提示条；保存、格式切换和「在系统相册中打开」按钮增高，横屏顶底栏的图标、参数和操作键也同步放大",
-  "apkName": "ZenLink-0.74.17.apk",
-  "sizeBytes": 20401452,
-  "sha256": "ed29bc458613265bf4fad427da8eb1be380f3d1bdbbf1a298400c494a62c2519",
+  "version": "0.74.18",
+  "tag": "v0.74.18",
+  "notes": "- 更新弹窗移除下方的说明文字，只保留版本、更新内容、下载按钮与蒲公英下载通道入口，界面更简洁\n- 相册预览界面统一使用应用主题配色和圆角样式，在线与离线、竖屏与横屏的顶栏、参数栏、位置卡、页码和操作按钮保持一致；预览顶栏的图标按键加大了点按范围\n- 设置首页新增当前外观与版本概览卡，分类入口增加图标底色与说明；相册缩略图改用更大的圆角与间距，分组标题和数量标签更清晰\n- 分享与导出界面重新设计：顶部显示当前模式与文件名，底部新增输出格式与保存位置摘要；左右对比支持拖动中线调整比例、点按恢复等分，标签改为叠在画面上",
+  "apkName": "ZenLink-0.74.18.apk",
+  "sizeBytes": 20417840,
+  "sha256": "7c034f34689b1b6ae232d936fbf6b0e59d42bd8674a4581081082da5fc211b5c",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.17/ZenLink-0.74.17.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.17/ZenLink-0.74.17.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.18/ZenLink-0.74.18.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.18/ZenLink-0.74.18.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-24T18:33:18+08:00"
+  "generatedAt": "2026-12-24T19:43:47+08:00"
 }
