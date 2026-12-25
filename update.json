@@ -1,14 +1,14 @@
 {
-  "version": "0.76.3",
-  "tag": "v0.76.3",
-  "notes": "- 底栏新增「相册」入口，改为 拍摄 / 相册 / 定位 / 插件 / 设置 五格；相册不再放在顶栏图标里\n- 插件页顶部改为「插件 | 看板 | 工作台」三段式，看板和工作台并入插件页，顶栏不再重复放置入口\n- 相册固定为竖屏；查看大图或全屏播放视频时，可在预览里点「横屏」手动横屏，不会随手机方向自动切换",
-  "apkName": "ZenLink-0.76.3.apk",
+  "version": "0.76.4",
+  "tag": "v0.76.4",
+  "notes": "- 拍摄 / 相册 / 定位 / 工作 / 设置五个主页面改用同一套切换动画，切换方向与底栏顺序一致\n- 拍摄页：右上角的配对按钮移到连接卡片第一栏「配对相机」，「扫描相机」挪到相机地址之前，顶栏不再放工作台入口\n- 修复浅色主题下拍摄页机身图下方的状态和镜头说明看不清的问题\n- 相册页顶部重新设计：标题居中、去掉多余的返回箭头，多选时标题不再被挤成省略号；搜索框和类型筛选分开排列，不再露出半截\n- 定位页：右上角的蓝牙配对按钮移到「蓝牙定位注入」卡片第一栏「配对相机」，卡片标题和相机列表的蓝牙图标改为同样大小\n- 底栏的「插件」改名为「工作」",
+  "apkName": "ZenLink-0.76.4.apk",
   "sizeBytes": 20468100,
-  "sha256": "9aed4c5570cbb178dbf0c0ef3b46f6fdb641e9b371ad25930830bbb8e2ac7391",
+  "sha256": "077e31788c0a63e0a77e219c3463eb412e205215b24df9a23fea15444eaf2dc4",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.76.3/ZenLink-0.76.3.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.76.3/ZenLink-0.76.3.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.76.4/ZenLink-0.76.4.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.76.4/ZenLink-0.76.4.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T23:54:46+08:00"
+  "generatedAt": "2026-12-26T01:09:29+08:00"
 }
