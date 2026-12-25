@@ -1,14 +1,14 @@
 {
-  "version": "0.76.0",
-  "tag": "v0.76.0",
-  "notes": "- 设置 → 外观 → 动效新增「页面切换动画」，支持默认、侧推、淡入淡出和无动画四种方式，可调整主页面、设置子页与全屏页面的切换过渡\n- 选择后立即生效；关闭「界面动效」或系统开启减弱动态效果时，页面仍直接切换",
-  "apkName": "ZenLink-0.76.0.apk",
+  "version": "0.76.1",
+  "tag": "v0.76.1",
+  "notes": "- 设置页「联系作者」与「支持作者」合并为「联系与支持作者」，联系方式、交流群和支付宝 / 微信赞赏收款码集中在一页\n- 「运行日志」入口移入「报告问题」页，排查问题时可在反馈页内直接查看、导出或清空日志\n- 设置首页顶部卡片新增更新状态与「检查更新」入口，可直接看到可更新、已是最新或检查失败并进入更新页\n- 「元数据」设置并入「相册」分类，设置首页一级分类精简为六项，搜索仍可直接定位作者与版权、预设模板等设置",
+  "apkName": "ZenLink-0.76.1.apk",
   "sizeBytes": 20451568,
-  "sha256": "a0ff52ec98739a62f5f76bd1207614ccaf55aa98c041777ee551f30e3dce572a",
+  "sha256": "6ec51305b59e6db334ff79f480e873ec4a2313f742000ed36ccf86b53077b37e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.76.0/ZenLink-0.76.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.76.0/ZenLink-0.76.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.76.1/ZenLink-0.76.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.76.1/ZenLink-0.76.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T17:26:06+08:00"
+  "generatedAt": "2026-12-25T18:27:22+08:00"
 }
