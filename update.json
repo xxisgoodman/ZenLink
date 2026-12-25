@@ -1,14 +1,14 @@
 {
-  "version": "0.74.40",
-  "tag": "v0.74.40",
-  "notes": "- 分享与导出面板的关闭、模式切换、LUT、优化校准、配方、重试和左右对比分隔条补齐读屏按钮与选中状态，导出中和失败提示出现时读屏会主动播报\n- 左右对比分隔条的点击区加宽，读屏可左右移动分隔条或恢复等分，并读出当前原图与效果预览的占比\n- 分享导出失败时的「重试」按钮和 LUT 列表每行放大到更易点按的高度",
-  "apkName": "ZenLink-0.74.40.apk",
-  "sizeBytes": 20435184,
-  "sha256": "0004389814f8dfa1055e79704dccc987728a239b16e8c55ffa01be5865c3a0d0",
+  "version": "0.74.41",
+  "tag": "v0.74.41",
+  "notes": "- 工作台的拍摄方案确认项补上复选状态和触感反馈，确认行更容易点中；场景切换、快捷操作、卡片和插件跳转补齐读屏按钮与选中状态\n- 看板卡片里的可点击条目、编辑模式的「列表调整」、分页圆点和「打开插件并刷新数据」放大到更易点按的高度\n- 数据看板组件卡补上读屏的点击与长按说明，柱状图条目会读出当前选中状态",
+  "apkName": "ZenLink-0.74.41.apk",
+  "sizeBytes": 20451568,
+  "sha256": "c99620b501d3b47dbb7723cc70a52518f36376be870f59138808120f5af8d60e",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.40/ZenLink-0.74.40.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.40/ZenLink-0.74.40.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.41/ZenLink-0.74.41.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.41/ZenLink-0.74.41.apk"
   ],
-  "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T07:41:44+08:00"
+  "backupUrl": "",
+  "generatedAt": "2026-12-25T08:14:30+08:00"
 }
