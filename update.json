@@ -1,14 +1,14 @@
 {
-  "version": "0.74.44",
-  "tag": "v0.74.44",
-  "notes": "- 导出预览里的对比画面改为单幅画面左右分割：原图与效果预览叠在同一张图上，中间是白色竖线和圆形拖柄，左右上角显示原图和效果标签\n- 在画面上任意位置按住左右拖动就能移动分割线；双击画面、点按拖柄或点底部「居中」都能回到正中，底部还有一行操作提示\n- 对比画面换成圆角深色底框，原图或效果预览还在加载时，提示改为显示在画面底部中间",
-  "apkName": "ZenLink-0.74.44.apk",
+  "version": "0.74.45",
+  "tag": "v0.74.45",
+  "notes": "- 修复在分享与导出面板打开时，点击或拖动预览图片会让面板收回的问题；现在可以直接在画面上对比效果、双击回中\n- 分享与导出面板仍可通过右上角关闭按钮、底部「取消」或系统返回键收起\n- 修复进入插件页面时会先闪一下深色或黑色画面的问题，浅色主题下也直接按当前主题显示插件页面",
+  "apkName": "ZenLink-0.74.45.apk",
   "sizeBytes": 20451572,
-  "sha256": "98a50d352aee0fc8fad5c3e16d0b3bc8cb000a5bbbb077daff8c7d5cb5ae7f80",
+  "sha256": "86b72f51139b4ed8d48a09af82e60e24e6ec1d112c36afbb7fbb827dfadfced5",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.44/ZenLink-0.74.44.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.44/ZenLink-0.74.44.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.45/ZenLink-0.74.45.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.45/ZenLink-0.74.45.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T10:04:53+08:00"
+  "generatedAt": "2026-12-25T11:53:01+08:00"
 }
