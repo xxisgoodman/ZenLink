@@ -1,14 +1,14 @@
 {
-  "version": "0.74.45",
-  "tag": "v0.74.45",
-  "notes": "- 修复在分享与导出面板打开时，点击或拖动预览图片会让面板收回的问题；现在可以直接在画面上对比效果、双击回中\n- 分享与导出面板仍可通过右上角关闭按钮、底部「取消」或系统返回键收起\n- 修复进入插件页面时会先闪一下深色或黑色画面的问题，浅色主题下也直接按当前主题显示插件页面",
-  "apkName": "ZenLink-0.74.45.apk",
-  "sizeBytes": 20451572,
-  "sha256": "86b72f51139b4ed8d48a09af82e60e24e6ec1d112c36afbb7fbb827dfadfced5",
+  "version": "0.75.0",
+  "tag": "v0.75.0",
+  "notes": "- 批量下载素材时会在系统通知栏显示当前进度；保存前会先检查剩余空间，空间不足时自动暂停并保留已保存的文件\n- 选择 LUT、优化校准或配方时，会记住最近用过的方案，在分享导出面板里可以直接点选最近使用项\n- 下载完成的提示里增加了本次平均传输速度，方便判断传输快慢\n- 修复手机上有同名副本时没有提示的问题，现在会提醒确认保留哪一份",
+  "apkName": "ZenLink-0.75.0.apk",
+  "sizeBytes": 20451568,
+  "sha256": "2fa8cbfb5139e38850f0221a22f62e9a347e398dfcbfaae806ea436545953ef6",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.45/ZenLink-0.74.45.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.45/ZenLink-0.74.45.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.75.0/ZenLink-0.75.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.75.0/ZenLink-0.75.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T11:53:01+08:00"
+  "generatedAt": "2026-12-25T14:09:34+08:00"
 }
