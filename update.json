@@ -1,14 +1,14 @@
 {
-  "version": "0.74.43",
-  "tag": "v0.74.43",
-  "notes": "- 插件页的分类筛选标签补上细描边，选中与未选中边界更清晰；有插件可更新时的提示条改为渐变底色，更新图标和「查看更新」加上独立底板\n- 插件卡片按分类显示淡色渐变背景与细描边，图标底板和收藏后的星标增加高亮底板，锁定提示条也补上锁形图标底板\n- 插件管理面板顶部的插件图标底板增加细描边，与插件卡片风格更一致",
-  "apkName": "ZenLink-0.74.43.apk",
+  "version": "0.74.44",
+  "tag": "v0.74.44",
+  "notes": "- 导出预览里的对比画面改为单幅画面左右分割：原图与效果预览叠在同一张图上，中间是白色竖线和圆形拖柄，左右上角显示原图和效果标签\n- 在画面上任意位置按住左右拖动就能移动分割线；双击画面、点按拖柄或点底部「居中」都能回到正中，底部还有一行操作提示\n- 对比画面换成圆角深色底框，原图或效果预览还在加载时，提示改为显示在画面底部中间",
+  "apkName": "ZenLink-0.74.44.apk",
   "sizeBytes": 20451572,
-  "sha256": "c3b8569b45d2a62a2cfc7861c1dcaae24e1ae9a6f84c44507d88068cba04412a",
+  "sha256": "98a50d352aee0fc8fad5c3e16d0b3bc8cb000a5bbbb077daff8c7d5cb5ae7f80",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.43/ZenLink-0.74.43.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.43/ZenLink-0.74.43.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.44/ZenLink-0.74.44.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.44/ZenLink-0.74.44.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T09:17:47+08:00"
+  "generatedAt": "2026-12-25T10:04:53+08:00"
 }
