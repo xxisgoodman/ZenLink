@@ -1,14 +1,14 @@
 {
-  "version": "0.75.2",
-  "tag": "v0.75.2",
-  "notes": "- 修复设置页二级页面顶部状态栏背景与标题栏不一致的问题，进入分类页后状态栏显示更自然\n- 修复从设置页进入三级页面后，按系统返回键会直接回到设置首页而不是原来的二级分类页的问题；现在会逐层返回",
-  "apkName": "ZenLink-0.75.2.apk",
+  "version": "0.76.0",
+  "tag": "v0.76.0",
+  "notes": "- 设置 → 外观 → 动效新增「页面切换动画」，支持默认、侧推、淡入淡出和无动画四种方式，可调整主页面、设置子页与全屏页面的切换过渡\n- 选择后立即生效；关闭「界面动效」或系统开启减弱动态效果时，页面仍直接切换",
+  "apkName": "ZenLink-0.76.0.apk",
   "sizeBytes": 20451568,
-  "sha256": "a42001720e22071a9d11d4fc28702013ba8f05e390c1aaeb1229e89448eb961f",
+  "sha256": "a0ff52ec98739a62f5f76bd1207614ccaf55aa98c041777ee551f30e3dce572a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.75.2/ZenLink-0.75.2.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.75.2/ZenLink-0.75.2.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.76.0/ZenLink-0.76.0.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.76.0/ZenLink-0.76.0.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T16:23:40+08:00"
+  "generatedAt": "2026-12-25T17:26:06+08:00"
 }
