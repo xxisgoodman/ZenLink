@@ -260,7 +260,9 @@ host && host.openExternal('https://example.com');
 5. **卸载/更新**：工具卡片显示「已安装」标签并统一提供「卸载」按钮 → `ToolInstaller.uninstall` 删除安装目录、清空 `zenlink_tool_<hash>` 插件存储 prefs、清除定位授权并刷新列表。更新插件 = 在线点「更新」或重新导入覆盖（原子替换，保留本地存储）。已实施。
 6. **权限与网络**：`ToolInstallStore` 用 prefs `zenlink_tool_grants` 存 `location:<id>`；侧载包 manifest 声明 `permissions:["location"]` 时安装后弹 ThemedAlertDialog 询问定位授权（允许/暂不允许，可稍后重启应用仍生效），未授权则 `getContext().location=null`；旧内置默认允许逻辑仅保留兼容；新安装包一律需 `permissions` 声明且用户授权；`ToolPolicy.allowsLocation(builtIn, permissions, locationGranted)`；桥仍不预留 PTP 方法，WebView 虚拟源拦截一切外部请求。
 
-已知限制：未实现包签名校验（在线安装依赖索引 SHA-256 与包策略限制，本地导入依赖用户主动选择）；`.zltool` 仅支持静态工具包，不含原生代码；插件文件能力仅限 `ZenLink/Plugins/`，无系统文件选择器。
+发布者签名（P32）：包根可选 `signature.json`（`algorithm=SHA256withECDSA`、`keyId`、`signatureBase64`），载荷为除 `signature.json` 外全部条目按名排序的 `name/size/sha256` 规范串摘要 + 解压总字节 + `manifest.version`（`PluginSignaturePolicy.contentDigest`/`signedPayload`）；`ToolInstaller` 用 `assets/plugin_publisher_keys.json` 的公钥验签，未签名旧包按 `unsigned_legacy` 兼容，篡改/未知密钥/算法不支持在替换旧版本前拒绝。`tools/plugin_sign.py` 负责生成密钥（私钥 gitignored）、签名并刷新 `index.json`。
+
+已知限制：`.zltool` 仅支持静态工具包，不含原生代码；插件文件能力仅限 `ZenLink/Plugins/`，无系统文件选择器。
 
 ---
 
@@ -271,7 +273,7 @@ host && host.openExternal('https://example.com');
 - **主题固定深色**：`ToolPluginPage` 传 `darkTheme = true` 且外壳固定 `ForceDarkTheme`；`getContext().theme` 仍恒为 `"dark"`；若支持浅色需外壳与 25 个插件 CSS 一起改。
 - **侧载权限弹窗已做**：安装/更新时对声明 `location`、`file_read`、`file_write`、`network`、`camera_read`、`data_handoff` 的插件弹出勾选清单，`ToolInstallStore` 按插件 × 权限持久化，插件卡片显示状态并可点「权限」管理/撤销，卸载清除；未授权时定位返回 null、文件桥返回 `null`/`[]`、外部请求被拦截、`getCamera()` 返回 `granted:false`、交接区方法返回 `false`/`null`。
 - **内容时效与估算口径**：AST-04 年历包固定覆盖 2026–2027；BIRD-02 为 2026-12 数据快照，离线分布仅 60 种常见鸟、部分区县统计名不匹配显示暂无统计；AST-04 行星合月与 BIRD-01 潮汐为估算级；VID-05 规格随固件/新机型人工维护；POR-07 证件规格以受理机构最新要求为准。
-- **`.zltool` 限制**：未做签名校验；侧载不可覆盖内置 id；内置包不可卸载；包大小/文件数/压缩比/路径白名单由 `ToolPackagePolicy` 强校验。
+- **`.zltool` 限制**：发布者签名为可选（签名为内容摘要 v1，未签名旧包按 `unsigned_legacy` 兼容）；侧载不可覆盖内置 id；内置包不可卸载；包大小/文件数/压缩比/路径白名单由 `ToolPackagePolicy` 强校验。
 - **其他机型/内核覆盖不足**：除 vivo V2324A 外需补测 API 26 低端机与不同 Android System WebView 版本，验证输入法遮挡、长按选择、返回手势与打印。
 
 ### 7.1 优化项评审（2026-12-17，v1.1 实施状态）
