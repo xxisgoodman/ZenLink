@@ -1,14 +1,14 @@
 {
-  "version": "0.74.41",
-  "tag": "v0.74.41",
-  "notes": "- 工作台的拍摄方案确认项补上复选状态和触感反馈，确认行更容易点中；场景切换、快捷操作、卡片和插件跳转补齐读屏按钮与选中状态\n- 看板卡片里的可点击条目、编辑模式的「列表调整」、分页圆点和「打开插件并刷新数据」放大到更易点按的高度\n- 数据看板组件卡补上读屏的点击与长按说明，柱状图条目会读出当前选中状态",
-  "apkName": "ZenLink-0.74.41.apk",
-  "sizeBytes": 20451568,
-  "sha256": "c99620b501d3b47dbb7723cc70a52518f36376be870f59138808120f5af8d60e",
+  "version": "0.74.42",
+  "tag": "v0.74.42",
+  "notes": "- 设置页顶部概览卡改为柔和渐变底色，调色板图标和版本号补上描边与层次，浅色和深色主题下都更清晰\n- 外观页的主题色板和表面层级预览重新排布：色块增加描边与标记点，表面层级改用圆角条目并显示文字示例\n- 设置项说明按钮和开关的配色过渡跟随系统减弱动效设置，说明按钮补上按钮读屏语义",
+  "apkName": "ZenLink-0.74.42.apk",
+  "sizeBytes": 20451572,
+  "sha256": "3f8049823b1e782354f68c3146886c02b0ec3aa5aa3c2811e0ba6a7542fb0f2a",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.41/ZenLink-0.74.41.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.41/ZenLink-0.74.41.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.74.42/ZenLink-0.74.42.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.74.42/ZenLink-0.74.42.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-25T08:16:33+08:00"
+  "generatedAt": "2026-12-25T08:39:29+08:00"
 }
