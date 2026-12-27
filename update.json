@@ -1,14 +1,14 @@
 {
-  "version": "0.77.0",
-  "tag": "v0.77.0",
-  "notes": "- 全新应用图标，以相机、取景框与无线连接为设计元素；启动器与关于页同步更新\n- 关于页重新排版：补充「ZenLink · 禅连」名字的由来与致谢项目，文字两端对齐、字号更舒适\n- 相册整体重设计：全新日期分组网格、沉浸式预览与单胶囊底部操作栏，在线与离线预览统一，修复预览黑边与横屏显示问题\n- 相册仅支持 MP4 视频，JPG 与 RAW 仍合并显示；修复连接相机后下载照片偶尔无响应的问题\n- 定位页重构：卡片改为整幅地形卫星背景与双行信息底栏，配色随主题联动；配对与连接入口统一收进卡片\n- 工作台与数据看板改为单列卡片流，主界面顶栏统一为左上标题 + 右上胶囊，工作台、看板、插件入口整合在胶囊内\n- 插件列表改用简洁线描图标并按拼音排序；插件安装页改为面向用户的插件市场，支持搜索、分类与在线更新\n- 设置页全面整理：分类重新分组，长内容改为全屏三级页，开关与选择列表样式统一，去掉冗余说明文字与「i」角标\n- 页面切换与加载动画统一：主页面、设置子页、全屏页与插件共用同一套转场并受「外观 → 动效」控制，加载动画统一为转圈与骨架样式\n- 修复并优化页面切换卡顿；全局操作提示统一为 Toast 通知\n- 主页面连续按两次返回才退出；从其他页面切回设置时回到设置主界面；插件安装后工作台与看板自动更新",
-  "apkName": "ZenLink-0.77.0.apk",
-  "sizeBytes": 21066975,
-  "sha256": "aaa0bba95378f7ac79f1a75d15c2efc56efddbdb758c9cbcd756795157b4578c",
+  "version": "0.77.1",
+  "tag": "v0.77.1",
+  "notes": "- 应用图标更新为无文字版，图形更简洁\n- 关于页去掉顶部标题并隐藏底部导航栏，开源地址移到致谢上方，致谢项目合并到一张卡片\n- 全 App 页面左上角的返回按钮缩小，视觉更轻，点击区域保持不变\n- 设置三级页面与检查更新页固定使用推入 / 推出动画，不再跟随全局淡入淡出或无动画设置",
+  "apkName": "ZenLink-0.77.1.apk",
+  "sizeBytes": 21090991,
+  "sha256": "ec801eae846dda6dd92af8bf4e84c35952dd297fd2128229d3a48e3dd6da55e8",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.77.0/ZenLink-0.77.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.77.0/ZenLink-0.77.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.77.1/ZenLink-0.77.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.77.1/ZenLink-0.77.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-28T01:37:23+08:00"
+  "generatedAt": "2026-12-28T02:00:27+08:00"
 }
