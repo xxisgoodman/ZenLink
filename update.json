@@ -1,14 +1,14 @@
 {
-  "version": "0.78.2",
-  "tag": "v0.78.2",
-  "notes": "- 修复进入「输入激活码」页面时因价格文案格式错误导致的闪退\n- 修复激活方案说明弹窗中价格显示可能导致的闪退\n- 激活页价格按实际售价正确显示（如 39.9 元、9.9 元）\n- 建议 0.78.1 用户尽快升级到本版本",
-  "apkName": "ZenLink-0.78.2.apk",
-  "sizeBytes": 30869677,
-  "sha256": "c68bc9702093a43d5f6da94984c03d706e1fc09453c61c9a4ca000a73ea6fb4d",
+  "version": "0.78.3",
+  "tag": "v0.78.3",
+  "notes": "- 修复永久激活码兑换成功后客户端误报「授权服务异常，请稍后重试」的问题\n- 永久码现在正确校验设备绑定在线凭证，限时码继续校验限时回执与有效期\n- 已绑定当前设备的永久码重新提交可正常恢复激活，不会重复占用\n- 建议 0.78.1 / 0.78.2 用户升级到本版本",
+  "apkName": "ZenLink-0.78.3.apk",
+  "sizeBytes": 30870481,
+  "sha256": "65941458e021a35d197bfe243ada054b87144a69cb1240533c99f51d70a3e2b7",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.2/ZenLink-0.78.2.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.2/ZenLink-0.78.2.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.3/ZenLink-0.78.3.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.3/ZenLink-0.78.3.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2027-01-02T00:28:06+08:00"
+  "generatedAt": "2027-01-02T00:49:09+08:00"
 }
