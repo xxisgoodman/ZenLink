@@ -1,14 +1,14 @@
 {
-  "version": "0.78.0",
-  "tag": "v0.78.0",
-  "notes": "- 寻章摘影新增「岁时」系列 48 枚徽章：二十四节气、节日、十二生肖各一套\n- 在节气或节日当天拍摄并通过 ZenLink 保存照片，会自动收下对应徽章；在某个农历年里拍过照片，就能收下那一年的生肖徽章\n- 尼康 Z 镜头徽章补齐 29 枚：14-30mm、35mm f/1.2、50mm f/1.4、超远摄长焦与 DX 系列等，连接对应镜头即可自动收录\n- 24-70mm f2.8 S 与 70-200mm f2.8 VR S 的一代镜头现在也能分别收下「中流砥柱」和「千里追光」",
-  "apkName": "ZenLink-0.78.0.apk",
-  "sizeBytes": 23486009,
-  "sha256": "531627da20ec32b493533de2d7c02f02e119f28226ff7eab35fc8302ccf142f2",
+  "version": "0.78.1",
+  "tag": "v0.78.1",
+  "notes": "- 新增 73 款应用图标，可在 设置 → 外观 → 应用图标 中切换，桌面图标与通知栏图标同步更新\n- 关于页新增官方网站入口（zenlink.traesite.cn），当前应用图标会同步显示在关于页\n- 激活码升级为新版 NM2. 格式：旧版激活码停止使用，请使用新激活码重新激活\n- 授权服务升级为主备双节点自动切换；永久码与限时码首次激活需联网兑换，之后可在有效期内离线使用",
+  "apkName": "ZenLink-0.78.1.apk",
+  "sizeBytes": 30868913,
+  "sha256": "3faaddcd3a0a1ab16dc1bfb31d15f6669d0ffa130e8f31a91af9d6fc1fc8bea9",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.0/ZenLink-0.78.0.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.0/ZenLink-0.78.0.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.1/ZenLink-0.78.1.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.1/ZenLink-0.78.1.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2026-12-29T00:20:44+08:00"
+  "generatedAt": "2027-01-02T00:07:29+08:00"
 }
