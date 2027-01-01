@@ -246,6 +246,25 @@ py -3.10 tools/release/ship.py
 
 ## 项目结构
 
+**仓库顶层**
+
+```
+ZenLink/
+├─ android/                     Android App 工程（Kotlin + Compose，源码结构见下）
+├─ assets-src/                  用户提供的原始素材（只读）：应用图标包 / 徽章原图与样稿 / 相机配对实机步骤图
+│   ├─ app-icons/{android,svg}/ 图标包 zip（01–73）
+│   ├─ badges/                  寻章摘影徽章原图 323 枚 z001–z323（zXXX_徽章名.png）
+│   └─ camera-steps/{bluetooth,wifi-sta}/  相机配对实机步骤截图
+├─ design/                      设计稿与产出：界面原型 HTML、取景对标稿、宣传册（素材去向见 assets-src/README.md）
+├─ docs/                        技术资料库（docs/tech/README.md 为总索引）
+├─ tools/                       校验、打包、发布、字体子集、图标资源生成等脚本
+├─ dist/ · github/ · cloudflare/  发布包、更新源仓库镜像与许可服务
+├─ ref/                         第三方参考源码（不入库）
+└─ scratch/                     各轮真机截图与临时验证产物
+```
+
+**App 源码**
+
 ```
 android/app/src/main/java/com/zenlink/app/
 ├── ble/                    蓝牙通道
