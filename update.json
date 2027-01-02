@@ -1,14 +1,14 @@
 {
-  "version": "0.78.3",
-  "tag": "v0.78.3",
-  "notes": "- 修复永久激活码兑换成功后客户端误报「授权服务异常，请稍后重试」的问题\n- 永久码现在正确校验设备绑定在线凭证，限时码继续校验限时回执与有效期\n- 已绑定当前设备的永久码重新提交可正常恢复激活，不会重复占用\n- 建议 0.78.1 / 0.78.2 用户升级到本版本",
-  "apkName": "ZenLink-0.78.3.apk",
-  "sizeBytes": 30870481,
-  "sha256": "65941458e021a35d197bfe243ada054b87144a69cb1240533c99f51d70a3e2b7",
+  "version": "0.78.4",
+  "tag": "v0.78.4",
+  "notes": "- 试用也需联网完成一次登记：离线清除应用数据后首次启动，插件功能会保持锁定并提示「需验证」\n- 未完成验证时可在授权页点「立即验证」；联网后或从系统设置返回 App 会自动完成验证并解锁，无需重启\n- 修复断网验证失败后恢复网络仍可能等待数分钟才解锁的问题\n- 清除数据不会重置试用天数，联网登记后按服务端记录恢复原试用起点\n- 增强激活码吊销校验：联网复查时会对吊销名单验签，防止被篡改",
+  "apkName": "ZenLink-0.78.4.apk",
+  "sizeBytes": 30873697,
+  "sha256": "26ec41910f41ac8bf4699fa8170ea102cd3061362d914aa490435350b3927ba6",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.3/ZenLink-0.78.3.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.3/ZenLink-0.78.3.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.4/ZenLink-0.78.4.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.4/ZenLink-0.78.4.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2027-01-02T00:49:09+08:00"
+  "generatedAt": "2027-01-02T10:00:00+08:00"
 }
