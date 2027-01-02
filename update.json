@@ -1,14 +1,14 @@
 {
-  "version": "0.78.4",
-  "tag": "v0.78.4",
-  "notes": "- 试用也需联网完成一次登记：离线清除应用数据后首次启动，插件功能会保持锁定并提示「需验证」\n- 未完成验证时可在授权页点「立即验证」；联网后或从系统设置返回 App 会自动完成验证并解锁，无需重启\n- 修复断网验证失败后恢复网络仍可能等待数分钟才解锁的问题\n- 清除数据不会重置试用天数，联网登记后按服务端记录恢复原试用起点\n- 增强激活码吊销校验：联网复查时会对吊销名单验签，防止被篡改",
-  "apkName": "ZenLink-0.78.4.apk",
-  "sizeBytes": 30873697,
-  "sha256": "26ec41910f41ac8bf4699fa8170ea102cd3061362d914aa490435350b3927ba6",
+  "version": "0.78.5",
+  "tag": "v0.78.5",
+  "notes": "- 提升批量下载照片、视频与相机预览时的流畅度，下载大文件时界面不再明显卡顿\n- 优化长时间连接相机后的相册与定位标记体验，不再随使用时间推移变慢\n- 优化在线视频预览的退出响应，网络较慢时退出预览不再卡顿\n- 改进意外退出时的日志保留，保留更多现场信息以便定位问题\n- 旧型号相机不支持分段读取时，下载过大的文件会给出明确提示，不再异常退出",
+  "apkName": "ZenLink-0.78.5.apk",
+  "sizeBytes": 30867457,
+  "sha256": "2a65e9239252feed92680065aaf752c0a069b59dc70c9795de16f52bb78d3ac1",
   "urls": [
-    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.4/ZenLink-0.78.4.apk",
-    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.4/ZenLink-0.78.4.apk"
+    "https://gitee.com/zenlink/zenlink/releases/download/v0.78.5/ZenLink-0.78.5.apk",
+    "https://github.com/xxisgoodman/ZenLink/releases/download/v0.78.5/ZenLink-0.78.5.apk"
   ],
   "backupUrl": "https://www.pgyer.com/ZenLink",
-  "generatedAt": "2027-01-02T10:00:00+08:00"
+  "generatedAt": "2027-01-02T11:31:20+08:00"
 }
